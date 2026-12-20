@@ -1,0 +1,6 @@
+[
+  {"id":"honda","name":"Honda","description":"Pilot coverage: Click 125i (Philippines type) with owner's-manual troubleshooting, plus general Honda starting checks."},
+  {"id":"yamaha","name":"Yamaha","description":"Pilot coverage: model listings and a draft general starting chart. Model-specific guidance still to be sourced."},
+  {"id":"suzuki","name":"Suzuki","description":"Pilot coverage: model listings only. No troubleshooting guidance has been sourced yet."},
+  {"id":"kawasaki","name":"Kawasaki","description":"Pilot coverage: model listings only. No troubleshooting guidance has been sourced yet."}
+]

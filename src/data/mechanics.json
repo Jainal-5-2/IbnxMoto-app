@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "coverageArea": null,
+    "lastVerified": null,
+    "note": "No mechanic or service-centre listings are bundled yet. Add verified listings to the 'listings' array (see docs/ADDING-DATA.md)."
+  },
+  "listings": []
+}

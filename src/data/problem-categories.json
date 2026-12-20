@@ -1,0 +1,12 @@
+[
+  {"id":"engine","name":"Engine"},
+  {"id":"starting-system","name":"Starting system"},
+  {"id":"electrical-system","name":"Electrical system"},
+  {"id":"fuel-system","name":"Fuel system"},
+  {"id":"transmission-drivetrain","name":"Transmission / drivetrain"},
+  {"id":"brakes","name":"Brakes"},
+  {"id":"cooling","name":"Cooling"},
+  {"id":"suspension-steering","name":"Suspension and steering"},
+  {"id":"tires-wheels","name":"Tires and wheels"},
+  {"id":"other","name":"Other"}
+]

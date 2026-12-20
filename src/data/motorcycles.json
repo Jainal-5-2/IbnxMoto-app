@@ -1,0 +1,29 @@
+[
+  {"id":"honda-click-125i-ph","brandId":"honda","name":"Click 125i","variant":"Philippines type (ACB125CBF)","category":"scooter","displacementCc":124,"supportedYears":null,"yearNote":"Based on the Philippines-type owner's manual (code 32K60A101, (c) 2018). The exact model-year range is not verified. Check that your scooter matches this manual.","isGeneral":false,
+   "specs":[
+    {"label":"Fuel","value":"Unleaded petrol, RON 88 or higher (ethanol up to 10% by volume)"},
+    {"label":"Fuel tank","value":"5.5 L"},
+    {"label":"Battery (PH type)","value":"GTZ6V, 12 V 5 Ah, maintenance-free"},
+    {"label":"Tyres","value":"Front 80/90-14, rear 90/90-14, tubeless bias-ply"},
+    {"label":"Tyre pressure","value":"Front 200 kPa (29 psi), rear 225 kPa (33 psi)"},
+    {"label":"Spark plug","value":"NGK CPR9EA-9 or DENSO U27EPR9, gap 0.8 to 0.9 mm"},
+    {"label":"Idle speed","value":"1,700 +/- 100 rpm"},
+    {"label":"Engine oil","value":"SAE 10W-30, JASO T 903 MB, API SG or higher; 0.8 L after draining"},
+    {"label":"Coolant","value":"Honda PRE-MIX COOLANT, system capacity 0.51 L"},
+    {"label":"Brake fluid","value":"Honda DOT 3 or DOT 4"},
+    {"label":"Fuses","value":"Main 25 A, other 10 A"}
+   ],
+   "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
+  {"id":"honda-general","brandId":"honda","name":"Any Honda motorcycle (general checks)","variant":null,"category":"general","displacementCc":null,"supportedYears":null,"yearNote":"General guidance from Honda's aftersales site. Always follow your own model's owner's manual first.","isGeneral":true,"specs":[],"sourceIds":["src-honda-global-wont-start"],"reviewStatus":"reviewed"},
+
+  {"id":"yamaha-mio-i-125","brandId":"yamaha","name":"Mio i 125","variant":null,"category":"scooter","displacementCc":125,"supportedYears":null,"yearNote":"Generation and year range not verified.","isGeneral":false,"specs":[],"sourceIds":["src-spec-yamaha-mio"],"reviewStatus":"draft"},
+  {"id":"yamaha-aerox-155","brandId":"yamaha","name":"Aerox 155","variant":null,"category":"scooter","displacementCc":155,"supportedYears":null,"yearNote":"Generation and year range not verified. Reported as a liquid-cooled VVA engine.","isGeneral":false,"specs":[],"sourceIds":["src-spec-yamaha-aerox"],"reviewStatus":"draft"},
+  {"id":"yamaha-general","brandId":"yamaha","name":"Any Yamaha scooter (general starting chart)","variant":null,"category":"general","displacementCc":null,"supportedYears":null,"yearNote":"Draft. Based on troubleshooting charts in Yamaha manuals for other scooter models. Check your own model's manual.","isGeneral":true,"specs":[],"sourceIds":["src-yamaha-chart"],"reviewStatus":"draft"},
+
+  {"id":"suzuki-raider-r150-fi","brandId":"suzuki","name":"Raider R150 Fi","variant":null,"category":"underbone","displacementCc":147.3,"supportedYears":null,"yearNote":"Generation and year range not verified.","isGeneral":false,
+   "specs":[{"label":"Bore x stroke","value":"62.0 x 48.8 mm"},{"label":"Engine","value":"4-stroke, DOHC, 4-valve, single cylinder, fuel injected"}],"sourceIds":["src-spec-suzuki-raider"],"reviewStatus":"draft"},
+  {"id":"suzuki-burgman-street","brandId":"suzuki","name":"Burgman Street","variant":null,"category":"scooter","displacementCc":124,"supportedYears":null,"yearNote":"Generation and year range not verified.","isGeneral":false,"specs":[],"sourceIds":["src-spec-suzuki-burgman"],"reviewStatus":"draft"},
+
+  {"id":"kawasaki-rouser-ns125-fi","brandId":"kawasaki","name":"Rouser NS125 Fi","variant":null,"category":"standard","displacementCc":124,"supportedYears":null,"yearNote":"Generation and year range not verified.","isGeneral":false,"specs":[],"sourceIds":["src-spec-kawasaki-rouser"],"reviewStatus":"draft"},
+  {"id":"kawasaki-barako-ii","brandId":"kawasaki","name":"Barako II","variant":null,"category":"standard","displacementCc":177,"displacementNote":"Marketed as 175 cc; 177 cc is the commonly reported figure.","supportedYears":null,"yearNote":"Generation and year range not verified.","isGeneral":false,"specs":[],"sourceIds":["src-spec-kawasaki-barako"],"reviewStatus":"draft"}
+]

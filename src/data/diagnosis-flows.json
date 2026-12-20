@@ -1,0 +1,96 @@
+[
+ {"id":"flow-click-wont-start","title":"Engine will not start","description":"A step-by-step check when the scooter does not start.","motorcycleIds":["honda-click-125i-ph"],"startQuestionId":"q-ind","sourceIds":["src-honda-click125i-om","src-honda-global-wont-start"],"reviewStatus":"reviewed",
+  "questions":[
+   {"id":"q-ind","text":"Turn the ignition On. Do the display and indicators light up?","options":[
+     {"label":"Yes, they light up","next":{"questionId":"q-seq"}},
+     {"label":"No, everything is dark","next":{"resultId":"res-nopower"}}]},
+   {"id":"q-seq","text":"Did you follow the full starting sequence?","helper":"Centre stand, ignition On, side stand up, rear brake lever squeezed, throttle fully closed, then press the start button.","options":[
+     {"label":"Yes, all of it","next":{"questionId":"q-fuel"}},
+     {"label":"No, or I am not sure","next":{"resultId":"res-sequence"}}]},
+   {"id":"q-fuel","text":"Is there petrol in the tank?","helper":"When only the first segment of the fuel gauge flashes, about 1.2 L remains.","options":[
+     {"label":"Yes","next":{"questionId":"q-mil"}},
+     {"label":"No, or I am not sure","next":{"resultId":"res-fuel"}}]},
+   {"id":"q-mil","text":"Is the engine warning light (PGM-FI MIL) on?","options":[
+     {"label":"Yes, it is on","next":{"resultId":"res-mil"}},
+     {"label":"No, it is off","next":{"questionId":"q-starter"}}]},
+   {"id":"q-starter","text":"What does the starter motor do when you press the start button?","options":[
+     {"label":"It turns the engine over, but the engine does not start","next":{"resultId":"res-spin"}},
+     {"label":"It is weak or slow","next":{"resultId":"res-weak"}},
+     {"label":"Nothing happens","next":{"resultId":"res-nocrank"}}]}
+  ],
+  "results":[
+   {"id":"res-nopower","type":"possibleCauses","title":"No power to the display","summary":"The meter and indicators are not working at all.","causes":[{"text":"Completely discharged battery","why":"A dead battery can leave the meter dark."},{"text":"Electrical system fault or blown fuse","why":"The manual says to check fuses when something electrical stops working."}],"checks":["Check the battery connections for looseness and corrosion.","Inspect the fuses and replace any blown fuse with the same rating."],"recommendedAction":"If the display stays dark, have a Honda dealer inspect the scooter.","problemIds":["click-starter-no-operation","click-blown-fuse","click-battery-weak-dead"],"mechanicAdvised":true},
+   {"id":"res-sequence","type":"possibleCauses","title":"Starting sequence may be the issue","summary":"The Click only cranks when the side stand is up and the rear brake is squeezed.","causes":[{"text":"Starting steps not completed","why":"The starter is blocked unless the safety conditions are met."}],"checks":["Raise the side stand fully.","Squeeze the rear brake lever.","Keep the throttle fully closed, then press the start button."],"recommendedAction":"Repeat the starting sequence from the owner's manual.","problemIds":["click-starter-spins-no-start","click-starter-no-operation"],"mechanicAdvised":false},
+   {"id":"res-fuel","type":"possibleCauses","title":"Low or no fuel","summary":"The engine cannot run without petrol.","causes":[{"text":"Tank empty or nearly empty","why":"The fuel gauge shows low fuel early, and may also show a failure indication."}],"checks":["Open the seat and look at the fuel level.","Refuel outdoors with the engine off."],"recommendedAction":"Refuel, then try the starting sequence again.","problemIds":["click-starter-spins-no-start","click-fuel-gauge-error"],"mechanicAdvised":false},
+   {"id":"res-mil","type":"stop","title":"Stop and seek professional help","summary":"The PGM-FI warning light points to a possible fuel-injection fault.","causes":[{"text":"A fault in the programmed fuel-injection system","why":"The warning light is on."}],"checks":[],"recommendedAction":"Do not keep trying to start or ride at speed. Contact a Honda dealer.","problemIds":["click-mil-on"],"mechanicAdvised":true},
+   {"id":"res-spin","type":"possibleCauses","title":"Cranks but does not start","summary":"These are possible causes. They are not a confirmed fault.","causes":[{"text":"Starting technique or a flooded engine","why":"The manual has a specific procedure for hard starting."},{"text":"A fuel-injection problem","why":"This is more likely if the warning light has come on at any point."}],"checks":["Wait 10 seconds between attempts. Do not crank for more than 5 seconds at a time.","Try the manual's hard-starting procedure once."],"recommendedAction":"If it still does not start, have a Honda dealer inspect the scooter.","problemIds":["click-starter-spins-no-start","click-mil-on"],"mechanicAdvised":true},
+   {"id":"res-weak","type":"possibleCauses","title":"Battery may be weak","summary":"A weak starter sound often means a weak battery.","causes":[{"text":"Low or discharged battery","why":"Weak cranking is the typical sign."},{"text":"Loose or corroded battery terminals","why":"They reduce the current reaching the starter."}],"checks":["Look at the battery voltage on the meter (V mode).","Inspect the terminals for looseness and white corrosion."],"recommendedAction":"Charge the battery with a motorcycle charger. If it does not recover, contact a Honda dealer.","problemIds":["click-battery-weak-dead"],"mechanicAdvised":true},
+   {"id":"res-nocrank","type":"possibleCauses","title":"Starter is not turning","summary":"These are possible causes. They are not a confirmed fault.","causes":[{"text":"Blown fuse","why":"A blown fuse can cut power to the starting circuit."},{"text":"Loose battery connection or corrosion","why":"This can interrupt power to the starter."},{"text":"Discharged battery","why":"There may not be enough power to turn the starter."}],"checks":["Inspect the fuses and replace any blown fuse with the same rating.","Check the battery connections."],"recommendedAction":"If it continues, have a Honda dealer inspect the scooter.","problemIds":["click-starter-no-operation","click-blown-fuse","click-battery-weak-dead"],"mechanicAdvised":true}
+  ]},
+
+ {"id":"flow-click-warning-indicators","title":"A warning indicator is showing","description":"Pick the warning you see to get guidance.","motorcycleIds":["honda-click-125i-ph"],"startQuestionId":"q-which","sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed",
+  "questions":[
+   {"id":"q-which","text":"Which warning is showing?","options":[
+     {"label":"High coolant temperature indicator","next":{"resultId":"res-hot"}},
+     {"label":"Engine warning light (PGM-FI MIL)","next":{"resultId":"res-mil2"}},
+     {"label":"Battery charging condition indicator","next":{"resultId":"res-batt"}},
+     {"label":"Fuel gauge flashing in a repeating pattern, or off","next":{"resultId":"res-gauge"}},
+     {"label":"Idling Stop indicator does not come on","next":{"resultId":"res-idle"}}]}
+  ],
+  "results":[
+   {"id":"res-hot","type":"stop","title":"Stop riding now","summary":"The engine may be overheating.","causes":[{"text":"Low coolant or a coolant leak","why":"The high coolant temperature indicator is on."}],"checks":["Pull over safely and switch the ignition Off.","Let the engine cool. Then look for leaks at the radiator hose.","If there is a leak, do not start the engine."],"recommendedAction":"Follow the overheating steps. If there is a leak, have the scooter transported to a dealer.","problemIds":["click-overheating"],"mechanicAdvised":true},
+   {"id":"res-mil2","type":"stop","title":"Reduce speed and get it inspected","summary":"The PGM-FI warning light can mean a serious problem with the fuel-injection system.","causes":[{"text":"A fuel-injection system fault","why":"The warning light is on."}],"checks":[],"recommendedAction":"Ride slowly and have a Honda dealer inspect the scooter as soon as possible.","problemIds":["click-mil-on"],"mechanicAdvised":true},
+   {"id":"res-batt","type":"possibleCauses","title":"Battery voltage may be low","summary":"The indicator can mean low battery voltage or reduced battery performance.","causes":[{"text":"Low voltage or an aging battery","why":"This is what the indicator reports."}],"checks":["Check the battery voltage in the meter (V mode).","Inspect battery terminals."],"recommendedAction":"Have a Honda dealer inspect the battery and charging.","problemIds":["click-battery-weak-dead"],"mechanicAdvised":true},
+   {"id":"res-gauge","type":"possibleCauses","title":"Fuel gauge failure indication","summary":"The fuel system or gauge may have an error.","causes":[{"text":"A fuel-system or fuel gauge error","why":"The display pattern shows a failure."}],"checks":["Do not rely on the gauge. Refuel early."],"recommendedAction":"See a Honda dealer as soon as possible.","problemIds":["click-fuel-gauge-error"],"mechanicAdvised":true},
+   {"id":"res-idle","type":"possibleCauses","title":"Idling Stop is not ready","summary":"The system has several conditions it needs to meet.","causes":[{"text":"Switch off, engine cold, not yet ridden above 10 km/h, warning light on, or low battery","why":"Any of these keeps the system from becoming ready."}],"checks":["Set the switch to IDLING STOP.","Warm up the engine and ride above 10 km/h.","Check that the PGM-FI warning light is off."],"recommendedAction":"If it happens often, contact a Honda dealer.","problemIds":["click-idling-stop-indicator-off","click-idling-stop-wont-stop","click-idling-stop-wont-restart"],"mechanicAdvised":false}
+  ]},
+
+ {"id":"flow-honda-general-wont-start","title":"Engine will not start (any Honda)","description":"General checks from Honda's aftersales guidance. Use your owner's manual for model-specific steps.","motorcycleIds":["honda-general"],"startQuestionId":"q-ind","sourceIds":["src-honda-global-wont-start"],"reviewStatus":"reviewed",
+  "questions":[
+   {"id":"q-ind","text":"Turn the ignition On. Do the display or indicators light up?","options":[
+     {"label":"Yes","next":{"questionId":"q-type"}},
+     {"label":"No, nothing lights up","next":{"resultId":"res-nopower"}}]},
+   {"id":"q-type","text":"Is your motorcycle fuel-injected or carbureted?","helper":"Carbureted models have a fuel valve and often a choke lever. Fuel-injected models usually have a check engine light.","options":[
+     {"label":"Fuel-injected","next":{"questionId":"q-basics"}},
+     {"label":"Carbureted","next":{"questionId":"q-carb"}},
+     {"label":"I am not sure","next":{"questionId":"q-basics"}}]},
+   {"id":"q-carb","text":"Is the fuel valve ON, and (if the engine is cold) is the choke pulled?","options":[
+     {"label":"Yes, both are correct","next":{"questionId":"q-basics"}},
+     {"label":"No, or I am not sure","next":{"resultId":"res-carb"}}]},
+   {"id":"q-basics","text":"Have you checked all of these: petrol in the tank, engine stop switch at RUN, transmission in neutral, side stand fully up, and brake or clutch lever pulled if your model requires it?","options":[
+     {"label":"Yes, all are correct","next":{"questionId":"q-mil"}},
+     {"label":"No, or one of them was wrong","next":{"resultId":"res-basics"}}]},
+   {"id":"q-mil","text":"Is the check engine light (PGM-FI MIL) staying on?","options":[
+     {"label":"Yes","next":{"resultId":"res-mil"}},
+     {"label":"No, or my bike does not have one","next":{"questionId":"q-starter"}}]},
+   {"id":"q-starter","text":"How does the starter sound?","options":[
+     {"label":"Weak or slow","next":{"resultId":"res-battery"}},
+     {"label":"Normal, but the engine will not start","next":{"resultId":"res-dealer"}},
+     {"label":"Nothing at all","next":{"resultId":"res-dealer"}}]}
+  ],
+  "results":[
+   {"id":"res-nopower","type":"possibleCauses","title":"No power to the display","summary":"Possible causes, not a confirmed fault.","causes":[{"text":"Completely exhausted battery","why":"A dead battery can leave the meter dark."},{"text":"Electrical system failure","why":"Honda notes it is hard to identify the cause at home."}],"checks":[],"recommendedAction":"Have a Honda dealer inspect it.","problemIds":["honda-general-no-display"],"mechanicAdvised":true},
+   {"id":"res-carb","type":"possibleCauses","title":"Fuel valve or choke","summary":"Carbureted models need the fuel valve ON, and often the choke when cold.","causes":[{"text":"Fuel valve OFF","why":"No fuel reaches the carburetor even if the tank has fuel."},{"text":"Choke not used on a cold engine","why":"A cold engine needs a richer mixture to start."}],"checks":["Turn the fuel valve to ON.","If you are out of fuel on ON, try RES and wait for fuel to reach the carburetor.","Pull the choke lever when the engine is cold."],"recommendedAction":"Correct the setting and try the normal starting steps again.","problemIds":["honda-general-wont-start"],"mechanicAdvised":false},
+   {"id":"res-basics","type":"possibleCauses","title":"A simple check failed","summary":"Honda says careless mistakes are a common reason for no start.","causes":[{"text":"No petrol, kill switch OFF, not in neutral, side stand not fully up, or lever not pulled","why":"Safety interlocks and basics can stop the engine from starting."}],"checks":["Look in the tank with a flashlight and rock the bike gently to hear sloshing.","Set the engine stop switch to RUN.","Shift to neutral.","Fully raise the side stand (dirt or rust at its joint can hold it partly down).","Pull the brake or clutch lever if your model needs it."],"recommendedAction":"Fix the item, then follow your manual's starting sequence.","problemIds":["honda-general-wont-start"],"mechanicAdvised":false},
+   {"id":"res-mil","type":"stop","title":"Stop and seek professional help","summary":"A lit check engine light can mean a fault in the fuel-injection system.","causes":[{"text":"A fuel-injection system fault","why":"The check engine light is on."}],"checks":[],"recommendedAction":"Do not ride at high speed. Have a Honda dealer inspect it as soon as possible.","problemIds":["honda-general-wont-start"],"mechanicAdvised":true},
+   {"id":"res-battery","type":"possibleCauses","title":"Battery may be weak","summary":"A weak starter sound is a typical sign of a weakened battery.","causes":[{"text":"Weakened battery","why":"Weak cranking suggests low power."}],"checks":["On a kick-start model, if the engine starts with the kick pedal but the starter is weak, the battery is likely weak."],"recommendedAction":"Recharge with a motorcycle battery charger, or have a Honda dealer inspect it.","problemIds":["honda-general-wont-start"],"mechanicAdvised":true},
+   {"id":"res-dealer","type":"stop","title":"Not sure? Have it inspected","summary":"The simple checks did not find the cause.","causes":[{"text":"Cause not identified by simple checks","why":"Repeated cranking or removing parts can cause more damage."}],"checks":[],"recommendedAction":"Stop trying to start it. Take it to a reliable dealer or mechanic.","problemIds":["honda-general-wont-start"],"mechanicAdvised":true}
+  ]},
+
+ {"id":"flow-yamaha-general-hard-starting","title":"Hard starting (any Yamaha scooter, draft)","description":"Draft flow based on Yamaha manuals for other models. Check your own manual.","motorcycleIds":["yamaha-general"],"startQuestionId":"q-fuel","sourceIds":["src-yamaha-chart"],"reviewStatus":"draft",
+  "questions":[
+   {"id":"q-fuel","text":"Is there fuel in the tank?","options":[
+     {"label":"Yes","next":{"questionId":"q-turn"}},
+     {"label":"No, or I am not sure","next":{"resultId":"res-fuel"}}]},
+   {"id":"q-turn","text":"When you use the electric starter, how does the engine turn over?","options":[
+     {"label":"Quickly, but does not start","next":{"resultId":"res-ign"}},
+     {"label":"Slowly","next":{"resultId":"res-batt"}},
+     {"label":"It does not turn","next":{"resultId":"res-nocrank"}}]}
+  ],
+  "results":[
+   {"id":"res-fuel","type":"possibleCauses","title":"Fuel","summary":"Draft guidance.","causes":[{"text":"No fuel","why":"The chart starts with the fuel level."}],"checks":["Refuel outdoors with the engine off."],"recommendedAction":"Refuel and try again.","problemIds":["yamaha-general-hard-starting"],"mechanicAdvised":false},
+   {"id":"res-ign","type":"possibleCauses","title":"Ignition or compression","summary":"Draft guidance, not a confirmed fault.","causes":[{"text":"Spark plug or ignition problem","why":"A fast-turning engine that does not start points past the battery."},{"text":"Low compression","why":"The chart includes a compression check."}],"checks":[],"recommendedAction":"Have a Yamaha dealer or mechanic check the plug, ignition and compression.","problemIds":["yamaha-general-hard-starting"],"mechanicAdvised":true},
+   {"id":"res-batt","type":"possibleCauses","title":"Battery","summary":"Draft guidance, not a confirmed fault.","causes":[{"text":"Weak battery or loose battery leads","why":"The chart treats slow turning as a battery sign."}],"checks":["Check the battery lead connections."],"recommendedAction":"Charge the battery if necessary. If it does not help, have a mechanic check it.","problemIds":["yamaha-general-hard-starting"],"mechanicAdvised":true},
+   {"id":"res-nocrank","type":"stop","title":"Have the starting system checked","summary":"The starter circuit has several parts.","causes":[{"text":"Starter circuit fault, switch, fuse or battery","why":"Yamaha service manuals list several parts to check."}],"checks":[],"recommendedAction":"Take it to a Yamaha dealer or reliable mechanic.","problemIds":["yamaha-general-hard-starting"],"mechanicAdvised":true}
+  ]}
+]
