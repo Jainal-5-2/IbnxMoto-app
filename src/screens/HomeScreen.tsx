@@ -1,5 +1,5 @@
 import React, { useCallback, useState } from 'react';
-import { Text, View } from 'react-native';
+import { Image, StyleSheet, Text, View } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
 import { BrandCard } from '../components/cards';
 import { Button, Card, Disclaimer, Row, Screen, SearchBar, SectionHeader } from '../components/ui';
@@ -8,7 +8,7 @@ import { useNav } from '../navigation/useNav';
 import { getBrands, getMaintenanceTopic, getMotorcycle, getMotorcycleLabel, getProblem } from '../services/dataService';
 import { loadRecent } from '../storage/preferencesStorage';
 import { APP_NAME, DISCLAIMER } from '../config';
-import { colors, spacing, type } from '../theme';
+import { colors, radius, spacing, type } from '../theme';
 import { FavoriteItem } from '../types';
 
 export default function HomeScreen() {
@@ -18,16 +18,25 @@ export default function HomeScreen() {
   const go = (tab: string) => (nav as any).navigate(tab);
 
   const recentRows = recent.map((r) => {
-    if (r.type === 'motorcycle') { const m = getMotorcycle(r.id); return m ? { key: 'm' + r.id, title: getMotorcycleLabel(m), go: () => nav.navigate('MotorcycleDetails', { motorcycleId: r.id }) } : null; }
-    if (r.type === 'problem') { const p = getProblem(r.id); return p ? { key: 'p' + r.id, title: p.title, go: () => nav.navigate('ProblemDetails', { problemId: r.id }) } : null; }
+    if (r.type === 'motorcycle') { const m = getMotorcycle(r.id); return m ? { key: 'm' + r.id, title: getMotorcycleLabel(m), kind: 'Motorcycle', go: () => nav.navigate('MotorcycleDetails', { motorcycleId: r.id }) } : null; }
+    if (r.type === 'problem') { const p = getProblem(r.id); return p ? { key: 'p' + r.id, title: p.title, kind: 'Problem', go: () => nav.navigate('ProblemDetails', { problemId: r.id }) } : null; }
     const t = getMaintenanceTopic(r.id);
-    return t ? { key: 't' + r.id, title: t.title, go: () => nav.navigate('MaintenanceDetails', { topicId: r.id }) } : null;
-  }).filter(Boolean) as { key: string; title: string; go: () => void }[];
+    return t ? { key: 't' + r.id, title: t.title, kind: 'Maintenance', go: () => nav.navigate('MaintenanceDetails', { topicId: r.id }) } : null;
+  }).filter(Boolean) as { key: string; title: string; kind: string; go: () => void }[];
 
   return (
     <Screen>
-      <Text style={type.screenTitle}>{APP_NAME}</Text>
-      <Text style={[type.body, { marginBottom: spacing.lg }]}>Motorcycle troubleshooting and maintenance reference.</Text>
+      <Row style={styles.header}>
+        <View style={styles.logoBadge}>
+          <Image source={require('../../assets/logo.jpg')} style={styles.logoImage} resizeMode="contain" />
+         
+        </View>
+        <View style={{ flex: 1 }}>
+          <Text style={type.screenTitle}>{APP_NAME}</Text>
+          <Text style={type.caption}>Motorcycle troubleshooting and maintenance reference.</Text>
+        </View>
+      </Row>
+
       <SearchBar onPress={() => go('Search')} />
       <View style={{ gap: spacing.md, marginTop: spacing.lg }}>
         <Button icon="bike" label="Browse Motorcycles" onPress={() => nav.navigate('BrandList')} />
@@ -56,7 +65,15 @@ export default function HomeScreen() {
         <>
           <SectionHeader title="Recently viewed" />
           {recentRows.map((r) => (
-            <Card key={r.key} onPress={r.go} accessibilityLabel={r.title}><Text style={type.cardTitle}>{r.title}</Text></Card>
+            <Card key={r.key} onPress={r.go} accessibilityLabel={r.title}>
+              <Row>
+                <View style={{ flex: 1 }}>
+                  <Text style={type.cardTitle}>{r.title}</Text>
+                  <Text style={[type.caption, { marginTop: 2 }]}>{r.kind}</Text>
+                </View>
+                <Icon name="chevron" color={colors.textSecondary} />
+              </Row>
+            </Card>
           ))}
         </>
       ) : null}
@@ -64,3 +81,25 @@ export default function HomeScreen() {
     </Screen>
   );
 }
+
+const styles = StyleSheet.create({
+  header: {
+    gap: spacing.md,
+    marginBottom: spacing.lg,
+    alignItems: 'center',
+  },
+  logoBadge: {
+    width: 48,
+    height: 48,
+    borderRadius: radius.lg,
+    backgroundColor: colors.darkSurface,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 1,
+    borderColor: colors.border,
+  },
+  logoImage: {
+    width: 34,
+    height: 34,
+  },
+});

@@ -1,13 +1,32 @@
 import React from 'react';
-import { Text, View } from 'react-native';
+import { Image, ImageSourcePropType, StyleSheet, Text, View } from 'react-native';
 import { Badge, Card, Row, Tone } from './ui';
 import { Icon } from './Icon';
-import { colors, spacing, type } from '../theme';
+import { colors, radius, spacing, type } from '../theme';
 import { Brand, Difficulty, Mechanic, Motorcycle, Problem, ReviewStatus } from '../types';
 import { getBrand, getCategory } from '../services/dataService';
 
 const diffTone: Record<Difficulty, Tone> = { beginner: 'success', intermediate: 'warning', advanced: 'danger' };
 const diffLabel: Record<Difficulty, string> = { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced' };
+
+// Add local brand banner images here when ready:
+// Example: honda: require('../../assets/brands/honda.jpg'),
+const BRAND_IMAGES: Record<string, ImageSourcePropType> = {
+  honda: require('../../assets/honda.png'),
+  yamaha: require('../../assets/yamaha.png'),
+  suzuki: require('../../assets/suzuki.png'),
+  kawasaki: require('../../assets/kawasaki.png'),
+};
+
+// Add local motorcycle banner images here when ready:
+// Example: 'honda-click-125i': require('../../assets/motorcycles/click-125i.png'),
+const MOTORCYCLE_IMAGES: Record<string, ImageSourcePropType> = {
+  "honda-click-125i-ph": require('../../assets/motorcycles/honda-click-125i-ph.jpeg'),
+  "honda-general": require('../../assets/honda.png'),
+  "yamaha-mio-i-125": require('../../assets/motorcycles/yamaha-mio-i-125.jpeg'),
+  "yamaha-aerox-155": require('../../assets/motorcycles/yamaha-aerox-155.jpeg'),
+  "yamaha-general": require('../../assets/yamaha.png'),
+};
 
 export function DifficultyBadge({ difficulty }: { difficulty: Difficulty }) {
   return <Badge label={diffLabel[difficulty]} tone={diffTone[difficulty]} icon="wrench" />;
@@ -19,8 +38,21 @@ export function ReviewBadge({ status }: { status: ReviewStatus }) {
 }
 
 export function BrandCard({ brand, onPress }: { brand: Brand; onPress: () => void }) {
+  const bannerSource = BRAND_IMAGES[brand.id];
+
   return (
     <Card onPress={onPress} accessibilityLabel={`Brand ${brand.name}`}>
+      <View style={styles.bannerContainer}>
+        {bannerSource ? (
+          <Image source={bannerSource} style={styles.bannerImage} resizeMode="cover" />
+        ) : (
+          <View style={styles.bannerPlaceholder}>
+            <Icon name="bike" size={28} color={colors.primaryDark} />
+            <Text style={[type.caption, styles.placeholderText]}>{brand.name} Banner</Text>
+          </View>
+        )}
+      </View>
+
       <Row>
         <Icon name="bike" size={22} color={colors.primaryDark} />
         <Text style={[type.cardTitle, { flex: 1 }]}>{brand.name}</Text>
@@ -33,11 +65,26 @@ export function BrandCard({ brand, onPress }: { brand: Brand; onPress: () => voi
 
 export function MotorcycleCard({ motorcycle, onPress }: { motorcycle: Motorcycle; onPress: () => void }) {
   const brand = getBrand(motorcycle.brandId)?.name ?? '';
+  const bannerSource = MOTORCYCLE_IMAGES[motorcycle.id];
   const meta = motorcycle.isGeneral
     ? 'General guidance'
     : [motorcycle.category, motorcycle.displacementCc ? `${motorcycle.displacementCc} cc` : null].filter(Boolean).join(' \u00B7 ');
+
   return (
     <Card onPress={onPress} accessibilityLabel={`${brand} ${motorcycle.name}`}>
+      <View style={styles.bannerContainer}>
+        {bannerSource ? (
+          <Image source={bannerSource} style={styles.bannerImage} resizeMode="cover" />
+        ) : (
+          <View style={styles.bannerPlaceholder}>
+            <Icon name="bike" size={28} color={colors.primaryDark} />
+            <Text style={[type.caption, styles.placeholderText]}>
+              {brand ? `${brand} ` : ''}{motorcycle.name}
+            </Text>
+          </View>
+        )}
+      </View>
+
       <Row>
         <View style={{ flex: 1 }}>
           <Text style={type.cardTitle}>{brand} {motorcycle.name}</Text>
@@ -84,3 +131,31 @@ export function MechanicCard({ mechanic, onPress }: { mechanic: Mechanic; onPres
     </Card>
   );
 }
+
+const styles = StyleSheet.create({
+  bannerContainer: {
+    height: 112,
+    borderRadius: radius.md,
+    overflow: 'hidden',
+    marginBottom: spacing.md,
+    backgroundColor: colors.background,
+    borderWidth: 1,
+    borderColor: colors.border,
+  },
+  bannerImage: {
+    width: '100%',
+    height: '100%',
+    objectFit: 'cover',
+  },
+  bannerPlaceholder: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.xs,
+    backgroundColor: colors.background,
+  },
+  placeholderText: {
+    color: colors.textSecondary,
+    fontWeight: '600',
+  },
+});
