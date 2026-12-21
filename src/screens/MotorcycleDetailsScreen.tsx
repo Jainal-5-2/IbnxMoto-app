@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { Text, View } from 'react-native';
+import { Image, ImageSourcePropType, StyleSheet, Text, View } from 'react-native';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { ReviewBadge } from '../components/cards';
 import { ContactMechanic } from '../components/ContactMechanic';
@@ -10,6 +10,18 @@ import { pushRecent } from '../storage/preferencesStorage';
 import { spacing, type } from '../theme';
 import { RootStackParamList } from '../types';
 
+const MOTORCYCLE_IMAGES: Record<string, ImageSourcePropType> = {
+  "honda-click-125i-ph": require('../../assets/motorcycles/honda-click-125i-ph.jpeg'),
+  "honda-general": require('../../assets/honda.png'),
+  "yamaha-mio-i-125": require('../../assets/motorcycles/yamaha-mio-i-125.jpeg'),
+  "yamaha-aerox-155": require('../../assets/motorcycles/yamaha-aerox-155.jpeg'),
+  "yamaha-general": require('../../assets/yamaha.png'),
+  "suzuki-raider-r150-fi": require('../../assets/motorcycles/suzuki-raider-r150-fi.png'),
+  "suzuki-burgman-street": require('../../assets/motorcycles/suzuki-burgman-street.png'),
+  "kawasaki-rouser-ns125-fi": require('../../assets/motorcycles/kawasaki-rouser-ns125-fi.png'),
+  "kawasaki-barako-ii": require('../../assets/motorcycles/kawasaki-barako-ii.png'),
+};
+
 export default function MotorcycleDetailsScreen({ navigation, route }: NativeStackScreenProps<RootStackParamList, 'MotorcycleDetails'>) {
   const m = getMotorcycle(route.params.motorcycleId);
   useEffect(() => { if (m) pushRecent({ type: 'motorcycle', id: m.id }); }, [m]);
@@ -19,9 +31,23 @@ export default function MotorcycleDetailsScreen({ navigation, route }: NativeSta
   const problems = getProblemsForMotorcycle(m.id);
   const flows = getFlowsForMotorcycle(m.id);
   const topics = getMaintenanceForMotorcycle(m.id);
+  const imageSource = MOTORCYCLE_IMAGES[m.id];
 
   return (
     <Screen>
+      {imageSource ? (
+        <Image
+          source={imageSource}
+          style={styles.heroImage}
+          resizeMode="cover"
+          accessibilityLabel={`${brand} ${m.name}`}
+        />
+      ) : (
+        <View style={styles.placeholder}>
+          <Text style={type.caption}>No photo available</Text>
+        </View>
+      )}
+
       <Text style={type.screenTitle}>{brand} {m.name}</Text>
       {m.variant ? <Text style={type.body}>{m.variant}</Text> : null}
       <Row style={{ marginTop: spacing.sm, flexWrap: 'wrap' }}>
@@ -81,3 +107,24 @@ export default function MotorcycleDetailsScreen({ navigation, route }: NativeSta
     </Screen>
   );
 }
+
+const styles = StyleSheet.create({
+  heroImage: {
+    width: '100%',
+    height: 220,
+    borderRadius: 16,
+    marginBottom: spacing.lg,
+    backgroundColor: '#F1F5F9',
+  },
+  placeholder: {
+    width: '100%',
+    height: 220,
+    borderRadius: 16,
+    marginBottom: spacing.lg,
+    backgroundColor: '#F1F5F9',
+    borderWidth: 1,
+    borderColor: '#E2E8F0',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+});

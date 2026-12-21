@@ -26,6 +26,10 @@ const MOTORCYCLE_IMAGES: Record<string, ImageSourcePropType> = {
   "yamaha-mio-i-125": require('../../assets/motorcycles/yamaha-mio-i-125.jpeg'),
   "yamaha-aerox-155": require('../../assets/motorcycles/yamaha-aerox-155.jpeg'),
   "yamaha-general": require('../../assets/yamaha.png'),
+  "suzuki-raider-r150-fi": require('../../assets/motorcycles/suzuki-raider-r150-fi.png'),
+  "suzuki-burgman-street": require('../../assets/motorcycles/suzuki-burgman-street.png'),
+  "kawasaki-rouser-ns125-fi": require('../../assets/motorcycles/kawasaki-rouser-ns125-fi.png'),
+  "kawasaki-barako-ii": require('../../assets/motorcycles/kawasaki-barako-ii.png'),
 };
 
 export function DifficultyBadge({ difficulty }: { difficulty: Difficulty }) {

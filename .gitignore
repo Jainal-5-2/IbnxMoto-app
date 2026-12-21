@@ -40,3 +40,5 @@ yarn-error.*
 /ios
 /android
 digest.txt
+
+motorcycle_candidates
