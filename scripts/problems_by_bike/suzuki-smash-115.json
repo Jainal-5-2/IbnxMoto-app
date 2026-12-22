@@ -1,0 +1,215 @@
+[
+  {
+    "id": "smash-115-chain-slack",
+    "title": "Loose or rattling drive chain",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "suzuki-smash-115"
+    ],
+    "description": "The drive chain rattles over bumps or during acceleration.",
+    "symptoms": [
+      "Chain slapping sound",
+      "Jerky acceleration"
+    ],
+    "possibleCauses": [
+      "Dry chain",
+      "Normal stretch",
+      "Worn sprockets"
+    ],
+    "diagnosticSteps": [
+      "Measure chain slack on center stand."
+    ],
+    "solutions": [
+      "Clean, lube, and adjust chain slack to spec."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Wrenches",
+      "Chain lube",
+      "Ruler"
+    ],
+    "warnings": [
+      "Never lube chain with engine running."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "smash 115",
+      "chain",
+      "slack",
+      "rattle"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "smash-115-hard-starting",
+    "title": "Hard starting or stalling at idle",
+    "categoryId": "starting-system",
+    "motorcycleIds": [
+      "suzuki-smash-115"
+    ],
+    "description": "The Smash 115 is hard to start or dies at idle.",
+    "symptoms": [
+      "Multiple kicks/cranks needed",
+      "Stalls at stops"
+    ],
+    "possibleCauses": [
+      "Fouled spark plug",
+      "Dirty air filter",
+      "Dirty carburetor/throttle body"
+    ],
+    "diagnosticSteps": [
+      "Inspect spark plug and air filter."
+    ],
+    "solutions": [
+      "Replace spark plug, clean air filter, and service carburetor/throttle body."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Spark plug wrench",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Let engine cool before removing spark plug."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "smash 115",
+      "hard start",
+      "stalling",
+      "spark plug"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "smash-115-clutch-slip",
+    "title": "Clutch slipping or hard shifting",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "suzuki-smash-115"
+    ],
+    "description": "Engine revs high without matching acceleration or gears feel stiff.",
+    "symptoms": [
+      "High RPM with slow acceleration",
+      "Clunky shifting"
+    ],
+    "possibleCauses": [
+      "Worn clutch plates",
+      "Out-of-adjustment clutch",
+      "Old oil"
+    ],
+    "diagnosticSteps": [
+      "Check oil level and clutch adjustment."
+    ],
+    "solutions": [
+      "Change oil (JASO MA) or replace worn clutch plates."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Wrenches",
+      "Drain pan"
+    ],
+    "warnings": [
+      "Use motorcycle-specific oil."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "smash 115",
+      "clutch",
+      "slipping",
+      "shifting"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "smash-115-brake-squeak",
+    "title": "Weak brakes or squeaking noise",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "suzuki-smash-115"
+    ],
+    "description": "Brakes squeak or require excessive lever/pedal travel.",
+    "symptoms": [
+      "Squeaking when braking",
+      "Long stopping distance"
+    ],
+    "possibleCauses": [
+      "Worn brake pads/shoes",
+      "Loose drum brake adjuster"
+    ],
+    "diagnosticSteps": [
+      "Check pad/shoe thickness and freeplay."
+    ],
+    "solutions": [
+      "Adjust drum brake or replace worn pads/shoes."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Open-end wrench"
+    ],
+    "warnings": [
+      "Do not ride with worn-out brakes."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "smash 115",
+      "brakes",
+      "squeak",
+      "weak"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "smash-115-battery-weak",
+    "title": "Weak battery or dim lights",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "suzuki-smash-115"
+    ],
+    "description": "Electric starter cranks weakly or lights are dim.",
+    "symptoms": [
+      "Slow cranking",
+      "Weak horn/lights"
+    ],
+    "possibleCauses": [
+      "Discharged battery",
+      "Loose terminals"
+    ],
+    "diagnosticSteps": [
+      "Check battery voltage and terminals."
+    ],
+    "solutions": [
+      "Recharge or replace battery and tighten terminals."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Do not jump-start from a car battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "smash 115",
+      "battery",
+      "weak",
+      "electrical"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

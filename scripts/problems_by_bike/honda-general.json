@@ -1,0 +1,263 @@
+[
+  {
+    "id": "honda-general-wont-start",
+    "title": "Engine will not start: simple checks",
+    "categoryId": "starting-system",
+    "motorcycleIds": [
+      "honda-general"
+    ],
+    "description": "Common checks to make when a Honda motorcycle will not start, before assuming a serious fault.",
+    "symptoms": [
+      "Engine does not start",
+      "Starter may crank or may not"
+    ],
+    "possibleCauses": [
+      "Correct starting sequence not followed",
+      "No petrol",
+      "Engine stop switch (kill switch) in the OFF position",
+      "Transmission not in neutral, side stand not fully raised, or brake/clutch lever not pulled where the model requires it",
+      "Fuel valve off or choke not used on a carbureted model",
+      "Weak battery"
+    ],
+    "diagnosticSteps": [
+      "Follow the starting sequence in your owner's manual.",
+      "Turn the ignition On. If the display and indicators do not light, see the no-display entry.",
+      "Check petrol. With no gauge, look in with a flashlight and rock the bike gently. You should hear sloshing if some fuel remains.",
+      "Check the engine stop switch is at RUN.",
+      "Check the transmission is in neutral.",
+      "Check the side stand is fully raised (dirt or rust at its joint can stop it from fully raising).",
+      "Pull the brake lever, or the clutch lever, if your model requires it.",
+      "Fuel-injected model: check whether the check engine light (PGM-FI MIL) stays on.",
+      "Carbureted model: check the fuel valve is ON (use RES only if ON gives no fuel, and wait for fuel to reach the carburetor), and pull the choke if the engine is cold.",
+      "Listen to the starter. A weak sound suggests a weak battery."
+    ],
+    "solutions": [
+      "Correct whichever simple item was wrong and try again calmly.",
+      "Recharge a weak battery with a motorcycle charger, or have a Honda dealer inspect it.",
+      "If the check engine light is on, do not ride at high speed. Have a dealer inspect it soon."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Flashlight (for checking fuel)",
+      "Motorcycle battery charger (for a weak battery)"
+    ],
+    "warnings": [
+      "Do not keep cranking over and over, or start removing parts. This can make things worse.",
+      "Keeping the starter running with a weak battery can run it flat.",
+      "Stop and seek a mechanic if you are unsure what is wrong."
+    ],
+    "relatedProblemIds": [
+      "honda-general-no-display"
+    ],
+    "keywords": [
+      "won't start",
+      "kill switch",
+      "side stand",
+      "choke",
+      "fuel valve",
+      "battery"
+    ],
+    "sourceIds": [
+      "src-honda-global-wont-start"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "honda-general-no-display",
+    "title": "No display or indicators with ignition On",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "honda-general"
+    ],
+    "description": "With the ignition On, the meter and indicators do not light at all.",
+    "symptoms": [
+      "Dark meter",
+      "No indicator lights",
+      "No starter response"
+    ],
+    "possibleCauses": [
+      "Completely exhausted battery",
+      "A failure in the electrical system"
+    ],
+    "diagnosticSteps": [
+      "The cause is not easy to identify at home."
+    ],
+    "solutions": [
+      "Have a Honda dealer inspect and repair it."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Dealer service"
+    ],
+    "warnings": [
+      "Stop and seek a mechanic if you see damaged wiring or smell burning."
+    ],
+    "relatedProblemIds": [
+      "honda-general-wont-start"
+    ],
+    "keywords": [
+      "dead",
+      "no lights",
+      "electrical"
+    ],
+    "sourceIds": [
+      "src-honda-global-wont-start"
+    ],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "honda-general-brake-squeak-weak",
+    "title": "Brakes squeaking or feeling weak",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "honda-general"
+    ],
+    "description": "Brake performance feels spongy or weak, or the brakes squeak when applied.",
+    "symptoms": [
+      "Squeaking or grinding noise when braking",
+      "Longer stopping distance",
+      "Brake lever feels spongy or travels too far"
+    ],
+    "possibleCauses": [
+      "Worn brake pads or brake shoes",
+      "Dust or dirt on the brake disc or drum",
+      "Low brake fluid level or air in the hydraulic brake line",
+      "Improperly adjusted rear drum brake freeplay"
+    ],
+    "diagnosticSteps": [
+      "Inspect the brake pad wear indicator grooves on disc brakes, or the wear indicator arrow on drum brakes.",
+      "Check the brake fluid reservoir level through the sight glass (on disc-brake models).",
+      "Check brake lever freeplay against your owner's manual."
+    ],
+    "solutions": [
+      "Replace worn brake pads or shoes before the metal backing plate damages the disc or drum.",
+      "Adjust rear drum brake freeplay if needed.",
+      "Have a Honda dealer bleed the brakes or top up with the specified DOT 3 or DOT 4 brake fluid."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Owner's manual",
+      "Open-end wrench (for drum brake adjuster nut)"
+    ],
+    "warnings": [
+      "Do not ride with worn-out brakes or a leaking brake line.",
+      "Keep brake fluid off painted surfaces and plastic parts, as it damages finishes."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "brakes",
+      "squeak",
+      "spongy",
+      "brake pads",
+      "honda"
+    ],
+    "sourceIds": [
+      "src-honda-global-wont-start"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-general-engine-stalls-idle",
+    "title": "Engine stalls at idle or low speed",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "honda-general"
+    ],
+    "description": "The motorcycle starts, but stalls when you close the throttle at traffic lights or slow down.",
+    "symptoms": [
+      "Engine dies when coming to a stop",
+      "Unstable or very low idle speed",
+      "Needs throttle input to stay running"
+    ],
+    "possibleCauses": [
+      "Dirty air filter element",
+      "Fouled or worn spark plug",
+      "Dirty throttle body or carburetor",
+      "Low idle speed setting (on adjustable models)"
+    ],
+    "diagnosticSteps": [
+      "Check if the air filter is clogged with dust or oil.",
+      "Check when the spark plug was last replaced.",
+      "Listen for whether the idle speed drops unusually low once warmed up."
+    ],
+    "solutions": [
+      "Clean or replace the air filter element according to your maintenance schedule.",
+      "Replace a fouled or worn spark plug with the specified type.",
+      "Have a Honda dealer clean the throttle body/carburetor and check fuel injection or valve clearance."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Spark plug wrench (if experienced)"
+    ],
+    "warnings": [
+      "Let the engine cool completely before removing the spark plug.",
+      "Do not overtighten the spark plug when reinstalling."
+    ],
+    "relatedProblemIds": [
+      "honda-general-wont-start"
+    ],
+    "keywords": [
+      "stalling",
+      "idle",
+      "dies at stop",
+      "air filter",
+      "spark plug"
+    ],
+    "sourceIds": [
+      "src-honda-global-wont-start"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-general-chain-noise-slack",
+    "title": "Drive chain rattling, slapping, or loose (chain-drive models)",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "honda-general"
+    ],
+    "description": "A rattling or slapping sound comes from the drive chain, especially over bumps or when accelerating.",
+    "symptoms": [
+      "Rattling or slapping noise from the rear wheel area",
+      "Jerky acceleration when opening the throttle",
+      "Visible excessive sag in the drive chain"
+    ],
+    "possibleCauses": [
+      "Normal chain stretch over time",
+      "Dry or unlubricated drive chain",
+      "Worn sprockets or uneven chain wear"
+    ],
+    "diagnosticSteps": [
+      "Place the motorcycle on its center stand (or level ground) with the transmission in neutral.",
+      "Measure the vertical slack at the midpoint of the lower chain run and compare it to your owner's manual.",
+      "Check the chain for rust, stiff links, or dry rollers."
+    ],
+    "solutions": [
+      "Clean and lubricate the chain with motorcycle chain lube.",
+      "Adjust the chain slack to the specification in your owner's manual, keeping the rear wheel aligned.",
+      "Replace the chain and sprockets as a set if they are worn or unevenly stretched."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Ruler or tape measure",
+      "Wrenches for rear axle and adjuster nuts",
+      "Chain cleaner and chain lube"
+    ],
+    "warnings": [
+      "Never clean or lubricate the chain while the engine is running.",
+      "A chain that is too tight can damage the transmission output shaft and bearings."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "chain",
+      "slack",
+      "rattle",
+      "sprocket",
+      "drivetrain"
+    ],
+    "sourceIds": [
+      "src-honda-global-wont-start"
+    ],
+    "reviewStatus": "draft"
+  }
+]

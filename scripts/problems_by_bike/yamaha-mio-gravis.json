@@ -1,0 +1,210 @@
+[
+  {
+    "id": "mio-gravis-cvt-dragging",
+    "title": "CVT dragging and vibration on takeoff",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "yamaha-mio-gravis"
+    ],
+    "description": "The Mio Gravis shudders when accelerating from a stop.",
+    "symptoms": [
+      "Low-speed shudder",
+      "Sluggish takeoff"
+    ],
+    "possibleCauses": [
+      "Clutch dust buildup",
+      "Worn roller weights or V-belt"
+    ],
+    "diagnosticSteps": [
+      "Check CVT service interval and inspect clutch/belt."
+    ],
+    "solutions": [
+      "Clean CVT assembly and replace worn rollers or belt."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not grease clutch shoes or belt."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio gravis",
+      "cvt",
+      "dragging",
+      "vibration"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-gravis-stalling-idle",
+    "title": "Engine stalls at idle or hesitates",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "yamaha-mio-gravis"
+    ],
+    "description": "The engine dies at traffic lights or sputters under throttle.",
+    "symptoms": [
+      "Stalling at stops",
+      "Rough idle"
+    ],
+    "possibleCauses": [
+      "Dirty throttle body",
+      "Clogged air filter",
+      "Fouled spark plug"
+    ],
+    "diagnosticSteps": [
+      "Inspect air filter and spark plug."
+    ],
+    "solutions": [
+      "Clean/replace air filter and spark plug, or clean throttle body."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Spark plug wrench"
+    ],
+    "warnings": [
+      "Let engine cool before removing spark plug."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio gravis",
+      "stalling",
+      "idle",
+      "throttle body"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-gravis-battery-no-start",
+    "title": "Weak battery or no electric start",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "yamaha-mio-gravis"
+    ],
+    "description": "Starter cranks weakly or fails to turn the engine.",
+    "symptoms": [
+      "Slow cranking",
+      "Dim lights"
+    ],
+    "possibleCauses": [
+      "Weak YTZ4V/GTZ4V battery",
+      "Loose terminals"
+    ],
+    "diagnosticSteps": [
+      "Test battery voltage and check terminals."
+    ],
+    "solutions": [
+      "Recharge or replace battery."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Do not jump-start from a car battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio gravis",
+      "battery",
+      "no start"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-gravis-brake-squeak",
+    "title": "Brake squeaking or spongy front brake lever",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "yamaha-mio-gravis"
+    ],
+    "description": "Brakes squeak or front lever feels soft.",
+    "symptoms": [
+      "Squeaking noise",
+      "Soft front brake lever"
+    ],
+    "possibleCauses": [
+      "Worn pads/shoes",
+      "Old brake fluid or air in line"
+    ],
+    "diagnosticSteps": [
+      "Check pad/shoe thickness and fluid level."
+    ],
+    "solutions": [
+      "Replace worn pads/shoes and bleed front brake if spongy."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Wrench",
+      "Bleed hose"
+    ],
+    "warnings": [
+      "Brake fluid damages paint."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio gravis",
+      "brakes",
+      "squeak",
+      "spongy"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-gravis-tire-pressure-wear",
+    "title": "Heavy steering or uneven tire wear",
+    "categoryId": "tires-wheels",
+    "motorcycleIds": [
+      "yamaha-mio-gravis"
+    ],
+    "description": "Steering feels heavy or tires wear unevenly.",
+    "symptoms": [
+      "Heavy steering",
+      "Uneven tread wear"
+    ],
+    "possibleCauses": [
+      "Under-inflated tires",
+      "Worn steering bearings"
+    ],
+    "diagnosticSteps": [
+      "Check cold tire pressures."
+    ],
+    "solutions": [
+      "Inflate tires to spec and inspect steering bearings."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tire pressure gauge"
+    ],
+    "warnings": [
+      "Avoid riding on under-inflated tires."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio gravis",
+      "tires",
+      "steering",
+      "pressure"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

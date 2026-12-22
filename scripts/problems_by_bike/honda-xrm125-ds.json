@@ -1,0 +1,218 @@
+[
+  {
+    "id": "xrm125-ds-chain-slack",
+    "title": "Loose or rattling drive chain",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "honda-xrm125-ds"
+    ],
+    "description": "The drive chain slaps or rattles over bumps and during acceleration.",
+    "symptoms": [
+      "Rattling noise from rear wheel",
+      "Jerky throttle response"
+    ],
+    "possibleCauses": [
+      "Normal chain stretch",
+      "Dry chain",
+      "Worn sprockets"
+    ],
+    "diagnosticSteps": [
+      "Measure chain slack on center stand.",
+      "Check for dry/stiff links."
+    ],
+    "solutions": [
+      "Clean, lubricate, and adjust chain slack to spec."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Wrenches",
+      "Chain lube",
+      "Ruler"
+    ],
+    "warnings": [
+      "Never lubricate the chain while the engine is running."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "xrm125",
+      "chain",
+      "slack",
+      "rattle"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "xrm125-ds-hard-starting",
+    "title": "Hard starting or engine stalls at idle",
+    "categoryId": "starting-system",
+    "motorcycleIds": [
+      "honda-xrm125-ds"
+    ],
+    "description": "The XRM125 DS takes multiple attempts to start or dies at low RPM.",
+    "symptoms": [
+      "Long cranking or multiple kickstarts",
+      "Engine dies at stops"
+    ],
+    "possibleCauses": [
+      "Fouled spark plug",
+      "Dirty air filter",
+      "Weak battery"
+    ],
+    "diagnosticSteps": [
+      "Inspect spark plug and air filter.",
+      "Check battery voltage."
+    ],
+    "solutions": [
+      "Replace spark plug, clean/replace air filter, or charge battery."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Spark plug wrench",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Do not crank continuously for more than 5 seconds."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "xrm125",
+      "hard start",
+      "stalling",
+      "spark plug"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "xrm125-ds-spoke-rim-wobble",
+    "title": "Loose wheel spokes or rim wobble",
+    "categoryId": "tires-wheels",
+    "motorcycleIds": [
+      "honda-xrm125-ds"
+    ],
+    "description": "The wire-spoke wheels feel wobbly or make ticking sounds.",
+    "symptoms": [
+      "Wheel wobble at speed",
+      "Clicking sound from spokes"
+    ],
+    "possibleCauses": [
+      "Loose spoke nipples from rough roads",
+      "Bent rim from potholes"
+    ],
+    "diagnosticSteps": [
+      "Tap spokes gently to check for dull/loose tones.",
+      "Spin wheel to check trueness."
+    ],
+    "solutions": [
+      "Have a mechanic tighten and true the wire-spoke wheels."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Spoke wrench (mechanic recommended)"
+    ],
+    "warnings": [
+      "Riding with loose spokes can cause wheel collapse."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "xrm125",
+      "spokes",
+      "wobble",
+      "rim"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "xrm125-ds-clutch-slipping",
+    "title": "Clutch slipping or hard gear shifting",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "honda-xrm125-ds"
+    ],
+    "description": "Engine revs rise without matching acceleration, or gears feel clunky.",
+    "symptoms": [
+      "High RPM with slow acceleration",
+      "Hard shifting"
+    ],
+    "possibleCauses": [
+      "Worn clutch plates",
+      "Out-of-adjustment clutch",
+      "Wrong/old engine oil"
+    ],
+    "diagnosticSteps": [
+      "Check engine oil level and condition.",
+      "Test clutch engagement."
+    ],
+    "solutions": [
+      "Change oil using JASO MA/MA2 spec or replace worn clutch plates."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Drain pan",
+      "Socket set"
+    ],
+    "warnings": [
+      "Use motorcycle-specific oil; car oil causes clutch slip."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "xrm125",
+      "clutch",
+      "slipping",
+      "shifting"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "xrm125-ds-fork-seal-leak",
+    "title": "Front fork oil seal leaking",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "honda-xrm125-ds"
+    ],
+    "description": "Oil residue appears on the front fork stanchions.",
+    "symptoms": [
+      "Oil rings on fork tubes",
+      "Soft or bouncy front suspension"
+    ],
+    "possibleCauses": [
+      "Worn fork oil seals",
+      "Dirt trapped under dust seal"
+    ],
+    "diagnosticSteps": [
+      "Inspect front fork tubes for wet oil film."
+    ],
+    "solutions": [
+      "Have a mechanic replace the fork oil seals and fork oil."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Mechanic service"
+    ],
+    "warnings": [
+      "Fork oil leaking onto the front brake disc reduces braking power."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "xrm125",
+      "fork seal",
+      "oil leak",
+      "suspension"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

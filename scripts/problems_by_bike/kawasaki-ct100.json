@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ct100-carburetor-overflow",
+    "title": "Carburetor overflowing or engine sputtering",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "kawasaki-ct100"
+    ],
+    "description": "Fuel drips from the carburetor overflow or the engine sputters.",
+    "symptoms": [
+      "Petrol dripping from overflow",
+      "Sputtering or stalling"
+    ],
+    "possibleCauses": [
+      "Dirt in float needle valve",
+      "Clogged jets"
+    ],
+    "diagnosticSteps": [
+      "Turn petcock OFF when parked.",
+      "Drain float bowl to check for dirt."
+    ],
+    "solutions": [
+      "Clean the carburetor, float needle, and jets."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Drain container"
+    ],
+    "warnings": [
+      "Petrol is highly flammable; work outdoors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "ct100",
+      "carburetor",
+      "overflow",
+      "sputter"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "ct100-chain-slack",
+    "title": "Loose or rattling drive chain",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "kawasaki-ct100"
+    ],
+    "description": "The drive chain rattles over bumps or during acceleration.",
+    "symptoms": [
+      "Chain slapping sound",
+      "Jerky acceleration"
+    ],
+    "possibleCauses": [
+      "Dry chain",
+      "Normal stretch",
+      "Worn sprockets"
+    ],
+    "diagnosticSteps": [
+      "Measure chain slack on center stand."
+    ],
+    "solutions": [
+      "Clean, lube, and adjust chain slack to spec."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Wrenches",
+      "Chain lube",
+      "Ruler"
+    ],
+    "warnings": [
+      "Never lube chain with engine running."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "ct100",
+      "chain",
+      "slack",
+      "rattle"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "ct100-hard-cold-start",
+    "title": "Hard starting when cold",
+    "categoryId": "starting-system",
+    "motorcycleIds": [
+      "kawasaki-ct100"
+    ],
+    "description": "The CT100 takes multiple kicks to start in the morning.",
+    "symptoms": [
+      "Hard cold start",
+      "Stalls before warming up"
+    ],
+    "possibleCauses": [
+      "Choke not used",
+      "Fouled spark plug",
+      "Dirty air filter"
+    ],
+    "diagnosticSteps": [
+      "Check choke lever.",
+      "Inspect spark plug and air filter."
+    ],
+    "solutions": [
+      "Use choke when cold, replace spark plug, or clean air filter."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Spark plug wrench"
+    ],
+    "warnings": [
+      "Turn choke off once warmed up."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "ct100",
+      "cold start",
+      "choke",
+      "spark plug"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "ct100-drum-brake-weak",
+    "title": "Weak drum brakes or squeaking",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "kawasaki-ct100"
+    ],
+    "description": "Brakes squeak or require excessive lever/pedal travel.",
+    "symptoms": [
+      "Squeaking when braking",
+      "Long stopping distance"
+    ],
+    "possibleCauses": [
+      "Worn brake shoes",
+      "Loose adjuster nut"
+    ],
+    "diagnosticSteps": [
+      "Check wear indicators and freeplay."
+    ],
+    "solutions": [
+      "Adjust brake freeplay or replace worn brake shoes."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Open-end wrench"
+    ],
+    "warnings": [
+      "Do not ride with worn-out brake shoes."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "ct100",
+      "drum brake",
+      "weak",
+      "squeak"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "ct100-clutch-slip",
+    "title": "Clutch slipping under load",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "kawasaki-ct100"
+    ],
+    "description": "Engine revs up without pulling strongly.",
+    "symptoms": [
+      "High RPM with slow acceleration"
+    ],
+    "possibleCauses": [
+      "Worn clutch plates",
+      "Insufficient clutch cable freeplay"
+    ],
+    "diagnosticSteps": [
+      "Check clutch lever freeplay."
+    ],
+    "solutions": [
+      "Adjust clutch cable freeplay or replace worn clutch plates."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Open-end wrenches"
+    ],
+    "warnings": [
+      "Use motorcycle-specific oil (JASO MA)."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "ct100",
+      "clutch",
+      "slipping"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

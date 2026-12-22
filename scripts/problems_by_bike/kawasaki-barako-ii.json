@@ -1,0 +1,224 @@
+[
+  {
+    "id": "barako-ii-carburetor-overflow-palyado",
+    "title": "Carburetor overflowing or engine running rough (palyado)",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "description": "Fuel drips from the carburetor overflow tube, or the engine stumbles and stalls.",
+    "symptoms": [
+      "Petrol dripping from the carburetor overflow hose",
+      "Strong smell of petrol",
+      "Engine stumbles, sputters, or stalls"
+    ],
+    "possibleCauses": [
+      "Dirt or debris stuck in the carburetor float needle valve",
+      "Water or low-quality fuel in the float bowl",
+      "Clogged pilot or main jet"
+    ],
+    "diagnosticSteps": [
+      "Turn the fuel petcock OFF when parked and check if dripping stops.",
+      "Drain the carburetor float bowl into a clear container to check for water or dirt."
+    ],
+    "solutions": [
+      "Have a mechanic clean the carburetor, float needle, and jets, and install/clean an inline fuel filter."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Container for draining fuel"
+    ],
+    "warnings": [
+      "Petrol is highly flammable. Work outdoors away from sparks and flames."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "barako ii",
+      "barako 175",
+      "carburetor",
+      "overflow",
+      "palyado"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-engine-ticking-lagitik",
+    "title": "Top-end ticking noise (lagitik) or oil starvation",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "description": "A loud metallic ticking or knocking sound from the cylinder head, sometimes caused by improper oil filter installation or restricted oil flow.",
+    "symptoms": [
+      "Loud ticking or clatter from the top end",
+      "Premature rocker arm or camshaft wear"
+    ],
+    "possibleCauses": [
+      "Oil filter installed backwards or missing O-ring",
+      "Clogged oil passage or banjo bolt",
+      "Loose valve clearance",
+      "Low engine oil"
+    ],
+    "diagnosticSteps": [
+      "Check the engine oil level immediately.",
+      "Recall if the oil filter was recently replaced."
+    ],
+    "solutions": [
+      "Have a mechanic verify correct oil filter orientation, clean oil passages/banjo bolts, and adjust valve clearances."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Mechanic service"
+    ],
+    "warnings": [
+      "Running with restricted oil flow will rapidly destroy the camshaft and rocker arms."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "barako ii",
+      "barako 175",
+      "lagitik",
+      "oil filter",
+      "ticking"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-timing-chain-slack",
+    "title": "Loose timing chain rattle and loss of pulling power",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "description": "A rattling sound from the engine side accompanied by weak pulling power, especially under heavy tricycle/sidecar loads.",
+    "symptoms": [
+      "Metallic rattle from the timing chain side",
+      "Sluggish acceleration or loss of power"
+    ],
+    "possibleCauses": [
+      "Stretched timing chain",
+      "Worn timing chain tensioner or guides"
+    ],
+    "diagnosticSteps": [
+      "Listen for chain slap at idle and when revving."
+    ],
+    "solutions": [
+      "Have a mechanic inspect and replace the timing chain and tensioner if worn."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Mechanic service"
+    ],
+    "warnings": [
+      "A severely loose timing chain can jump teeth and cause engine damage."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "barako ii",
+      "barako 175",
+      "timing chain",
+      "loss of power"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-throttle-cable-snap",
+    "title": "Stiff throttle or snapped throttle cable",
+    "categoryId": "other",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "description": "The throttle grip feels heavy, sticks, or suddenly goes slack because the cable frayed or snapped.",
+    "symptoms": [
+      "Stiff or sticky throttle twist",
+      "Throttle grip spins freely with no engine response"
+    ],
+    "possibleCauses": [
+      "Dry or rusted inner throttle cable",
+      "Frayed cable strands from heavy daily use"
+    ],
+    "diagnosticSteps": [
+      "Check if the throttle snaps back smoothly when released.",
+      "Inspect the cable ends at the grip and carburetor."
+    ],
+    "solutions": [
+      "Lubricate the cable if it is just stiff.",
+      "Replace a frayed or snapped throttle cable immediately."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Screwdriver",
+      "Wrench",
+      "Cable lube"
+    ],
+    "warnings": [
+      "Never ride with a sticky throttle that does not snap closed."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "barako ii",
+      "barako 175",
+      "throttle cable",
+      "sticky throttle"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-oil-in-air-filter",
+    "title": "Engine oil accumulating in the air filter box",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "description": "Engine oil collects inside the air cleaner housing, soaking the air filter.",
+    "symptoms": [
+      "Oil dripping from the airbox drain tube",
+      "Oil-soaked air filter element",
+      "Sluggish performance or smoke"
+    ],
+    "possibleCauses": [
+      "Overfilled engine oil",
+      "High crankcase pressure from worn piston rings (blow-by)"
+    ],
+    "diagnosticSteps": [
+      "Check the engine oil level to see if it was overfilled.",
+      "Inspect the air filter element for oil saturation."
+    ],
+    "solutions": [
+      "Drain excess oil to the proper level and clean/replace the air filter.",
+      "If the oil level is correct and oil keeps entering the airbox, have a mechanic perform a compression test."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Drain pan"
+    ],
+    "warnings": [
+      "Do not overfill engine oil during oil changes."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "barako ii",
+      "barako 175",
+      "air filter",
+      "oil in airbox"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

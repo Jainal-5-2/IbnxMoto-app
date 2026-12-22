@@ -1,0 +1,258 @@
+[
+  {
+    "id": "adv160-cvt-dragging-vibration",
+    "title": "CVT dragging and heavy vibration during initial acceleration",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "honda-adv160"
+    ],
+    "description": "The scooter shudders, vibrates heavily from the footboard to the handlebars, or feels like it is slipping when taking off from a stop.",
+    "symptoms": [
+      "Strong vibration or judder at low RPM when accelerating from a stop",
+      "Whining or grinding noise coming from the CVT cover",
+      "Sluggish initial throttle response"
+    ],
+    "possibleCauses": [
+      "Accumulated clutch dust and glazing on the clutch shoes and clutch bell",
+      "Worn or flat-spotted roller weights (flyballs) and slide pieces",
+      "Worn or stretched CVT drive belt"
+    ],
+    "diagnosticSteps": [
+      "Remove the CVT cover and inspect the clutch bell and clutch lining for glazing or heavy dust buildup.",
+      "Check the roller weights for flat spots and inspect the drive belt for cracks or fraying."
+    ],
+    "solutions": [
+      "Clean the CVT assembly, lightly sand glazed clutch shoes/bell, and blow out dust.",
+      "Replace worn roller weights, slide pieces, or the CVT belt with genuine Honda parts."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Socket wrench set",
+      "Impact wrench or CVT holder",
+      "Compressed air or brush"
+    ],
+    "warnings": [
+      "Do not apply grease or oil to the clutch shoes, clutch bell, or drive belt."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "adv160",
+      "adv 160",
+      "cvt",
+      "dragging",
+      "vibration",
+      "clutch bell",
+      "flyball"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-engine-overheating",
+    "title": "Engine overheating or coolant temperature warning",
+    "categoryId": "cooling",
+    "motorcycleIds": [
+      "honda-adv160"
+    ],
+    "description": "The engine runs hotter than normal, or the high coolant temperature warning indicator lights up on the instrument cluster.",
+    "symptoms": [
+      "High coolant temperature warning light on the dashboard",
+      "Coolant boiling or overflowing from the reserve tank",
+      "Loss of power during heavy traffic or long climbs"
+    ],
+    "possibleCauses": [
+      "Low coolant level or air pockets trapped in the cooling system",
+      "Faulty radiator cap failing to hold pressure",
+      "Stuck thermostat or failing water pump"
+    ],
+    "diagnosticSteps": [
+      "Wait for the engine to cool completely, then check the coolant level in both the reserve tank and radiator.",
+      "Inspect the radiator cap seal for wear and check hoses for leaks.",
+      "Verify that the radiator fins are not clogged with mud or debris."
+    ],
+    "solutions": [
+      "Top up with Honda PRE-MIX COOLANT and bleed any trapped air from the system.",
+      "Replace a faulty radiator cap or clean clogged radiator fins.",
+      "Have a mechanic inspect and replace the thermostat or water pump if circulation is blocked."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Funnel",
+      "Clean rag"
+    ],
+    "warnings": [
+      "Never open the radiator cap while the engine is hot; pressurized hot coolant can cause severe burns."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "adv160",
+      "adv 160",
+      "overheat",
+      "coolant",
+      "radiator",
+      "thermostat"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-brake-fade-squeaking",
+    "title": "Soft brake lever feel, brake fade, or squeaking",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "honda-adv160"
+    ],
+    "description": "Braking feels spongy or inconsistent, requires more lever travel, or produces squeaking noises during deceleration.",
+    "symptoms": [
+      "Spongy or soft front/rear brake lever",
+      "Reduced stopping power after repeated braking",
+      "High-pitched squeaking from the brake calipers"
+    ],
+    "possibleCauses": [
+      "Worn brake pads or glazed pad surfaces",
+      "Old, moisture-contaminated, or boiling DOT 3/DOT 4 brake fluid",
+      "Air bubbles in the hydraulic brake lines"
+    ],
+    "diagnosticSteps": [
+      "Inspect front and rear brake pad thickness through the caliper.",
+      "Check the brake fluid sight glass for dark, cloudy fluid or low fluid level.",
+      "Inspect the brake discs for scoring or warping."
+    ],
+    "solutions": [
+      "Replace worn brake pads and clean the brake caliper pistons.",
+      "Flush and bleed the brake system using fresh Honda DOT 3 or DOT 4 brake fluid."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Allen/hex keys",
+      "8mm wrench",
+      "Clear bleed hose",
+      "Catch bottle"
+    ],
+    "warnings": [
+      "Brake fluid damages painted surfaces and plastics; wipe spills immediately.",
+      "Use only DOT 3 or DOT 4 fluid from a sealed container."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "adv160",
+      "adv 160",
+      "brakes",
+      "brake fade",
+      "squeak",
+      "brake fluid",
+      "brake pads"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-stiff-suspension-ride",
+    "title": "Stiff rear suspension and harsh ride over bumps",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "honda-adv160"
+    ],
+    "description": "The scooter feels overly firm on rough roads, transmitting sharp jolts to the rider's seat and handlebars.",
+    "symptoms": [
+      "Harsh impact felt over potholes or speed bumps",
+      "Handlebar vibration on uneven pavement",
+      "Unsettled rear end when riding solo without a pillion"
+    ],
+    "possibleCauses": [
+      "Factory suspension setup tuned firmer for stability and dual-sport styling",
+      "Incorrect tyre pressure (overinflated tyres)",
+      "Loose or improperly torqued suspension mounting bolts"
+    ],
+    "diagnosticSteps": [
+      "Check tyre pressures against the recommended spec (29 psi front, 36 psi rear).",
+      "Inspect the rear twin shocks for oil leaks or damaged bushings.",
+      "Check that front fork and rear shock fasteners are properly torqued."
+    ],
+    "solutions": [
+      "Set tyre pressures accurately to specification.",
+      "Verify suspension fastener torque and replace worn bushings if needed.",
+      "Consider aftermarket progressive springs or adjustable rear shocks if riding solo on rough roads."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tyre pressure gauge",
+      "Torque wrench",
+      "Socket set"
+    ],
+    "warnings": [
+      "Do not underinflate tyres below recommended pressure to soften the ride, as this risks rim damage and poor handling."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "adv160",
+      "adv 160",
+      "suspension",
+      "stiff",
+      "shock",
+      "handlebar vibration"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-battery-smart-key-no-start",
+    "title": "Battery drain or smart key failing to unlock/start",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "honda-adv160"
+    ],
+    "description": "The scooter fails to crank, the smart key knob will not turn, or the electrical system loses power.",
+    "symptoms": [
+      "Ignition knob does not respond when pressing the starter/knob",
+      "Dim dashboard display or rapid clicking when trying to start",
+      "Idling Stop System (ISS) stops working"
+    ],
+    "possibleCauses": [
+      "Weak or discharged 12V motorcycle battery",
+      "Low battery in the Honda Smart Key fob",
+      "Parasitic drain from aftermarket accessories (aux lights, GPS, chargers)"
+    ],
+    "diagnosticSteps": [
+      "Test the motorcycle battery voltage with a multimeter (should be ~12.6V or higher at rest).",
+      "Check the Smart Key fob LED indicator when pressing the button.",
+      "Inspect battery terminals for corrosion or loose connections."
+    ],
+    "solutions": [
+      "Recharge or replace the 12V battery if it fails to hold a charge.",
+      "Replace the coin-cell battery inside the Smart Key fob.",
+      "Wire aftermarket accessories through a switched ignition relay rather than directly to the battery."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Screwdriver",
+      "Small flathead tool (for key fob)"
+    ],
+    "warnings": [
+      "Always disconnect the negative (-) battery terminal first when removing the battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "adv160",
+      "adv 160",
+      "battery",
+      "smart key",
+      "no start",
+      "electrical"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]
