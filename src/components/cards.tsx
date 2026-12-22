@@ -4,7 +4,7 @@ import { Badge, Card, Row, Tone } from './ui';
 import { Icon } from './Icon';
 import { colors, radius, spacing, type } from '../theme';
 import { Brand, Difficulty, Mechanic, Motorcycle, Problem, ReviewStatus } from '../types';
-import { getBrand, getCategory } from '../services/dataService';
+import { getBrand, getCategory, MOTORCYCLE_IMAGES } from '../services/dataService';
 
 const diffTone: Record<Difficulty, Tone> = { beginner: 'success', intermediate: 'warning', advanced: 'danger' };
 const diffLabel: Record<Difficulty, string> = { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced' };
@@ -16,20 +16,6 @@ const BRAND_IMAGES: Record<string, ImageSourcePropType> = {
   yamaha: require('../../assets/yamaha.png'),
   suzuki: require('../../assets/suzuki.png'),
   kawasaki: require('../../assets/kawasaki.png'),
-};
-
-// Add local motorcycle banner images here when ready:
-// Example: 'honda-click-125i': require('../../assets/motorcycles/click-125i.png'),
-const MOTORCYCLE_IMAGES: Record<string, ImageSourcePropType> = {
-  "honda-click-125i-ph": require('../../assets/motorcycles/honda-click-125i-ph.jpeg'),
-  "honda-general": require('../../assets/honda.png'),
-  "yamaha-mio-i-125": require('../../assets/motorcycles/yamaha-mio-i-125.jpeg'),
-  "yamaha-aerox-155": require('../../assets/motorcycles/yamaha-aerox-155.jpeg'),
-  "yamaha-general": require('../../assets/yamaha.png'),
-  "suzuki-raider-r150-fi": require('../../assets/motorcycles/suzuki-raider-r150-fi.png'),
-  "suzuki-burgman-street": require('../../assets/motorcycles/suzuki-burgman-street.png'),
-  "kawasaki-rouser-ns125-fi": require('../../assets/motorcycles/kawasaki-rouser-ns125-fi.png'),
-  "kawasaki-barako-ii": require('../../assets/motorcycles/kawasaki-barako-ii.png'),
 };
 
 export function DifficultyBadge({ difficulty }: { difficulty: Difficulty }) {

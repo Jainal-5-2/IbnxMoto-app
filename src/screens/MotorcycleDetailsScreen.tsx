@@ -5,22 +5,10 @@ import { ReviewBadge } from '../components/cards';
 import { ContactMechanic } from '../components/ContactMechanic';
 import { FavoriteButton } from '../components/FavoriteButton';
 import { Badge, Button, Card, Row, Screen, SectionHeader, SafetyNotice } from '../components/ui';
-import { getBrand, getFlowsForMotorcycle, getMaintenanceForMotorcycle, getMotorcycle, getProblemsForMotorcycle, getSources } from '../services/dataService';
+import { getBrand, getFlowsForMotorcycle, getMaintenanceForMotorcycle, getMotorcycle, getProblemsForMotorcycle, getSources, MOTORCYCLE_IMAGES } from '../services/dataService';
 import { pushRecent } from '../storage/preferencesStorage';
 import { spacing, type } from '../theme';
 import { RootStackParamList } from '../types';
-
-const MOTORCYCLE_IMAGES: Record<string, ImageSourcePropType> = {
-  "honda-click-125i-ph": require('../../assets/motorcycles/honda-click-125i-ph.jpeg'),
-  "honda-general": require('../../assets/honda.png'),
-  "yamaha-mio-i-125": require('../../assets/motorcycles/yamaha-mio-i-125.jpeg'),
-  "yamaha-aerox-155": require('../../assets/motorcycles/yamaha-aerox-155.jpeg'),
-  "yamaha-general": require('../../assets/yamaha.png'),
-  "suzuki-raider-r150-fi": require('../../assets/motorcycles/suzuki-raider-r150-fi.png'),
-  "suzuki-burgman-street": require('../../assets/motorcycles/suzuki-burgman-street.png'),
-  "kawasaki-rouser-ns125-fi": require('../../assets/motorcycles/kawasaki-rouser-ns125-fi.png'),
-  "kawasaki-barako-ii": require('../../assets/motorcycles/kawasaki-barako-ii.png'),
-};
 
 export default function MotorcycleDetailsScreen({ navigation, route }: NativeStackScreenProps<RootStackParamList, 'MotorcycleDetails'>) {
   const m = getMotorcycle(route.params.motorcycleId);

@@ -11,17 +11,31 @@ from io import BytesIO
 OUTPUT = "motorcycle_candidates"
 os.makedirs(OUTPUT, exist_ok=True)
 
-MOTORCYCLES = {
-    "honda-click-125i-ph": "https://www.zigwheels.ph/new-motorcycles/honda/click-125i/images",
-    "honda-general": "https://www.motoxpress.ph/",
-    "yamaha-mio-i-125": "https://www.zigwheels.ph/new-motorcycles/yamaha/mio-i-125/images",
-    "yamaha-aerox-155": "https://www.zigwheels.ph/new-motorcycles/yamaha/aerox-155/images",
-    "yamaha-general": "https://www.motoxpress.ph/",
-    "suzuki-raider-r150-fi": "https://www.zigwheels.ph/new-motorcycles/suzuki/raider-r150-fi/images",
-    "suzuki-burgman-street": "https://www.zigwheels.ph/new-motorcycles/suzuki/burgman-street/images",
-    "kawasaki-rouser-ns125-fi": "https://www.zigwheels.ph/new-motorcycles/kawasaki/rouser-ns125fi/images",
-    "kawasaki-barako-ii": "https://www.zigwheels.ph/new-motorcycles/kawasaki/barako-ii/images",
-}
+def load_missing_motorcycles(json_path, existing_motorcycles):
+    updated = dict(existing_motorcycles)
+
+    with open(json_path, "r", encoding="utf-8") as f:
+        bikes = json.load(f)
+
+    for bike in bikes:
+        bike_id = bike["id"]
+        if bike_id in updated:
+            continue
+
+        if bike.get("isGeneral"):
+            updated[bike_id] = "https://www.motoxpress.ph/"
+            continue
+
+        # Convert bike name to a URL-friendly slug (e.g., "Mio Gravis" -> "mio-gravis")
+        slug = re.sub(r"[^a-z0-9]+", "-", bike["name"].lower()).strip("-")
+        brand = bike["brandId"]
+        updated[bike_id] = f"https://www.zigwheels.ph/new-motorcycles/{brand}/{slug}/images"
+
+    return updated
+
+MOTORCYCLES = load_missing_motorcycles(
+    "../src/data/motorcycles.json", []
+)
 
 session = requests.Session()
 

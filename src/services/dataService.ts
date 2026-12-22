@@ -1,3 +1,4 @@
+import { ImageSourcePropType } from 'react-native';
 import { ALLOWED_STATUSES } from '../config';
 import {
   Brand, Category, DiagnosisFlow, FlowResult, MaintenanceTopic, Mechanic, MechanicDirectory,
@@ -86,3 +87,28 @@ export function checkDataReferences(): string[] {
   maintenanceRaw.forEach((m) => m.motorcycleIds.forEach((b) => { if (!bikeIds.has(b)) issues.push(`Maintenance ${m.id}: unknown motorcycle ${b}`); }));
   return issues;
 }
+
+
+export const MOTORCYCLE_IMAGES: Record<string, ImageSourcePropType> = {
+  "honda-click-125i-ph": require('../../assets/motorcycles/honda-click-125i-ph.jpeg'),
+  "honda-general": require('../../assets/honda.png'),
+  "yamaha-mio-i-125": require('../../assets/motorcycles/yamaha-mio-i-125.jpeg'),
+  "yamaha-aerox-155": require('../../assets/motorcycles/yamaha-aerox-155.jpeg'),
+  "yamaha-general": require('../../assets/yamaha.png'),
+  "suzuki-raider-r150-fi": require('../../assets/motorcycles/suzuki-raider-r150-fi.png'),
+  "suzuki-burgman-street": require('../../assets/motorcycles/suzuki-burgman-street.png'),
+  "kawasaki-rouser-ns125-fi": require('../../assets/motorcycles/kawasaki-rouser-ns125-fi.png'),
+  "kawasaki-barako-ii": require('../../assets/motorcycles/kawasaki-barako-ii.png'),
+  "honda-beat-fi": require('../../assets/motorcycles/honda-beat-fi.png'),
+  "honda-adv160": require('../../assets/motorcycles/honda-adv160.png'),
+  "honda-pcx160": require('../../assets/motorcycles/honda-pcx160.png'),
+  "honda-xrm125-ds": require('../../assets/motorcycles/honda-xrm125-ds.png'),
+  "honda-tmx125-alpha": require('../../assets/motorcycles/honda-tmx125-alpha.png'),
+  "yamaha-nmax-155": require('../../assets/motorcycles/yamaha-nmax-155.png'),
+  "yamaha-sniper-155": require('../../assets/motorcycles/yamaha-sniper-155.png'),
+  "yamaha-mio-gravis": require('../../assets/motorcycles/yamaha-mio-gravis.jpeg'),
+  "yamaha-mio-fazzio": require('../../assets/motorcycles/yamaha-mio-fazzio.jpeg'),
+  "suzuki-smash-115": require('../../assets/motorcycles/suzuki-smash-115.jpeg'),
+  "suzuki-skydrive-sport": require('../../assets/motorcycles/suzuki-skydrive-sport.jpeg'),
+  "kawasaki-ct100": require('../../assets/motorcycles/kawasaki-ct100.jpeg'),
+};
