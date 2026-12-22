@@ -1,96 +1,3109 @@
 [
- {"id":"flow-click-wont-start","title":"Engine will not start","description":"A step-by-step check when the scooter does not start.","motorcycleIds":["honda-click-125i-ph"],"startQuestionId":"q-ind","sourceIds":["src-honda-click125i-om","src-honda-global-wont-start"],"reviewStatus":"reviewed",
-  "questions":[
-   {"id":"q-ind","text":"Turn the ignition On. Do the display and indicators light up?","options":[
-     {"label":"Yes, they light up","next":{"questionId":"q-seq"}},
-     {"label":"No, everything is dark","next":{"resultId":"res-nopower"}}]},
-   {"id":"q-seq","text":"Did you follow the full starting sequence?","helper":"Centre stand, ignition On, side stand up, rear brake lever squeezed, throttle fully closed, then press the start button.","options":[
-     {"label":"Yes, all of it","next":{"questionId":"q-fuel"}},
-     {"label":"No, or I am not sure","next":{"resultId":"res-sequence"}}]},
-   {"id":"q-fuel","text":"Is there petrol in the tank?","helper":"When only the first segment of the fuel gauge flashes, about 1.2 L remains.","options":[
-     {"label":"Yes","next":{"questionId":"q-mil"}},
-     {"label":"No, or I am not sure","next":{"resultId":"res-fuel"}}]},
-   {"id":"q-mil","text":"Is the engine warning light (PGM-FI MIL) on?","options":[
-     {"label":"Yes, it is on","next":{"resultId":"res-mil"}},
-     {"label":"No, it is off","next":{"questionId":"q-starter"}}]},
-   {"id":"q-starter","text":"What does the starter motor do when you press the start button?","options":[
-     {"label":"It turns the engine over, but the engine does not start","next":{"resultId":"res-spin"}},
-     {"label":"It is weak or slow","next":{"resultId":"res-weak"}},
-     {"label":"Nothing happens","next":{"resultId":"res-nocrank"}}]}
-  ],
-  "results":[
-   {"id":"res-nopower","type":"possibleCauses","title":"No power to the display","summary":"The meter and indicators are not working at all.","causes":[{"text":"Completely discharged battery","why":"A dead battery can leave the meter dark."},{"text":"Electrical system fault or blown fuse","why":"The manual says to check fuses when something electrical stops working."}],"checks":["Check the battery connections for looseness and corrosion.","Inspect the fuses and replace any blown fuse with the same rating."],"recommendedAction":"If the display stays dark, have a Honda dealer inspect the scooter.","problemIds":["click-starter-no-operation","click-blown-fuse","click-battery-weak-dead"],"mechanicAdvised":true},
-   {"id":"res-sequence","type":"possibleCauses","title":"Starting sequence may be the issue","summary":"The Click only cranks when the side stand is up and the rear brake is squeezed.","causes":[{"text":"Starting steps not completed","why":"The starter is blocked unless the safety conditions are met."}],"checks":["Raise the side stand fully.","Squeeze the rear brake lever.","Keep the throttle fully closed, then press the start button."],"recommendedAction":"Repeat the starting sequence from the owner's manual.","problemIds":["click-starter-spins-no-start","click-starter-no-operation"],"mechanicAdvised":false},
-   {"id":"res-fuel","type":"possibleCauses","title":"Low or no fuel","summary":"The engine cannot run without petrol.","causes":[{"text":"Tank empty or nearly empty","why":"The fuel gauge shows low fuel early, and may also show a failure indication."}],"checks":["Open the seat and look at the fuel level.","Refuel outdoors with the engine off."],"recommendedAction":"Refuel, then try the starting sequence again.","problemIds":["click-starter-spins-no-start","click-fuel-gauge-error"],"mechanicAdvised":false},
-   {"id":"res-mil","type":"stop","title":"Stop and seek professional help","summary":"The PGM-FI warning light points to a possible fuel-injection fault.","causes":[{"text":"A fault in the programmed fuel-injection system","why":"The warning light is on."}],"checks":[],"recommendedAction":"Do not keep trying to start or ride at speed. Contact a Honda dealer.","problemIds":["click-mil-on"],"mechanicAdvised":true},
-   {"id":"res-spin","type":"possibleCauses","title":"Cranks but does not start","summary":"These are possible causes. They are not a confirmed fault.","causes":[{"text":"Starting technique or a flooded engine","why":"The manual has a specific procedure for hard starting."},{"text":"A fuel-injection problem","why":"This is more likely if the warning light has come on at any point."}],"checks":["Wait 10 seconds between attempts. Do not crank for more than 5 seconds at a time.","Try the manual's hard-starting procedure once."],"recommendedAction":"If it still does not start, have a Honda dealer inspect the scooter.","problemIds":["click-starter-spins-no-start","click-mil-on"],"mechanicAdvised":true},
-   {"id":"res-weak","type":"possibleCauses","title":"Battery may be weak","summary":"A weak starter sound often means a weak battery.","causes":[{"text":"Low or discharged battery","why":"Weak cranking is the typical sign."},{"text":"Loose or corroded battery terminals","why":"They reduce the current reaching the starter."}],"checks":["Look at the battery voltage on the meter (V mode).","Inspect the terminals for looseness and white corrosion."],"recommendedAction":"Charge the battery with a motorcycle charger. If it does not recover, contact a Honda dealer.","problemIds":["click-battery-weak-dead"],"mechanicAdvised":true},
-   {"id":"res-nocrank","type":"possibleCauses","title":"Starter is not turning","summary":"These are possible causes. They are not a confirmed fault.","causes":[{"text":"Blown fuse","why":"A blown fuse can cut power to the starting circuit."},{"text":"Loose battery connection or corrosion","why":"This can interrupt power to the starter."},{"text":"Discharged battery","why":"There may not be enough power to turn the starter."}],"checks":["Inspect the fuses and replace any blown fuse with the same rating.","Check the battery connections."],"recommendedAction":"If it continues, have a Honda dealer inspect the scooter.","problemIds":["click-starter-no-operation","click-blown-fuse","click-battery-weak-dead"],"mechanicAdvised":true}
-  ]},
-
- {"id":"flow-click-warning-indicators","title":"A warning indicator is showing","description":"Pick the warning you see to get guidance.","motorcycleIds":["honda-click-125i-ph"],"startQuestionId":"q-which","sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed",
-  "questions":[
-   {"id":"q-which","text":"Which warning is showing?","options":[
-     {"label":"High coolant temperature indicator","next":{"resultId":"res-hot"}},
-     {"label":"Engine warning light (PGM-FI MIL)","next":{"resultId":"res-mil2"}},
-     {"label":"Battery charging condition indicator","next":{"resultId":"res-batt"}},
-     {"label":"Fuel gauge flashing in a repeating pattern, or off","next":{"resultId":"res-gauge"}},
-     {"label":"Idling Stop indicator does not come on","next":{"resultId":"res-idle"}}]}
-  ],
-  "results":[
-   {"id":"res-hot","type":"stop","title":"Stop riding now","summary":"The engine may be overheating.","causes":[{"text":"Low coolant or a coolant leak","why":"The high coolant temperature indicator is on."}],"checks":["Pull over safely and switch the ignition Off.","Let the engine cool. Then look for leaks at the radiator hose.","If there is a leak, do not start the engine."],"recommendedAction":"Follow the overheating steps. If there is a leak, have the scooter transported to a dealer.","problemIds":["click-overheating"],"mechanicAdvised":true},
-   {"id":"res-mil2","type":"stop","title":"Reduce speed and get it inspected","summary":"The PGM-FI warning light can mean a serious problem with the fuel-injection system.","causes":[{"text":"A fuel-injection system fault","why":"The warning light is on."}],"checks":[],"recommendedAction":"Ride slowly and have a Honda dealer inspect the scooter as soon as possible.","problemIds":["click-mil-on"],"mechanicAdvised":true},
-   {"id":"res-batt","type":"possibleCauses","title":"Battery voltage may be low","summary":"The indicator can mean low battery voltage or reduced battery performance.","causes":[{"text":"Low voltage or an aging battery","why":"This is what the indicator reports."}],"checks":["Check the battery voltage in the meter (V mode).","Inspect battery terminals."],"recommendedAction":"Have a Honda dealer inspect the battery and charging.","problemIds":["click-battery-weak-dead"],"mechanicAdvised":true},
-   {"id":"res-gauge","type":"possibleCauses","title":"Fuel gauge failure indication","summary":"The fuel system or gauge may have an error.","causes":[{"text":"A fuel-system or fuel gauge error","why":"The display pattern shows a failure."}],"checks":["Do not rely on the gauge. Refuel early."],"recommendedAction":"See a Honda dealer as soon as possible.","problemIds":["click-fuel-gauge-error"],"mechanicAdvised":true},
-   {"id":"res-idle","type":"possibleCauses","title":"Idling Stop is not ready","summary":"The system has several conditions it needs to meet.","causes":[{"text":"Switch off, engine cold, not yet ridden above 10 km/h, warning light on, or low battery","why":"Any of these keeps the system from becoming ready."}],"checks":["Set the switch to IDLING STOP.","Warm up the engine and ride above 10 km/h.","Check that the PGM-FI warning light is off."],"recommendedAction":"If it happens often, contact a Honda dealer.","problemIds":["click-idling-stop-indicator-off","click-idling-stop-wont-stop","click-idling-stop-wont-restart"],"mechanicAdvised":false}
-  ]},
-
- {"id":"flow-honda-general-wont-start","title":"Engine will not start (any Honda)","description":"General checks from Honda's aftersales guidance. Use your owner's manual for model-specific steps.","motorcycleIds":["honda-general"],"startQuestionId":"q-ind","sourceIds":["src-honda-global-wont-start"],"reviewStatus":"reviewed",
-  "questions":[
-   {"id":"q-ind","text":"Turn the ignition On. Do the display or indicators light up?","options":[
-     {"label":"Yes","next":{"questionId":"q-type"}},
-     {"label":"No, nothing lights up","next":{"resultId":"res-nopower"}}]},
-   {"id":"q-type","text":"Is your motorcycle fuel-injected or carbureted?","helper":"Carbureted models have a fuel valve and often a choke lever. Fuel-injected models usually have a check engine light.","options":[
-     {"label":"Fuel-injected","next":{"questionId":"q-basics"}},
-     {"label":"Carbureted","next":{"questionId":"q-carb"}},
-     {"label":"I am not sure","next":{"questionId":"q-basics"}}]},
-   {"id":"q-carb","text":"Is the fuel valve ON, and (if the engine is cold) is the choke pulled?","options":[
-     {"label":"Yes, both are correct","next":{"questionId":"q-basics"}},
-     {"label":"No, or I am not sure","next":{"resultId":"res-carb"}}]},
-   {"id":"q-basics","text":"Have you checked all of these: petrol in the tank, engine stop switch at RUN, transmission in neutral, side stand fully up, and brake or clutch lever pulled if your model requires it?","options":[
-     {"label":"Yes, all are correct","next":{"questionId":"q-mil"}},
-     {"label":"No, or one of them was wrong","next":{"resultId":"res-basics"}}]},
-   {"id":"q-mil","text":"Is the check engine light (PGM-FI MIL) staying on?","options":[
-     {"label":"Yes","next":{"resultId":"res-mil"}},
-     {"label":"No, or my bike does not have one","next":{"questionId":"q-starter"}}]},
-   {"id":"q-starter","text":"How does the starter sound?","options":[
-     {"label":"Weak or slow","next":{"resultId":"res-battery"}},
-     {"label":"Normal, but the engine will not start","next":{"resultId":"res-dealer"}},
-     {"label":"Nothing at all","next":{"resultId":"res-dealer"}}]}
-  ],
-  "results":[
-   {"id":"res-nopower","type":"possibleCauses","title":"No power to the display","summary":"Possible causes, not a confirmed fault.","causes":[{"text":"Completely exhausted battery","why":"A dead battery can leave the meter dark."},{"text":"Electrical system failure","why":"Honda notes it is hard to identify the cause at home."}],"checks":[],"recommendedAction":"Have a Honda dealer inspect it.","problemIds":["honda-general-no-display"],"mechanicAdvised":true},
-   {"id":"res-carb","type":"possibleCauses","title":"Fuel valve or choke","summary":"Carbureted models need the fuel valve ON, and often the choke when cold.","causes":[{"text":"Fuel valve OFF","why":"No fuel reaches the carburetor even if the tank has fuel."},{"text":"Choke not used on a cold engine","why":"A cold engine needs a richer mixture to start."}],"checks":["Turn the fuel valve to ON.","If you are out of fuel on ON, try RES and wait for fuel to reach the carburetor.","Pull the choke lever when the engine is cold."],"recommendedAction":"Correct the setting and try the normal starting steps again.","problemIds":["honda-general-wont-start"],"mechanicAdvised":false},
-   {"id":"res-basics","type":"possibleCauses","title":"A simple check failed","summary":"Honda says careless mistakes are a common reason for no start.","causes":[{"text":"No petrol, kill switch OFF, not in neutral, side stand not fully up, or lever not pulled","why":"Safety interlocks and basics can stop the engine from starting."}],"checks":["Look in the tank with a flashlight and rock the bike gently to hear sloshing.","Set the engine stop switch to RUN.","Shift to neutral.","Fully raise the side stand (dirt or rust at its joint can hold it partly down).","Pull the brake or clutch lever if your model needs it."],"recommendedAction":"Fix the item, then follow your manual's starting sequence.","problemIds":["honda-general-wont-start"],"mechanicAdvised":false},
-   {"id":"res-mil","type":"stop","title":"Stop and seek professional help","summary":"A lit check engine light can mean a fault in the fuel-injection system.","causes":[{"text":"A fuel-injection system fault","why":"The check engine light is on."}],"checks":[],"recommendedAction":"Do not ride at high speed. Have a Honda dealer inspect it as soon as possible.","problemIds":["honda-general-wont-start"],"mechanicAdvised":true},
-   {"id":"res-battery","type":"possibleCauses","title":"Battery may be weak","summary":"A weak starter sound is a typical sign of a weakened battery.","causes":[{"text":"Weakened battery","why":"Weak cranking suggests low power."}],"checks":["On a kick-start model, if the engine starts with the kick pedal but the starter is weak, the battery is likely weak."],"recommendedAction":"Recharge with a motorcycle battery charger, or have a Honda dealer inspect it.","problemIds":["honda-general-wont-start"],"mechanicAdvised":true},
-   {"id":"res-dealer","type":"stop","title":"Not sure? Have it inspected","summary":"The simple checks did not find the cause.","causes":[{"text":"Cause not identified by simple checks","why":"Repeated cranking or removing parts can cause more damage."}],"checks":[],"recommendedAction":"Stop trying to start it. Take it to a reliable dealer or mechanic.","problemIds":["honda-general-wont-start"],"mechanicAdvised":true}
-  ]},
-
- {"id":"flow-yamaha-general-hard-starting","title":"Hard starting (any Yamaha scooter, draft)","description":"Draft flow based on Yamaha manuals for other models. Check your own manual.","motorcycleIds":["yamaha-general"],"startQuestionId":"q-fuel","sourceIds":["src-yamaha-chart"],"reviewStatus":"draft",
-  "questions":[
-   {"id":"q-fuel","text":"Is there fuel in the tank?","options":[
-     {"label":"Yes","next":{"questionId":"q-turn"}},
-     {"label":"No, or I am not sure","next":{"resultId":"res-fuel"}}]},
-   {"id":"q-turn","text":"When you use the electric starter, how does the engine turn over?","options":[
-     {"label":"Quickly, but does not start","next":{"resultId":"res-ign"}},
-     {"label":"Slowly","next":{"resultId":"res-batt"}},
-     {"label":"It does not turn","next":{"resultId":"res-nocrank"}}]}
-  ],
-  "results":[
-   {"id":"res-fuel","type":"possibleCauses","title":"Fuel","summary":"Draft guidance.","causes":[{"text":"No fuel","why":"The chart starts with the fuel level."}],"checks":["Refuel outdoors with the engine off."],"recommendedAction":"Refuel and try again.","problemIds":["yamaha-general-hard-starting"],"mechanicAdvised":false},
-   {"id":"res-ign","type":"possibleCauses","title":"Ignition or compression","summary":"Draft guidance, not a confirmed fault.","causes":[{"text":"Spark plug or ignition problem","why":"A fast-turning engine that does not start points past the battery."},{"text":"Low compression","why":"The chart includes a compression check."}],"checks":[],"recommendedAction":"Have a Yamaha dealer or mechanic check the plug, ignition and compression.","problemIds":["yamaha-general-hard-starting"],"mechanicAdvised":true},
-   {"id":"res-batt","type":"possibleCauses","title":"Battery","summary":"Draft guidance, not a confirmed fault.","causes":[{"text":"Weak battery or loose battery leads","why":"The chart treats slow turning as a battery sign."}],"checks":["Check the battery lead connections."],"recommendedAction":"Charge the battery if necessary. If it does not help, have a mechanic check it.","problemIds":["yamaha-general-hard-starting"],"mechanicAdvised":true},
-   {"id":"res-nocrank","type":"stop","title":"Have the starting system checked","summary":"The starter circuit has several parts.","causes":[{"text":"Starter circuit fault, switch, fuse or battery","why":"Yamaha service manuals list several parts to check."}],"checks":[],"recommendedAction":"Take it to a Yamaha dealer or reliable mechanic.","problemIds":["yamaha-general-hard-starting"],"mechanicAdvised":true}
-  ]}
+  {
+    "id": "flow-click-cvt-vibration",
+    "title": "CVT vibration or dragging on takeoff",
+    "description": "Checks for shuddering, jerking, or sluggish acceleration from a stop.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-when",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-when",
+        "text": "When do you feel the vibration or dragging?",
+        "options": [
+          {
+            "label": "Only when starting from a stop (low speed)",
+            "next": {
+              "resultId": "res-clutch"
+            }
+          },
+          {
+            "label": "At higher speeds or constant cruising",
+            "next": {
+              "resultId": "res-belt"
+            }
+          },
+          {
+            "label": "There is also a squealing or grinding noise",
+            "next": {
+              "resultId": "res-bearing"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-clutch",
+        "type": "possibleCauses",
+        "title": "Dirty or glazed CVT clutch",
+        "summary": "Dust buildup on the clutch shoes and bell is very common in city traffic.",
+        "causes": [
+          {
+            "text": "CVT dust and glazed clutch lining",
+            "why": "Causes the clutch to grab unevenly at takeoff."
+          },
+          {
+            "text": "Weak or worn clutch springs",
+            "why": "Engages too early and causes shuddering."
+          }
+        ],
+        "checks": [
+          "Note how many kilometers since your last CVT cleaning (usually every 8,000–12,000 km)."
+        ],
+        "recommendedAction": "Have a mechanic open and clean the CVT housing, sand the clutch shoes lightly, or replace worn parts.",
+        "problemIds": [
+          "click-cvt-dragging"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-belt",
+        "type": "possibleCauses",
+        "title": "Worn V-belt or flat-spotted rollers",
+        "summary": "Drive components wear out over time and cause vibration at speed.",
+        "causes": [
+          {
+            "text": "Worn or cracked drive belt",
+            "why": "A stretched belt slips and vibrates."
+          },
+          {
+            "text": "Worn roller weights (flyballs)",
+            "why": "Flat spots prevent smooth shifting."
+          }
+        ],
+        "checks": [
+          "Check your odometer against your manual's V-belt replacement interval."
+        ],
+        "recommendedAction": "Have a mechanic inspect the V-belt, rollers, and pulley faces.",
+        "problemIds": [
+          "click-cvt-wear"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-bearing",
+        "type": "stop",
+        "title": "Possible CVT or transmission bearing wear",
+        "summary": "Grinding noises can mean a failing bearing.",
+        "causes": [
+          {
+            "text": "Worn torque drive or gearbox bearing",
+            "why": "Metal-on-metal noise worsens if ridden."
+          }
+        ],
+        "checks": [
+          "Spin the rear wheel by hand while on the center stand to listen for roughness."
+        ],
+        "recommendedAction": "Have a mechanic inspect the CVT and final drive bearings before riding far.",
+        "problemIds": [
+          "click-cvt-noise"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-click-stalling-rough-idle",
+    "title": "Engine stalls or idles roughly",
+    "description": "Checks when the scooter dies at stoplights or has an unstable idle.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-mil",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-mil",
+        "text": "Is the PGM-FI warning light on or blinking?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "resultId": "res-mil"
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "questionId": "q-temp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-temp",
+        "text": "Does it stall only when the engine is cold, or even when fully warmed up?",
+        "options": [
+          {
+            "label": "Only when cold",
+            "next": {
+              "resultId": "res-cold"
+            }
+          },
+          {
+            "label": "Even when warm, especially at stops",
+            "next": {
+              "resultId": "res-throttle"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-mil",
+        "type": "stop",
+        "title": "Fuel-injection fault",
+        "summary": "The ECU detected a sensor or injection error.",
+        "causes": [
+          {
+            "text": "Faulty sensor or fuel-injection issue",
+            "why": "The warning light is active."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a Honda dealer scan the ECU for fault codes.",
+        "problemIds": [
+          "click-mil-on"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-cold",
+        "type": "possibleCauses",
+        "title": "Cold-start or spark plug issue",
+        "summary": "A fouled plug or dirty air filter makes cold idling rough.",
+        "causes": [
+          {
+            "text": "Worn or fouled spark plug",
+            "why": "Weak spark causes misfires when cold."
+          },
+          {
+            "text": "Dirty air cleaner element",
+            "why": "Restricts airflow."
+          }
+        ],
+        "checks": [
+          "Let the engine warm up for 1–2 minutes before riding.",
+          "Check when the spark plug and air filter were last replaced."
+        ],
+        "recommendedAction": "Replace the spark plug or air filter if overdue.",
+        "problemIds": [
+          "click-rough-idle"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-throttle",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body or fuel system",
+        "summary": "Carbon buildup disrupts idle air control.",
+        "causes": [
+          {
+            "text": "Dirty throttle body / IACV",
+            "why": "Blocks idle air passages."
+          },
+          {
+            "text": "Clogged fuel filter or weak fuel pump",
+            "why": "Starves the engine at low rpm."
+          }
+        ],
+        "checks": [
+          "Check if the idle speed sounds unusually low (spec is 1,700 +/- 100 rpm)."
+        ],
+        "recommendedAction": "Have a mechanic clean the throttle body and check fuel pressure.",
+        "problemIds": [
+          "click-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-click-brakes-weak-squeak",
+    "title": "Weak or squeaking brakes",
+    "description": "Checks for reduced stopping power, spongy lever feel, or brake noise.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-which",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-which",
+        "text": "Which brake is having the issue?",
+        "options": [
+          {
+            "label": "Front brake (disc)",
+            "next": {
+              "resultId": "res-front"
+            }
+          },
+          {
+            "label": "Rear brake (drum)",
+            "next": {
+              "resultId": "res-rear"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-front",
+        "type": "possibleCauses",
+        "title": "Front brake pads or fluid issue",
+        "summary": "Worn pads or air/old brake fluid reduce front stopping power.",
+        "causes": [
+          {
+            "text": "Worn front brake pads",
+            "why": "Causes squealing or metal-on-metal grinding."
+          },
+          {
+            "text": "Low or degraded brake fluid",
+            "why": "Makes the lever feel spongy."
+          }
+        ],
+        "checks": [
+          "Look at the brake fluid sight glass on the handlebar.",
+          "Visually check brake pad thickness at the caliper."
+        ],
+        "recommendedAction": "If pads are thin or the lever feels spongy, have a mechanic replace the pads and bleed the DOT 3/DOT 4 brake fluid.",
+        "problemIds": [
+          "click-front-brake"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-rear",
+        "type": "possibleCauses",
+        "title": "Rear brake adjustment or shoe wear",
+        "summary": "Rear drum brakes need periodic adjustment and cleaning.",
+        "causes": [
+          {
+            "text": "Rear brake cable needs adjustment",
+            "why": "Excessive lever free play reduces braking."
+          },
+          {
+            "text": "Worn or dusty rear brake shoes",
+            "why": "Brake dust causes squeaking."
+          }
+        ],
+        "checks": [
+          "Check the rear brake wear indicator arrow on the rear hub when squeezing the lever."
+        ],
+        "recommendedAction": "Adjust the rear brake nut if within limits, or have a mechanic clean/replace the brake shoes.",
+        "problemIds": [
+          "click-rear-brake"
+        ],
+        "mechanicAdvised": false
+      }
+    ]
+  },
+  {
+    "id": "flow-click-steering-suspension",
+    "title": "Stiff steering or front knocking noise",
+    "description": "Checks for heavy handling, steering notchiness, or clunking over bumps.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-symptom",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-symptom",
+        "text": "What do you feel or hear?",
+        "options": [
+          {
+            "label": "Steering feels heavy or pulls to one side",
+            "next": {
+              "resultId": "res-tire"
+            }
+          },
+          {
+            "label": "A knocking/clunking sound over bumps or when braking",
+            "next": {
+              "resultId": "res-fork"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-tire",
+        "type": "possibleCauses",
+        "title": "Low tire pressure or worn steering bearings",
+        "summary": "Underinflated tires are the most common cause of heavy steering.",
+        "causes": [
+          {
+            "text": "Low front tire pressure",
+            "why": "Makes steering heavy (spec: 200 kPa / 29 psi)."
+          },
+          {
+            "text": "Worn or notched steering stem bearings (ball race)",
+            "why": "Causes the handlebars to catch in the center."
+          }
+        ],
+        "checks": [
+          "Check front and rear tire pressure.",
+          "Put the scooter on the center stand and turn the handlebars left and right to feel for roughness."
+        ],
+        "recommendedAction": "Inflate tires to spec. If steering feels notched, have a mechanic replace the steering bearings.",
+        "problemIds": [
+          "click-steering-heavy"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-fork",
+        "type": "possibleCauses",
+        "title": "Loose steering stem or front fork issue",
+        "summary": "Potholes can loosen the steering stem or damage fork seals.",
+        "causes": [
+          {
+            "text": "Loose steering stem nut or worn ball race",
+            "why": "Creates a clunk when hitting bumps."
+          },
+          {
+            "text": "Low fork oil or leaking fork seal",
+            "why": "Causes the front suspension to bottom out."
+          }
+        ],
+        "checks": [
+          "Look at the front fork tubes for oil residue."
+        ],
+        "recommendedAction": "Have a mechanic tighten/replace the steering bearings or service the front forks.",
+        "problemIds": [
+          "click-front-knock"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-click-coolant-loss",
+    "title": "Coolant level dropping or leaking",
+    "description": "Checks when the reserve tank empties quickly or you see green/blue liquid under the scooter.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-leak",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-leak",
+        "text": "Do you see coolant dripping on the ground or around the engine?",
+        "options": [
+          {
+            "label": "Yes, there is a visible leak",
+            "next": {
+              "resultId": "res-leak"
+            }
+          },
+          {
+            "label": "No visible leak, but the reserve tank keeps dropping",
+            "next": {
+              "resultId": "res-internal"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-leak",
+        "type": "stop",
+        "title": "External coolant leak",
+        "summary": "Riding with a coolant leak risks severe engine overheating.",
+        "causes": [
+          {
+            "text": "Loose or cracked radiator hose",
+            "why": "Heat and vibration wear out rubber hoses."
+          },
+          {
+            "text": "Worn water pump mechanical seal",
+            "why": "Leaks coolant from the weep hole."
+          }
+        ],
+        "checks": [
+          "Do not open the radiator cap while the engine is hot."
+        ],
+        "recommendedAction": "Do not ride the scooter. Have a mechanic inspect and repair the leak.",
+        "problemIds": [
+          "click-overheating"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-internal",
+        "type": "possibleCauses",
+        "title": "Faulty radiator cap or internal leak",
+        "summary": "A weak cap lets coolant boil off; a bad gasket lets it enter the engine.",
+        "causes": [
+          {
+            "text": "Faulty radiator cap",
+            "why": "Fails to hold pressure, causing coolant loss."
+          },
+          {
+            "text": "Blown cylinder head gasket",
+            "why": "Allows coolant into the combustion chamber or oil."
+          }
+        ],
+        "checks": [
+          "Check the engine oil dipstick—if the oil looks milky, do not start the engine."
+        ],
+        "recommendedAction": "Top up the reserve tank with Honda PRE-MIX COOLANT when cool, and have a mechanic pressure-test the system.",
+        "problemIds": [
+          "click-overheating"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-wont-start",
+    "title": "Engine will not start or hard starting",
+    "description": "Step-by-step check when the Mio i 125 cranks slowly, spins without starting, or stays dead.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-power",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-power",
+        "text": "Turn the key On. Do the dashboard lights and fuel pump prime?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-crank"
+            }
+          },
+          {
+            "label": "No, everything is dead",
+            "next": {
+              "resultId": "res-dead"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-crank",
+        "text": "What happens when you squeeze the brake lever and press the start button?",
+        "options": [
+          {
+            "label": "It cranks normally, but does not start",
+            "next": {
+              "resultId": "res-nospark"
+            }
+          },
+          {
+            "label": "It cranks slowly or clicks",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "Nothing happens",
+            "next": {
+              "resultId": "res-switch"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-dead",
+        "type": "possibleCauses",
+        "title": "Dead battery or blown main fuse",
+        "summary": "No power is reaching the ignition.",
+        "causes": [
+          {
+            "text": "Discharged battery",
+            "why": "Common if the scooter sat unused."
+          },
+          {
+            "text": "Blown main fuse",
+            "why": "Cuts all electrical power."
+          }
+        ],
+        "checks": [
+          "Try the kickstarter if equipped.",
+          "Check the battery terminals and main fuse."
+        ],
+        "recommendedAction": "Charge or replace the battery, or replace a blown fuse with the same rating.",
+        "problemIds": [
+          "mio-no-power"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-nospark",
+        "type": "possibleCauses",
+        "title": "Fuel or spark issue",
+        "summary": "The engine turns over but lacks fuel or spark.",
+        "causes": [
+          {
+            "text": "Fouled or worn spark plug",
+            "why": "Prevents ignition."
+          },
+          {
+            "text": "Clogged fuel filter or weak fuel pump",
+            "why": "Common on older Mio i 125 units."
+          }
+        ],
+        "checks": [
+          "Verify there is petrol in the tank.",
+          "Listen for the fuel pump hum when turning the key On."
+        ],
+        "recommendedAction": "Have a mechanic inspect the spark plug, fuel filter, and fuel pump.",
+        "problemIds": [
+          "mio-wont-start"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery",
+        "summary": "Not enough power to spin the starter fast enough.",
+        "causes": [
+          {
+            "text": "Weak or aging battery",
+            "why": "Slow cranking or clicking relay."
+          }
+        ],
+        "checks": [
+          "Use the kickstarter to get home."
+        ],
+        "recommendedAction": "Charge or replace the battery.",
+        "problemIds": [
+          "mio-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-switch",
+        "type": "possibleCauses",
+        "title": "Brake switch or starter relay",
+        "summary": "The starter circuit is not receiving the signal.",
+        "causes": [
+          {
+            "text": "Faulty brake light switch",
+            "why": "The scooter only starts when a brake lever is squeezed."
+          },
+          {
+            "text": "Faulty start button or relay",
+            "why": "Blocks power to the starter motor."
+          }
+        ],
+        "checks": [
+          "Check if the brake light turns on when you squeeze either brake lever."
+        ],
+        "recommendedAction": "If the brake light does not turn on, have the brake switch replaced.",
+        "problemIds": [
+          "mio-no-crank"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-stalling-misfire",
+    "title": "Stalling or misfiring while riding",
+    "description": "Checks when the Mio i 125 hesitates, jerks, or suddenly shuts off on the road.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-symptom",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-symptom",
+        "text": "How does the engine behave before stalling?",
+        "options": [
+          {
+            "label": "It sputters or loses power when twisting the throttle",
+            "next": {
+              "resultId": "res-fuel"
+            }
+          },
+          {
+            "label": "It dies suddenly at stoplights or idle",
+            "next": {
+              "resultId": "res-idle"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fuel",
+        "type": "possibleCauses",
+        "title": "Fuel delivery or ignition misfire",
+        "summary": "A clogged fuel system or bad spark plug cap starves the engine.",
+        "causes": [
+          {
+            "text": "Clogged fuel filter or injector",
+            "why": "Commonly causes hesitation under load."
+          },
+          {
+            "text": "Loose or worn spark plug cap",
+            "why": "Causes misfires, especially in wet weather."
+          }
+        ],
+        "checks": [
+          "Check if the spark plug cap is pushed firmly onto the plug."
+        ],
+        "recommendedAction": "Have a mechanic clean the injector, replace the fuel filter, and check the spark plug.",
+        "problemIds": [
+          "mio-misfire"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-idle",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body",
+        "summary": "Carbon buildup restricts airflow at idle.",
+        "causes": [
+          {
+            "text": "Dirty throttle body",
+            "why": "Very common on Mio i 125s used in heavy traffic."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic clean the throttle body and reset the idle.",
+        "problemIds": [
+          "mio-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-cvt-vibration",
+    "title": "CVT vibration or sluggish acceleration",
+    "description": "Checks for shaking on takeoff or loss of top speed.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-feel",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-feel",
+        "text": "What is the main symptom?",
+        "options": [
+          {
+            "label": "Shaking/vibrating when starting from a stop",
+            "next": {
+              "resultId": "res-drag"
+            }
+          },
+          {
+            "label": "Engine revs high but scooter accelerates slowly",
+            "next": {
+              "resultId": "res-belt"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-drag",
+        "type": "possibleCauses",
+        "title": "Dirty CVT clutch",
+        "summary": "Dust and glazed clutch linings cause takeoff shudder.",
+        "causes": [
+          {
+            "text": "Dirty clutch bell and shoes",
+            "why": "Needs periodic cleaning."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic clean the CVT assembly.",
+        "problemIds": [
+          "mio-cvt-dragging"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-belt",
+        "type": "possibleCauses",
+        "title": "Worn V-belt or flyballs",
+        "summary": "Worn CVT parts reduce power transfer.",
+        "causes": [
+          {
+            "text": "Worn V-belt",
+            "why": "Slips under acceleration."
+          },
+          {
+            "text": "Flat-spotted flyballs (rollers)",
+            "why": "Prevents smooth pulley movement."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic inspect and replace the V-belt and rollers.",
+        "problemIds": [
+          "mio-cvt-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-oil-leak-low",
+    "title": "Engine oil leak or low oil level",
+    "description": "Checks for oil spots under the scooter or oil inside the CVT cover.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-where",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-where",
+        "text": "Where do you see the oil?",
+        "options": [
+          {
+            "label": "Dripping from the CVT (pulley) side",
+            "next": {
+              "resultId": "res-seal"
+            }
+          },
+          {
+            "label": "No visible drip, but oil level drops between changes",
+            "next": {
+              "resultId": "res-burn"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-seal",
+        "type": "stop",
+        "title": "Crankshaft or gear oil seal leak",
+        "summary": "Oil on the pulley side can contaminate the V-belt and cause slipping.",
+        "causes": [
+          {
+            "text": "Worn crankshaft oil seal",
+            "why": "Allows engine oil into the CVT housing."
+          }
+        ],
+        "checks": [
+          "Check the engine oil dipstick immediately."
+        ],
+        "recommendedAction": "Do not ride with low oil. Have a mechanic replace the oil seal and clean the CVT.",
+        "problemIds": [
+          "mio-oil-leak"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-burn",
+        "type": "possibleCauses",
+        "title": "Engine burning oil",
+        "summary": "Worn piston rings or valve seals can consume oil.",
+        "causes": [
+          {
+            "text": "Worn piston rings or valve stem seals",
+            "why": "Common on high-mileage engines."
+          }
+        ],
+        "checks": [
+          "Check for bluish smoke from the exhaust.",
+          "Check oil level weekly."
+        ],
+        "recommendedAction": "Top up oil as needed and have a mechanic inspect the engine.",
+        "problemIds": [
+          "mio-oil-consumption"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-brakes-weak",
+    "title": "Weak or squeaking brakes",
+    "description": "Checks for poor braking performance on the Mio i 125.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-type",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-type",
+        "text": "Which brake feels weak or noisy?",
+        "options": [
+          {
+            "label": "Front disc brake",
+            "next": {
+              "resultId": "res-front"
+            }
+          },
+          {
+            "label": "Rear drum brake",
+            "next": {
+              "resultId": "res-rear"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-front",
+        "type": "possibleCauses",
+        "title": "Worn front pads or low brake fluid",
+        "summary": "Front brakes handle most of your stopping power.",
+        "causes": [
+          {
+            "text": "Worn brake pads",
+            "why": "Causes squeaking and longer stopping distance."
+          },
+          {
+            "text": "Old or low brake fluid",
+            "why": "Causes a soft lever."
+          }
+        ],
+        "checks": [
+          "Check the brake fluid level in the master cylinder window."
+        ],
+        "recommendedAction": "Have a mechanic replace worn pads and bleed the brake fluid.",
+        "problemIds": [
+          "mio-front-brake"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-rear",
+        "type": "possibleCauses",
+        "title": "Rear brake adjustment or worn shoes",
+        "summary": "Rear drum brakes need periodic tightening.",
+        "causes": [
+          {
+            "text": "Loose brake cable or worn shoes",
+            "why": "Increases lever travel."
+          }
+        ],
+        "checks": [
+          "Check the rear brake wear indicator."
+        ],
+        "recommendedAction": "Adjust the rear brake nut or have a mechanic replace the shoes.",
+        "problemIds": [
+          "mio-rear-brake"
+        ],
+        "mechanicAdvised": false
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-error-12",
+    "title": "Error Code 12 / Engine suddenly dies",
+    "description": "Checks for the common Yamaha Aerox 155 Error 12 (crankshaft position sensor / stator socket) issue.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-code",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-code",
+        "text": "Does the dashboard show Error 12, or did the engine shut off and refuse to crank?",
+        "options": [
+          {
+            "label": "Yes, Error 12 is showing",
+            "next": {
+              "resultId": "res-err12"
+            }
+          },
+          {
+            "label": "No Error 12, but it shut off while riding",
+            "next": {
+              "resultId": "res-stall"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-err12",
+        "type": "stop",
+        "title": "Error 12 (Stator socket / CKP sensor fault)",
+        "summary": "A very common Aerox 155 issue caused by a loose or burnt stator/magneto connector.",
+        "causes": [
+          {
+            "text": "Burnt or loose stator/magneto wire socket",
+            "why": "High current and heat melt the stock connector, cutting the crankshaft position signal."
+          },
+          {
+            "text": "Faulty crankshaft position (CKP) sensor",
+            "why": "Prevents the ECU from firing the ignition."
+          }
+        ],
+        "checks": [
+          "Do not keep forcing the starter."
+        ],
+        "recommendedAction": "Have a mechanic inspect and clean/replace the stator socket (many upgrade to a heavy-duty socket) or test the CKP sensor.",
+        "problemIds": [
+          "aerox-error-12"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-stall",
+        "type": "possibleCauses",
+        "title": "Fuel or ignition interruption",
+        "summary": "Could be a loose battery terminal, sidestand switch, or fuel issue.",
+        "causes": [
+          {
+            "text": "Loose battery terminal",
+            "why": "Cuts power over bumps."
+          },
+          {
+            "text": "Dirty sidestand switch",
+            "why": "Tricks the ECU into thinking the stand is down."
+          }
+        ],
+        "checks": [
+          "Check that battery terminals are tight.",
+          "Make sure the sidestand is fully up."
+        ],
+        "recommendedAction": "If it happens again, have a Yamaha mechanic scan the ECU.",
+        "problemIds": [
+          "aerox-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-overheating",
+    "title": "High coolant temperature warning",
+    "description": "Checks when the Aerox 155 temperature warning light comes on.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-coolant",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-coolant",
+        "text": "After letting the engine cool completely, is the coolant reserve tank empty?",
+        "options": [
+          {
+            "label": "Yes, it is low or empty",
+            "next": {
+              "resultId": "res-low"
+            }
+          },
+          {
+            "label": "No, the reserve tank is full",
+            "next": {
+              "resultId": "res-fan"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-low",
+        "type": "stop",
+        "title": "Low coolant or leak",
+        "summary": "The liquid-cooled VVA engine can overheat quickly without enough coolant.",
+        "causes": [
+          {
+            "text": "Coolant leak at hose or water pump",
+            "why": "Reduces cooling capacity."
+          },
+          {
+            "text": "Air pockets in the cooling system",
+            "why": "Blocks coolant circulation."
+          }
+        ],
+        "checks": [
+          "Look for green/blue drips under the engine or radiator."
+        ],
+        "recommendedAction": "Do not ride if leaking. Have a mechanic pressure-test and bleed the cooling system.",
+        "problemIds": [
+          "aerox-overheating"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fan",
+        "type": "stop",
+        "title": "Radiator fan or thermostat issue",
+        "summary": "Coolant is present, so it may not be circulating or cooling.",
+        "causes": [
+          {
+            "text": "Radiator fan not spinning",
+            "why": "Causes overheating in traffic."
+          },
+          {
+            "text": "Stuck thermostat",
+            "why": "Blocks coolant flow to the radiator."
+          }
+        ],
+        "checks": [
+          "Check if the radiator is clogged with mud."
+        ],
+        "recommendedAction": "Have a mechanic check the radiator fan, fuse, and thermostat.",
+        "problemIds": [
+          "aerox-overheating"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-smart-key",
+    "title": "Smart Key / Keyless system not responding",
+    "description": "Checks when the Aerox 155 knob will not turn or the scooter does not detect the key fob.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-fob",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-fob",
+        "text": "When you press the button on the Smart Key fob, does its small red LED blink?",
+        "options": [
+          {
+            "label": "Yes, it blinks",
+            "next": {
+              "resultId": "res-bikebatt"
+            }
+          },
+          {
+            "label": "No, or it is very dim",
+            "next": {
+              "resultId": "res-fobbatt"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fobbatt",
+        "type": "possibleCauses",
+        "title": "Weak Smart Key fob battery",
+        "summary": "The fob battery usually lasts 1–2 years.",
+        "causes": [
+          {
+            "text": "Dead CR2032 battery in the key fob",
+            "why": "The fob cannot send a signal to the scooter."
+          }
+        ],
+        "checks": [
+          "Replace the CR2032 coin battery inside the key fob."
+        ],
+        "recommendedAction": "Replace the fob battery. If still stuck, use your emergency PIN code from your manual.",
+        "problemIds": [
+          "aerox-smart-key"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-bikebatt",
+        "type": "possibleCauses",
+        "title": "Main scooter battery dead or interference",
+        "summary": "The scooter's main battery powers the keyless receiver.",
+        "causes": [
+          {
+            "text": "Discharged main 12V battery",
+            "why": "The knob cannot unlock without power."
+          },
+          {
+            "text": "Radio interference nearby",
+            "why": "Strong signals can block the fob."
+          }
+        ],
+        "checks": [
+          "Try holding the fob right next to the ignition knob."
+        ],
+        "recommendedAction": "If the main battery is dead, have it charged or jump-started.",
+        "problemIds": [
+          "aerox-smart-key"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-cvt-dragging",
+    "title": "CVT dragging or vibration at low speed",
+    "description": "Checks for shuddering when accelerating from a stop.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-km",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-km",
+        "text": "Has it been more than 8,000 km since your last CVT cleaning?",
+        "options": [
+          {
+            "label": "Yes, or I am not sure",
+            "next": {
+              "resultId": "res-clean"
+            }
+          },
+          {
+            "label": "No, it was cleaned recently",
+            "next": {
+              "resultId": "res-wear"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-clean",
+        "type": "possibleCauses",
+        "title": "Dirty CVT clutch",
+        "summary": "Dust buildup causes uneven engagement.",
+        "causes": [
+          {
+            "text": "Glazed clutch shoes and dusty bell",
+            "why": "Very common in stop-and-go traffic."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic clean the CVT housing and clutch.",
+        "problemIds": [
+          "aerox-cvt-dragging"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-wear",
+        "type": "possibleCauses",
+        "title": "Worn rollers, belt, or center spring",
+        "summary": "Worn parts cause vibration even after cleaning.",
+        "causes": [
+          {
+            "text": "Worn V-belt, rollers, or clutch bell",
+            "why": "Parts may be out of round or worn past limits."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic inspect and replace worn CVT parts.",
+        "problemIds": [
+          "aerox-cvt-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-rough-idle",
+    "title": "Rough idle or stalling at stops",
+    "description": "Checks when the Aerox 155 idle drops too low or stalls.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-start",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-start",
+        "text": "Does it restart right away after stalling?",
+        "options": [
+          {
+            "label": "Yes, restarts easily",
+            "next": {
+              "resultId": "res-tb"
+            }
+          },
+          {
+            "label": "No, it cranks slowly or struggles",
+            "next": {
+              "resultId": "res-batt"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-tb",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body or spark plug",
+        "summary": "Carbon buildup disrupts idle air control.",
+        "causes": [
+          {
+            "text": "Dirty throttle body / ISC valve",
+            "why": "Restricts idle airflow."
+          },
+          {
+            "text": "Worn spark plug",
+            "why": "Causes weak idle spark."
+          }
+        ],
+        "checks": [
+          "Check when the air filter and spark plug were last changed."
+        ],
+        "recommendedAction": "Have a mechanic clean the throttle body and check the spark plug.",
+        "problemIds": [
+          "aerox-rough-idle"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery or charging issue",
+        "summary": "Low voltage affects the fuel pump and ECU.",
+        "causes": [
+          {
+            "text": "Weak battery or stator charging issue",
+            "why": "EFI bikes need steady voltage."
+          }
+        ],
+        "checks": [
+          "Check battery voltage on the dashboard if available."
+        ],
+        "recommendedAction": "Have a mechanic test the battery and charging system.",
+        "problemIds": [
+          "aerox-battery"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-wont-start",
+    "title": "Engine will not start",
+    "description": "Step-by-step check when the Raider R150 Fi does not start.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-power",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-power",
+        "text": "Turn the ignition On. Does the digital meter light up and the fuel pump prime?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-crank"
+            }
+          },
+          {
+            "label": "No, everything is dark",
+            "next": {
+              "resultId": "res-dead"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-crank",
+        "text": "With the transmission in neutral (or clutch pulled), what happens when you press the starter?",
+        "options": [
+          {
+            "label": "It cranks normally, but will not start",
+            "next": {
+              "resultId": "res-fuelspark"
+            }
+          },
+          {
+            "label": "It cranks slowly or clicks",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "Nothing happens",
+            "next": {
+              "resultId": "res-switch"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-dead",
+        "type": "possibleCauses",
+        "title": "Dead battery or blown main fuse",
+        "summary": "No power is reaching the meter or ignition.",
+        "causes": [
+          {
+            "text": "Discharged battery",
+            "why": "Common if left parked for a long time."
+          },
+          {
+            "text": "Blown main fuse",
+            "why": "Cuts all power."
+          }
+        ],
+        "checks": [
+          "Check the battery terminals and main fuse."
+        ],
+        "recommendedAction": "Charge or replace the battery, or replace a blown fuse with the same rating.",
+        "problemIds": [
+          "raider-no-power"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fuelspark",
+        "type": "possibleCauses",
+        "title": "Fuel delivery or spark issue",
+        "summary": "The engine turns over but lacks fuel or spark.",
+        "causes": [
+          {
+            "text": "Fouled spark plug",
+            "why": "Prevents ignition."
+          },
+          {
+            "text": "Clogged fuel filter or weak fuel pump",
+            "why": "Starves the injector."
+          }
+        ],
+        "checks": [
+          "Check if there is petrol in the tank.",
+          "Listen for the fuel pump hum when turning the key On."
+        ],
+        "recommendedAction": "Have a mechanic check the spark plug and fuel pressure.",
+        "problemIds": [
+          "raider-wont-start"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery",
+        "summary": "Not enough power to spin the starter fast enough.",
+        "causes": [
+          {
+            "text": "Weak or aging battery",
+            "why": "Slow cranking or clicking relay."
+          }
+        ],
+        "checks": [
+          "Try starting with the kickstarter if equipped."
+        ],
+        "recommendedAction": "Charge or replace the battery.",
+        "problemIds": [
+          "raider-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-switch",
+        "type": "possibleCauses",
+        "title": "Clutch switch, neutral switch, or starter relay",
+        "summary": "The starter circuit is blocked or disconnected.",
+        "causes": [
+          {
+            "text": "Faulty clutch lever switch",
+            "why": "Prevents cranking when in gear."
+          },
+          {
+            "text": "Faulty starter relay or button",
+            "why": "Blocks power to the starter motor."
+          }
+        ],
+        "checks": [
+          "Shift to neutral and try again."
+        ],
+        "recommendedAction": "Have a mechanic inspect the clutch switch and starter relay.",
+        "problemIds": [
+          "raider-no-crank"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-fi-light",
+    "title": "FI warning light is on or blinking",
+    "description": "Checks when the fuel-injection (FI) indicator stays lit.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-run",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-run",
+        "text": "How is the bike running with the FI light on?",
+        "options": [
+          {
+            "label": "Engine runs poorly, hesitates, or stalls",
+            "next": {
+              "resultId": "res-stop"
+            }
+          },
+          {
+            "label": "Engine seems to run normally",
+            "next": {
+              "resultId": "res-scan"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-stop",
+        "type": "stop",
+        "title": "Stop and have the FI system scanned",
+        "summary": "A sensor or injection fault is affecting engine operation.",
+        "causes": [
+          {
+            "text": "Faulty sensor, loose coupler, or injector issue",
+            "why": "The ECU has logged a fault."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Do not ride hard. Have a Suzuki mechanic scan the ECU fault code.",
+        "problemIds": [
+          "raider-fi-light"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-scan",
+        "type": "possibleCauses",
+        "title": "Stored or minor sensor fault",
+        "summary": "Even if it runs okay, the ECU detected an issue.",
+        "causes": [
+          {
+            "text": "Loose sensor connector or minor sensor error",
+            "why": "Vibration or moisture can trigger a code."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a Suzuki dealer or mechanic read the fault code soon.",
+        "problemIds": [
+          "raider-fi-light"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-overheating",
+    "title": "Coolant temperature warning",
+    "description": "Checks when the Raider R150 Fi runs hot or shows a temperature warning.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-coolant",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-coolant",
+        "text": "Once the engine is completely cool, is the coolant reserve tank low or empty?",
+        "options": [
+          {
+            "label": "Yes, it is low or empty",
+            "next": {
+              "resultId": "res-leak"
+            }
+          },
+          {
+            "label": "No, it is at the proper level",
+            "next": {
+              "resultId": "res-fan"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-leak",
+        "type": "stop",
+        "title": "Coolant leak or low coolant",
+        "summary": "Riding without enough coolant can damage the DOHC engine.",
+        "causes": [
+          {
+            "text": "Leaking radiator hose, cap, or water pump seal",
+            "why": "Causes coolant loss."
+          }
+        ],
+        "checks": [
+          "Look for drips under the bike."
+        ],
+        "recommendedAction": "Do not ride if leaking. Have a mechanic inspect and refill the cooling system.",
+        "problemIds": [
+          "raider-overheating"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fan",
+        "type": "stop",
+        "title": "Radiator fan or thermostat fault",
+        "summary": "Coolant is present, so it may not be cooling properly.",
+        "causes": [
+          {
+            "text": "Radiator fan not turning on",
+            "why": "Causes overheating in traffic."
+          },
+          {
+            "text": "Stuck thermostat",
+            "why": "Blocks coolant flow."
+          }
+        ],
+        "checks": [
+          "Check if the radiator fins are clogged with mud."
+        ],
+        "recommendedAction": "Have a mechanic test the radiator fan, fuse, and thermostat.",
+        "problemIds": [
+          "raider-overheating"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-clutch-slip",
+    "title": "Clutch slipping or hard gear shifting",
+    "description": "Checks when the engine revs high without accelerating, or gears are stiff.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-symptom",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-symptom",
+        "text": "What is the main issue?",
+        "options": [
+          {
+            "label": "Engine revs up when accelerating, but speed does not match",
+            "next": {
+              "resultId": "res-slip"
+            }
+          },
+          {
+            "label": "Gears are hard to shift or neutral is hard to find",
+            "next": {
+              "resultId": "res-shift"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-slip",
+        "type": "possibleCauses",
+        "title": "Worn clutch plates or tight cable",
+        "summary": "The clutch is not locking up fully.",
+        "causes": [
+          {
+            "text": "Clutch cable has no free play",
+            "why": "Keeps the clutch slightly disengaged."
+          },
+          {
+            "text": "Worn clutch friction plates or weak springs",
+            "why": "Common on high-mileage or hard-ridden bikes."
+          }
+        ],
+        "checks": [
+          "Check clutch lever free play (should have a small gap before it pulls)."
+        ],
+        "recommendedAction": "Adjust the clutch cable free play. If it still slips, have a mechanic replace the clutch plates.",
+        "problemIds": [
+          "raider-clutch-slip"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-shift",
+        "type": "possibleCauses",
+        "title": "Clutch adjustment or old engine oil",
+        "summary": "Improper clutch disengagement makes shifting stiff.",
+        "causes": [
+          {
+            "text": "Too much clutch cable slack",
+            "why": "Clutch does not fully disengage."
+          },
+          {
+            "text": "Old or wrong-grade engine oil",
+            "why": "Makes wet-clutch shifting clunky."
+          }
+        ],
+        "checks": [
+          "Check when the engine oil was last changed."
+        ],
+        "recommendedAction": "Adjust the clutch cable and change the oil if overdue.",
+        "problemIds": [
+          "raider-hard-shifting"
+        ],
+        "mechanicAdvised": false
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-chain-noise",
+    "title": "Chain rattling or jerking",
+    "description": "Checks for noise or jerky power delivery from the drive chain.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-slack",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-slack",
+        "text": "How does the drive chain look and feel?",
+        "options": [
+          {
+            "label": "Very loose, dry, or rusty",
+            "next": {
+              "resultId": "res-adjust"
+            }
+          },
+          {
+            "label": "Tight in some spots and loose in others",
+            "next": {
+              "resultId": "res-replace"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-adjust",
+        "type": "possibleCauses",
+        "title": "Chain needs cleaning, lubrication, and adjustment",
+        "summary": "A dry or loose chain slaps and wears out sprockets.",
+        "causes": [
+          {
+            "text": "Stretched or dry chain",
+            "why": "Needs regular tensioning and lube."
+          }
+        ],
+        "checks": [
+          "Check chain slack at the middle of the lower run."
+        ],
+        "recommendedAction": "Clean, lubricate, and adjust the chain tension.",
+        "problemIds": [
+          "raider-chain-noise"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-replace",
+        "type": "possibleCauses",
+        "title": "Unevenly stretched chain or worn sprockets",
+        "summary": "Tight spots mean the chain is worn out.",
+        "causes": [
+          {
+            "text": "Kinked links or hooked sprocket teeth",
+            "why": "Cannot be fixed by adjustment alone."
+          }
+        ],
+        "checks": [
+          "Inspect the rear sprocket teeth for sharp, hooked tips."
+        ],
+        "recommendedAction": "Have a mechanic replace the chain and sprockets as a set.",
+        "problemIds": [
+          "raider-chain-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-wont-start",
+    "title": "Engine will not start",
+    "description": "Step-by-step check when the Burgman Street does not start.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-power",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-power",
+        "text": "Turn the ignition On. Does the display light up?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-seq"
+            }
+          },
+          {
+            "label": "No, everything is dark",
+            "next": {
+              "resultId": "res-dead"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-seq",
+        "text": "Is the side stand up and a brake lever squeezed when pressing the start button?",
+        "options": [
+          {
+            "label": "Yes, and it cranks but will not start",
+            "next": {
+              "resultId": "res-fuelspark"
+            }
+          },
+          {
+            "label": "Yes, and it cranks slowly or clicks",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "No, or nothing happens",
+            "next": {
+              "resultId": "res-switch"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-dead",
+        "type": "possibleCauses",
+        "title": "Dead battery or blown fuse",
+        "summary": "No power is reaching the scooter.",
+        "causes": [
+          {
+            "text": "Discharged battery",
+            "why": "Common if left unused."
+          },
+          {
+            "text": "Blown main fuse",
+            "why": "Cuts electrical power."
+          }
+        ],
+        "checks": [
+          "Check battery terminals and fuses."
+        ],
+        "recommendedAction": "Charge or replace the battery, or replace a blown fuse.",
+        "problemIds": [
+          "burgman-no-power"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fuelspark",
+        "type": "possibleCauses",
+        "title": "Fuel or spark issue",
+        "summary": "The engine cranks but does not fire.",
+        "causes": [
+          {
+            "text": "Fouled spark plug",
+            "why": "Prevents ignition."
+          },
+          {
+            "text": "Fuel pump or injector issue",
+            "why": "No fuel reaching the cylinder."
+          }
+        ],
+        "checks": [
+          "Check fuel level."
+        ],
+        "recommendedAction": "Have a mechanic inspect the spark plug and fuel system.",
+        "problemIds": [
+          "burgman-wont-start"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery",
+        "summary": "Low battery power causes slow cranking.",
+        "causes": [
+          {
+            "text": "Weak battery",
+            "why": "Cannot spin the starter fast enough."
+          }
+        ],
+        "checks": [
+          "Try the kickstarter if equipped."
+        ],
+        "recommendedAction": "Charge or replace the battery.",
+        "problemIds": [
+          "burgman-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-switch",
+        "type": "possibleCauses",
+        "title": "Safety switch or starter relay",
+        "summary": "The side stand or brake switch may be blocking the starter.",
+        "causes": [
+          {
+            "text": "Side stand down, brake not squeezed, or faulty switch",
+            "why": "Safety interlocks block starting."
+          }
+        ],
+        "checks": [
+          "Raise the side stand fully and squeeze the rear brake lever firmly."
+        ],
+        "recommendedAction": "If it still does not crank, have a mechanic check the switches and starter relay.",
+        "problemIds": [
+          "burgman-no-crank"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-cvt-vibration",
+    "title": "CVT vibration or dragging on takeoff",
+    "description": "Checks for shuddering when accelerating from a stop.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-when",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-when",
+        "text": "When does the vibration happen?",
+        "options": [
+          {
+            "label": "Only when taking off from a stop",
+            "next": {
+              "resultId": "res-clutch"
+            }
+          },
+          {
+            "label": "At cruising speeds or with loss of power",
+            "next": {
+              "resultId": "res-belt"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-clutch",
+        "type": "possibleCauses",
+        "title": "Dirty CVT clutch",
+        "summary": "Dust on the clutch shoes causes takeoff shudder.",
+        "causes": [
+          {
+            "text": "CVT dust and glazed clutch lining",
+            "why": "Common in city traffic."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic open and clean the CVT.",
+        "problemIds": [
+          "burgman-cvt-dragging"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-belt",
+        "type": "possibleCauses",
+        "title": "Worn drive belt or rollers",
+        "summary": "Worn CVT parts cause vibration at speed.",
+        "causes": [
+          {
+            "text": "Worn V-belt or flat-spotted rollers",
+            "why": "Needs replacement at service intervals."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic inspect the belt and rollers.",
+        "problemIds": [
+          "burgman-cvt-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-stalling-idle",
+    "title": "Rough idle or stalling",
+    "description": "Checks when the Burgman Street stalls at stoplights or idles unevenly.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-fi",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-fi",
+        "text": "Is the FI / Check Engine light on?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "resultId": "res-fi"
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "resultId": "res-tb"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fi",
+        "type": "stop",
+        "title": "Fuel-injection fault",
+        "summary": "The ECU detected a sensor or injection error.",
+        "causes": [
+          {
+            "text": "Faulty sensor or fuel-injection issue",
+            "why": "Warning light is on."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a Suzuki mechanic scan the ECU.",
+        "problemIds": [
+          "burgman-fi-light"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-tb",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body or spark plug",
+        "summary": "Carbon buildup or a worn plug causes rough idling.",
+        "causes": [
+          {
+            "text": "Dirty throttle body",
+            "why": "Restricts idle air."
+          },
+          {
+            "text": "Worn spark plug or dirty air filter",
+            "why": "Causes weak combustion."
+          }
+        ],
+        "checks": [
+          "Check when the air filter and spark plug were last replaced."
+        ],
+        "recommendedAction": "Have a mechanic clean the throttle body and check the spark plug.",
+        "problemIds": [
+          "burgman-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-brakes-squeak",
+    "title": "Weak or squeaking brakes",
+    "description": "Checks for reduced braking power or brake noise.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-which",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-which",
+        "text": "Which brake is having the issue?",
+        "options": [
+          {
+            "label": "Front disc brake",
+            "next": {
+              "resultId": "res-front"
+            }
+          },
+          {
+            "label": "Rear drum brake",
+            "next": {
+              "resultId": "res-rear"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-front",
+        "type": "possibleCauses",
+        "title": "Worn front pads or brake fluid",
+        "summary": "Worn pads squeal; old fluid feels spongy.",
+        "causes": [
+          {
+            "text": "Worn brake pads or low/old fluid",
+            "why": "Reduces stopping power."
+          }
+        ],
+        "checks": [
+          "Check the brake fluid sight glass."
+        ],
+        "recommendedAction": "Have a mechanic replace worn pads and bleed the fluid.",
+        "problemIds": [
+          "burgman-front-brake"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-rear",
+        "type": "possibleCauses",
+        "title": "Rear brake adjustment or shoe wear",
+        "summary": "Drum brakes need periodic adjustment.",
+        "causes": [
+          {
+            "text": "Loose cable or dusty/worn shoes",
+            "why": "Increases lever travel."
+          }
+        ],
+        "checks": [
+          "Check the rear brake wear indicator."
+        ],
+        "recommendedAction": "Adjust the rear brake or have a mechanic clean/replace the shoes.",
+        "problemIds": [
+          "burgman-rear-brake"
+        ],
+        "mechanicAdvised": false
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-suspension-bottoming",
+    "title": "Harsh ride or suspension bottoming out",
+    "description": "Checks when the scooter hits bumps hard or feels unstable.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-tire",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-tire",
+        "text": "Are your front and rear tires inflated to the correct pressure?",
+        "options": [
+          {
+            "label": "Yes, tire pressure is good",
+            "next": {
+              "resultId": "res-shock"
+            }
+          },
+          {
+            "label": "No, or I have not checked",
+            "next": {
+              "resultId": "res-air"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-air",
+        "type": "possibleCauses",
+        "title": "Incorrect tire pressure",
+        "summary": "Low pressure makes bumps feel harsh and hurts handling.",
+        "causes": [
+          {
+            "text": "Underinflated tires",
+            "why": "Absorbs bumps poorly and risks rim damage."
+          }
+        ],
+        "checks": [
+          "Check tire pressure cold."
+        ],
+        "recommendedAction": "Inflate tires to the owner's manual specification.",
+        "problemIds": [
+          "burgman-tire-pressure"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-shock",
+        "type": "possibleCauses",
+        "title": "Worn rear shock or leaking fork seal",
+        "summary": "Suspension components wear out over rough roads.",
+        "causes": [
+          {
+            "text": "Leaking front fork seal",
+            "why": "Loss of fork oil causes bottoming out."
+          },
+          {
+            "text": "Weak rear shock absorber",
+            "why": "Bounces or bottoms out with a passenger."
+          }
+        ],
+        "checks": [
+          "Look for oil residue on the front fork tubes."
+        ],
+        "recommendedAction": "Have a mechanic inspect the fork seals and rear shock.",
+        "problemIds": [
+          "burgman-suspension"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-wont-start",
+    "title": "Engine will not start",
+    "description": "Step-by-step check when the Rouser NS125 Fi does not start.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-power",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-power",
+        "text": "Turn the ignition On and set the kill switch to RUN. Does the meter light up?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-crank"
+            }
+          },
+          {
+            "label": "No, everything is dark",
+            "next": {
+              "resultId": "res-dead"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-crank",
+        "text": "In neutral (or with clutch pulled), what happens when you press the start button?",
+        "options": [
+          {
+            "label": "Cranks normally, but does not start",
+            "next": {
+              "resultId": "res-fuelspark"
+            }
+          },
+          {
+            "label": "Cranks slowly or clicks",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "Nothing happens",
+            "next": {
+              "resultId": "res-switch"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-dead",
+        "type": "possibleCauses",
+        "title": "Dead battery or blown fuse",
+        "summary": "No power is reaching the bike.",
+        "causes": [
+          {
+            "text": "Discharged battery",
+            "why": "Common if left parked."
+          },
+          {
+            "text": "Blown main fuse",
+            "why": "Cuts all power."
+          }
+        ],
+        "checks": [
+          "Check battery terminals and fuses."
+        ],
+        "recommendedAction": "Charge or replace the battery, or replace a blown fuse.",
+        "problemIds": [
+          "rouser-no-power"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fuelspark",
+        "type": "possibleCauses",
+        "title": "Fuel or spark issue",
+        "summary": "The engine turns over but lacks fuel or spark.",
+        "causes": [
+          {
+            "text": "Fouled spark plug",
+            "why": "Prevents ignition."
+          },
+          {
+            "text": "Fuel pump or injector issue",
+            "why": "No fuel reaching the cylinder."
+          }
+        ],
+        "checks": [
+          "Verify there is petrol in the tank."
+        ],
+        "recommendedAction": "Have a mechanic check the spark plug and fuel system.",
+        "problemIds": [
+          "rouser-wont-start"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery",
+        "summary": "Not enough power to spin the starter.",
+        "causes": [
+          {
+            "text": "Weak battery",
+            "why": "Slow cranking or clicking relay."
+          }
+        ],
+        "checks": [
+          "Try the kickstarter if equipped."
+        ],
+        "recommendedAction": "Charge or replace the battery.",
+        "problemIds": [
+          "rouser-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-switch",
+        "type": "possibleCauses",
+        "title": "Kill switch, clutch switch, or relay",
+        "summary": "The starter circuit is blocked.",
+        "causes": [
+          {
+            "text": "Kill switch OFF, faulty clutch switch, or starter relay",
+            "why": "Prevents the starter from engaging."
+          }
+        ],
+        "checks": [
+          "Confirm the engine kill switch is at RUN and the bike is in neutral."
+        ],
+        "recommendedAction": "If it still does not crank, have a mechanic check the switches and relay.",
+        "problemIds": [
+          "rouser-no-crank"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-stalling-fi",
+    "title": "Stalling, rough idle, or FI light on",
+    "description": "Checks when the Rouser NS125 Fi stalls or shows a check-engine light.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-mil",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-mil",
+        "text": "Is the check-engine (FI) light on?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "resultId": "res-fi"
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "resultId": "res-idle"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fi",
+        "type": "stop",
+        "title": "Fuel-injection fault",
+        "summary": "The ECU detected a sensor or injection error.",
+        "causes": [
+          {
+            "text": "Sensor or injection fault",
+            "why": "Warning light is active."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a Kawasaki mechanic scan the ECU for fault codes.",
+        "problemIds": [
+          "rouser-fi-light"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-idle",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body or spark plug",
+        "summary": "Common causes of rough idle and stalling.",
+        "causes": [
+          {
+            "text": "Dirty throttle body",
+            "why": "Restricts idle airflow."
+          },
+          {
+            "text": "Worn spark plug or dirty air filter",
+            "why": "Causes weak combustion."
+          }
+        ],
+        "checks": [
+          "Check when the spark plug and air filter were last serviced."
+        ],
+        "recommendedAction": "Have a mechanic clean the throttle body and inspect the spark plug.",
+        "problemIds": [
+          "rouser-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-clutch-shift",
+    "title": "Hard shifting or clutch slipping",
+    "description": "Checks for stiff gear changes or slipping clutch.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-issue",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-issue",
+        "text": "What are you experiencing?",
+        "options": [
+          {
+            "label": "Gears are hard to shift",
+            "next": {
+              "resultId": "res-shift"
+            }
+          },
+          {
+            "label": "Engine revs high without matching acceleration",
+            "next": {
+              "resultId": "res-slip"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-shift",
+        "type": "possibleCauses",
+        "title": "Clutch cable slack or old oil",
+        "summary": "Improper clutch disengagement makes shifting stiff.",
+        "causes": [
+          {
+            "text": "Too much clutch lever free play",
+            "why": "Clutch does not fully disengage."
+          },
+          {
+            "text": "Old engine oil",
+            "why": "Degraded oil makes shifting clunky."
+          }
+        ],
+        "checks": [
+          "Check clutch lever free play."
+        ],
+        "recommendedAction": "Adjust the clutch cable and change the engine oil if due.",
+        "problemIds": [
+          "rouser-hard-shifting"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-slip",
+        "type": "possibleCauses",
+        "title": "Worn clutch plates or tight cable",
+        "summary": "The clutch is slipping under load.",
+        "causes": [
+          {
+            "text": "No cable free play or worn clutch plates",
+            "why": "Prevents full clutch lockup."
+          }
+        ],
+        "checks": [
+          "Ensure the clutch lever has a small amount of free play."
+        ],
+        "recommendedAction": "If free play is correct and it still slips, have a mechanic replace the clutch plates.",
+        "problemIds": [
+          "rouser-clutch-slip"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-chain-noise",
+    "title": "Drive chain noise or jerking",
+    "description": "Checks for rattling or jerky power delivery from the chain.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-chain",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-chain",
+        "text": "How does the chain look?",
+        "options": [
+          {
+            "label": "Loose or dry",
+            "next": {
+              "resultId": "res-lube"
+            }
+          },
+          {
+            "label": "Unevenly tight and loose",
+            "next": {
+              "resultId": "res-worn"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-lube",
+        "type": "possibleCauses",
+        "title": "Chain needs adjustment and lube",
+        "summary": "A dry or loose chain slaps and wears fast.",
+        "causes": [
+          {
+            "text": "Stretched or dry chain",
+            "why": "Needs regular maintenance."
+          }
+        ],
+        "checks": [
+          "Check chain slack."
+        ],
+        "recommendedAction": "Clean, lubricate, and adjust the chain.",
+        "problemIds": [
+          "rouser-chain-noise"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-worn",
+        "type": "possibleCauses",
+        "title": "Worn chain and sprockets",
+        "summary": "Tight spots mean the chain is stretched unevenly.",
+        "causes": [
+          {
+            "text": "Worn chain links or sprocket teeth",
+            "why": "Cannot be fixed by adjustment."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic replace the chain and sprockets as a set.",
+        "problemIds": [
+          "rouser-chain-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-electrical-battery",
+    "title": "Dim lights or battery draining quickly",
+    "description": "Checks when the battery dies repeatedly or lights flicker.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-age",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-age",
+        "text": "Is the battery more than 2 years old, or does it die even after a long ride?",
+        "options": [
+          {
+            "label": "Old battery",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "Newer battery, but still drains",
+            "next": {
+              "resultId": "res-charge"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Aging battery",
+        "summary": "Batteries lose capacity over time.",
+        "causes": [
+          {
+            "text": "Worn-out battery",
+            "why": "Can no longer hold a charge."
+          }
+        ],
+        "checks": [
+          "Check battery terminals for corrosion."
+        ],
+        "recommendedAction": "Replace the battery.",
+        "problemIds": [
+          "rouser-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-charge",
+        "type": "possibleCauses",
+        "title": "Charging system or parasitic drain",
+        "summary": "The regulator/rectifier or stator may not be charging.",
+        "causes": [
+          {
+            "text": "Faulty regulator/rectifier or stator",
+            "why": "Fails to recharge the battery while riding."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic test the charging voltage.",
+        "problemIds": [
+          "rouser-charging"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-wont-start",
+    "title": "Engine will not start",
+    "description": "Step-by-step check when the Barako II does not start.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-fuel",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-fuel",
+        "text": "Is the fuel valve (petcock) ON, and is there petrol in the tank?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-choke"
+            }
+          },
+          {
+            "label": "No, or I am not sure",
+            "next": {
+              "resultId": "res-fuel"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-choke",
+        "text": "If the engine is cold, did you pull the choke?",
+        "options": [
+          {
+            "label": "Yes, and it still does not start",
+            "next": {
+              "resultId": "res-spark"
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "resultId": "res-choke"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fuel",
+        "type": "possibleCauses",
+        "title": "Fuel valve off or empty tank",
+        "summary": "No fuel is reaching the carburetor.",
+        "causes": [
+          {
+            "text": "Fuel valve OFF or low fuel",
+            "why": "Blocks fuel flow."
+          }
+        ],
+        "checks": [
+          "Turn the fuel valve to ON (or RES if low)."
+        ],
+        "recommendedAction": "Refuel if needed and try starting again.",
+        "problemIds": [
+          "barako-no-fuel"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-choke",
+        "type": "possibleCauses",
+        "title": "Cold engine needs choke",
+        "summary": "Carbureted engines need a richer mixture when cold.",
+        "causes": [
+          {
+            "text": "Choke not engaged",
+            "why": "Too much air for a cold start."
+          }
+        ],
+        "checks": [
+          "Pull the choke lever, start the engine, then push it back in once warm."
+        ],
+        "recommendedAction": "Use the choke for cold starts.",
+        "problemIds": [
+          "barako-cold-start"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-spark",
+        "type": "possibleCauses",
+        "title": "Spark plug or carburetor issue",
+        "summary": "Fuel is present, so check spark or carb cleanliness.",
+        "causes": [
+          {
+            "text": "Fouled spark plug",
+            "why": "Common on heavy-duty workhorses."
+          },
+          {
+            "text": "Clogged carburetor jets",
+            "why": "Dirt or water in fuel blocks flow."
+          }
+        ],
+        "checks": [
+          "Check if the spark plug cap is tight."
+        ],
+        "recommendedAction": "Have a mechanic clean or replace the spark plug and check the carburetor.",
+        "problemIds": [
+          "barako-wont-start"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-carb-bogging",
+    "title": "Engine bogs down or lacks power",
+    "description": "Checks when the Barako II hesitates under load or pulling a tricycle.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-air",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-air",
+        "text": "When was the air filter last cleaned or replaced?",
+        "options": [
+          {
+            "label": "Recently",
+            "next": {
+              "resultId": "res-carb"
+            }
+          },
+          {
+            "label": "A long time ago, or I am not sure",
+            "next": {
+              "resultId": "res-filter"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-filter",
+        "type": "possibleCauses",
+        "title": "Clogged air filter",
+        "summary": "A dirty air filter chokes the engine, especially in dusty areas.",
+        "causes": [
+          {
+            "text": "Dirty air cleaner element",
+            "why": "Restricts airflow."
+          }
+        ],
+        "checks": [
+          "Inspect the air filter for heavy dust or oil."
+        ],
+        "recommendedAction": "Clean or replace the air filter.",
+        "problemIds": [
+          "barako-air-filter"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-carb",
+        "type": "possibleCauses",
+        "title": "Dirty carburetor or fuel filter",
+        "summary": "Restricted fuel flow causes bogging under load.",
+        "causes": [
+          {
+            "text": "Clogged carburetor main jet",
+            "why": "Starves the engine at mid-to-full throttle."
+          },
+          {
+            "text": "Dirty fuel strainer/filter",
+            "why": "Slows fuel delivery."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic clean the carburetor and fuel strainer.",
+        "problemIds": [
+          "barako-carb-bogging"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-clutch-slip",
+    "title": "Clutch slipping under heavy load",
+    "description": "Checks when the engine revs high without pulling strongly.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-cable",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-cable",
+        "text": "Does the clutch lever have a small amount of free play before it starts pulling?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "resultId": "res-plates"
+            }
+          },
+          {
+            "label": "No, it feels tight right away",
+            "next": {
+              "resultId": "res-adjust"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-adjust",
+        "type": "possibleCauses",
+        "title": "Clutch cable too tight",
+        "summary": "No free play keeps the clutch partially disengaged.",
+        "causes": [
+          {
+            "text": "Tight clutch cable",
+            "why": "Causes premature slipping."
+          }
+        ],
+        "checks": [
+          "Loosen the cable adjuster slightly to give 2–3 mm of lever free play."
+        ],
+        "recommendedAction": "Adjust the clutch cable free play.",
+        "problemIds": [
+          "barako-clutch-adjustment"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-plates",
+        "type": "possibleCauses",
+        "title": "Worn clutch plates or springs",
+        "summary": "Heavy loads wear out clutch linings over time.",
+        "causes": [
+          {
+            "text": "Worn clutch friction plates",
+            "why": "Cannot hold power under load."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic replace the clutch plates and springs.",
+        "problemIds": [
+          "barako-clutch-slip"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-chain-wear",
+    "title": "Chain slapping or sprocket wear",
+    "description": "Checks for drive chain noise or slipping.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-slack",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-slack",
+        "text": "Is the chain simply loose, or are the sprocket teeth sharp and hooked?",
+        "options": [
+          {
+            "label": "Just loose or dry",
+            "next": {
+              "resultId": "res-lube"
+            }
+          },
+          {
+            "label": "Sprocket teeth look sharp/hooked",
+            "next": {
+              "resultId": "res-set"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-lube",
+        "type": "possibleCauses",
+        "title": "Chain needs adjustment and oil",
+        "summary": "Regular tensioning prevents chain slap.",
+        "causes": [
+          {
+            "text": "Loose or dry chain",
+            "why": "Normal stretch from riding."
+          }
+        ],
+        "checks": [
+          "Check chain slack."
+        ],
+        "recommendedAction": "Adjust and lubricate the chain.",
+        "problemIds": [
+          "barako-chain-noise"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-set",
+        "type": "possibleCauses",
+        "title": "Worn chain and sprockets",
+        "summary": "Hooked teeth can cause the chain to jump.",
+        "causes": [
+          {
+            "text": "Worn-out chain and sprockets",
+            "why": "Heavy-duty use wears them down."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic replace the chain and sprockets together.",
+        "problemIds": [
+          "barako-chain-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-drum-brakes",
+    "title": "Weak or squeaking drum brakes",
+    "description": "Checks for poor stopping power on the Barako II.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-play",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-play",
+        "text": "Do you have to press the brake pedal or squeeze the lever very far before it bites?",
+        "options": [
+          {
+            "label": "Yes, lots of travel",
+            "next": {
+              "resultId": "res-adjust"
+            }
+          },
+          {
+            "label": "No, it feels firm but squeaks or grabs weakly",
+            "next": {
+              "resultId": "res-shoes"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-adjust",
+        "type": "possibleCauses",
+        "title": "Brake needs adjustment",
+        "summary": "Brake rods and cables stretch with use.",
+        "causes": [
+          {
+            "text": "Excessive brake free play",
+            "why": "Delays braking."
+          }
+        ],
+        "checks": [
+          "Check the brake wear indicator arrow on the hub."
+        ],
+        "recommendedAction": "Tighten the brake adjusting nut if within wear limits.",
+        "problemIds": [
+          "barako-brake-adjustment"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-shoes",
+        "type": "possibleCauses",
+        "title": "Worn or dusty brake shoes",
+        "summary": "Brake dust or glazed shoes reduce friction.",
+        "causes": [
+          {
+            "text": "Worn or glazed brake shoes",
+            "why": "Needs cleaning or replacement."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic inspect, clean, or replace the brake shoes.",
+        "problemIds": [
+          "barako-brake-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  }
 ]

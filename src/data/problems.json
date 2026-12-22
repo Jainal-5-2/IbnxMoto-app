@@ -1,176 +1,1794 @@
 [
- {"id":"click-starter-spins-no-start","title":"Starter turns the engine but it does not start","categoryId":"starting-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"You press the start button and the engine cranks, but it does not fire up and run.",
-  "symptoms":["The starter motor turns the engine over normally","The engine does not catch or run","The engine warning light (PGM-FI MIL) may be on"],
-  "possibleCauses":["The starting sequence was not followed correctly","No petrol, or very little petrol, in the tank","A fault in the fuel-injection system (often shown by the PGM-FI warning light)","A flooded engine after repeated cranking"],
-  "diagnosticSteps":["Re-read the starting procedure in the owner's manual: centre stand, ignition On, rear brake squeezed, throttle fully closed, then press the start button.","With the ignition On, confirm that the PGM-FI warning light and the high coolant temperature indicator are off.","Check that there is petrol in the tank. The fuel gauge starts flashing its first segment when roughly 1.2 L remains.","Check whether the PGM-FI warning light is on. If it is, stop here and contact a Honda dealer.","If the engine still does not start, the manual describes opening the throttle slightly (about 3 mm without freeplay), and if needed fully while cranking for 5 seconds, then repeating the normal sequence. Wait 10 seconds between attempts."],
-  "solutions":["Add petrol if the tank is empty (outdoors, engine off).","Follow the starting sequence exactly as in the manual.","If the warning light is on, or the engine still will not start, have a Honda dealer inspect the scooter."],
-  "difficulty":"beginner","tools":["None required"],
-  "warnings":["If the engine does not start within 5 seconds, turn the ignition Off and wait 10 seconds before trying again, to let the battery recover.","Never run the engine in a garage or other enclosed space. Exhaust contains toxic carbon monoxide.","Petrol is highly flammable. Refuel outdoors with the engine stopped and wipe up spills.","Stop and seek a mechanic if you smell petrol, see a fuel leak, or the warning light stays on."],
-  "relatedProblemIds":["click-starter-no-operation","click-mil-on"],"keywords":["no start","won't start","cranks","flooded","click 125i"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-starter-no-operation","title":"Starter motor does not operate","categoryId":"starting-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"Pressing the start button does nothing, or the engine will not crank.",
-  "symptoms":["No cranking sound when the start button is pressed","Display may be dim or off","Other electrical items may also be weak"],
-  "possibleCauses":["The starting sequence was not followed (the starter works only with the rear brake squeezed and the side stand up)","A blown fuse","A loose battery connection or corroded battery terminals","A weak or discharged battery"],
-  "diagnosticSteps":["Confirm the side stand is fully up and the rear brake lever is squeezed, then try the normal starting sequence.","Turn the ignition Off. Inspect the fuses (see the blown fuse entry) and replace any blown fuse with one of the same rating.","Check the battery connections for looseness and the terminals for white corrosion.","Check the battery condition (see the weak or dead battery entry)."],
-  "solutions":["Replace a blown fuse with the same rating.","Clean corroded terminals and secure the connections.","Charge the battery with a motorcycle battery charger.","If the problem continues, have a Honda dealer inspect the scooter."],
-  "difficulty":"intermediate","tools":["Phillips screwdriver (in the scooter tool kit)","Motorcycle battery charger","Wire brush or sandpaper and safety glasses (only if terminals are heavily corroded)"],
-  "warnings":["Batteries give off explosive hydrogen gas. Keep sparks and flame away, wear protective clothing and a face shield, or have a skilled mechanic do the work.","If battery electrolyte gets in your eyes, rinse with cool water for at least 15 minutes and see a doctor.","Never fit a fuse with a higher rating than specified.","Stop and seek a mechanic if wiring is damaged, the battery is swollen, leaking or hot, or you are unsure how to do a check."],
-  "relatedProblemIds":["click-blown-fuse","click-battery-weak-dead"],"keywords":["starter","won't crank","dead","start button"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-overheating","title":"Overheating: high coolant temperature indicator is on","categoryId":"cooling","motorcycleIds":["honda-click-125i-ph"],
-  "description":"The high coolant temperature indicator comes on and the scooter feels sluggish.",
-  "symptoms":["High coolant temperature indicator is on","Acceleration becomes sluggish"],
-  "possibleCauses":["Low coolant level or a coolant leak","Extended fast idling can also make the indicator come on"],
-  "diagnosticSteps":["Pull over safely and stop the engine with the ignition switch.","Let the engine cool with the ignition Off.","When cool, inspect the radiator hose for leaks. If there is a leak, do not start the engine.","Check the coolant level in the reserve tank while the engine is cold, scooter upright on level ground. The level should sit between the UPPER and LOWER marks.","If everything checks out normal, you may continue riding but watch the indicator closely."],
-  "solutions":["If the level is low, add the recommended coolant through the reserve tank only, up to the UPPER mark.","If there is a leak or the level keeps dropping, transport the scooter to a Honda dealer rather than riding it."],
-  "difficulty":"intermediate","tools":["Honda PRE-MIX COOLANT (undiluted)","Screwdriver for the reserve tank cover screw"],
-  "warnings":["Never remove the radiator cap while the engine is hot. Scalding coolant can spray out.","Do not add fluid at the radiator cap. Use the reserve tank cap.","Continuing to ride while overheated can cause serious engine damage.","Stop riding if the indicator comes back on, or if you find a leak."],
-  "relatedProblemIds":[],"keywords":["overheat","coolant","temperature","hot","radiator"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-mil-on","title":"Engine warning light (PGM-FI MIL) is on","categoryId":"fuel-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"The PGM-FI malfunction indicator lamp comes on while riding, or stays on after the ignition is switched On.",
-  "symptoms":["PGM-FI warning light on while riding","Warning light stays on after ignition On","Idling Stop system may stop working"],
-  "possibleCauses":["A fault detected in the programmed fuel-injection system (the lamp does not identify which part)"],
-  "diagnosticSteps":["Note when the light came on and how the scooter is behaving.","Do not try to clear or bypass it."],
-  "solutions":["Reduce speed and have the scooter inspected by a Honda dealer as soon as possible."],
-  "difficulty":"advanced","tools":["Dealer diagnostic equipment"],
-  "warnings":["The manual says the problem may be serious. Ride slowly and get it inspected promptly.","Stop and seek a mechanic if the scooter runs roughly, stalls, or loses power."],
-  "relatedProblemIds":["click-starter-spins-no-start","click-idling-stop-indicator-off"],"keywords":["check engine","mil","pgm-fi","warning light","fuel injection"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-battery-weak-dead","title":"Battery weak or goes dead","categoryId":"electrical-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"The battery is low, discharged, or the battery charging indicator comes on while riding.",
-  "symptoms":["Slow or weak cranking","Battery charging condition indicator on while riding","Anti-theft alarm not working","Idling Stop does not restart the engine"],
-  "possibleCauses":["Low battery voltage or reduced battery performance","Leaving the ignition On with the engine stopped","A long period stopped by the Idling Stop system with the headlight on","Non-Honda electrical accessories overloading the system"],
-  "diagnosticSteps":["Use the meter's battery voltage (V) display mode to see the current voltage.","Check for loose connections or corrosion at the battery terminals.","If the charging indicator comes on while riding, plan an inspection by a dealer."],
-  "solutions":["Remove the battery and charge it with a motorcycle battery charger.","If it does not recover after charging, contact your dealer.","Replace with the same type of maintenance-free battery (GTZ6V for the PH type)."],
-  "difficulty":"intermediate","tools":["Motorcycle battery charger","Phillips screwdriver (tool kit)"],
-  "warnings":["Do not use an automobile-type charger. It can overheat a scooter battery.","Do not jump-start from a car battery. It can damage the electrical system.","Do not remove the cap strip on this maintenance-free battery.","Batteries give off explosive hydrogen gas. Keep sparks and flame away.","Stop and seek a mechanic if the battery is swollen, leaking or hot."],
-  "relatedProblemIds":["click-starter-no-operation","click-idling-stop-wont-restart"],"keywords":["battery","charging indicator","dead battery","jump start"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-idling-stop-indicator-off","title":"Idling Stop indicator does not come on","categoryId":"electrical-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"The Idling Stop system does not become ready, so the engine does not stop at a standstill.",
-  "symptoms":["Idling Stop indicator never lights","Engine keeps idling at stops"],
-  "possibleCauses":["The Idling Stop switch is set to IDLING","The engine is not warm yet","The scooter has not been ridden above 10 km/h since starting","The PGM-FI warning light is on (the system is disabled to protect the engine)","Low battery voltage"],
-  "diagnosticSteps":["Set the Idling Stop switch to IDLING STOP.","Warm up the engine.","Ride above 10 km/h at least once.","Check whether the PGM-FI warning light is on.","Restart with the start button using the standard procedure and see if the system returns."],
-  "solutions":["Correct the switch position, warm the engine, and ride above 10 km/h.","If it happens frequently, contact a Honda dealer."],
-  "difficulty":"beginner","tools":["None required"],
-  "warnings":["If the PGM-FI warning light is on, see your dealer."],
-  "relatedProblemIds":["click-mil-on","click-battery-weak-dead"],"keywords":["idling stop","stop and go","indicator"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-idling-stop-wont-stop","title":"Engine not stopped by Idling Stop although the indicator is on","categoryId":"electrical-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"The Idling Stop indicator is lit but the engine keeps running when you stop.",
-  "symptoms":["Indicator lit at a stop","Engine continues to idle"],
-  "possibleCauses":["The scooter is not completely stopped (speed must be 0 km/h)","The throttle is not fully closed"],
-  "diagnosticSteps":["Bring the scooter to a complete stop.","Close the throttle fully."],
-  "solutions":["Stop completely with the throttle fully closed. If it still does not work, contact a Honda dealer."],
-  "difficulty":"beginner","tools":["None required"],"warnings":[],
-  "relatedProblemIds":["click-idling-stop-indicator-off"],"keywords":["idling stop","engine keeps running"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-idling-stop-wont-restart","title":"Engine does not restart after Idling Stop","categoryId":"starting-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"The engine stopped at a standstill but does not restart when you open the throttle.",
-  "symptoms":["Throttle opened but engine does not restart","Idling Stop indicator stopped flashing"],
-  "possibleCauses":["The side stand was lowered (this cancels the system)","The Idling Stop switch was moved to IDLING (this cancels the system)","Low or dead battery, or a loose battery lead"],
-  "diagnosticSteps":["Check whether the indicator is still flashing. If not, the system has been cancelled.","Check the battery and its terminals."],
-  "solutions":["If cancelled, restart using the start button and the standard starting procedure.","If the indicator flashes but the engine does not restart, check the battery. If it is weak, contact your dealer."],
-  "difficulty":"beginner","tools":["None required"],
-  "warnings":["Do not walk away while the Idling Stop indicator is flashing. Turn the ignition Off. The engine may start unexpectedly if the throttle is opened.","Leaving the headlight on during a long Idling Stop can run the battery down."],
-  "relatedProblemIds":["click-battery-weak-dead"],"keywords":["idling stop","restart","stalls at stop"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-tyre-puncture","title":"Tyre puncture","categoryId":"tires-wheels","motorcycleIds":["honda-click-125i-ph"],
-  "description":"A tyre loses air because of a puncture.",
-  "symptoms":["Tyre pressure dropping","Nail or object in the tread","Handling feels unstable"],
-  "possibleCauses":["Puncture from a nail or sharp object"],
-  "diagnosticSteps":["Stop safely and inspect the tyre for embedded objects, cuts or bulges.","Check how fast the air is escaping."],
-  "solutions":["For a minor puncture, an emergency repair with a tubeless tyre repair kit is possible. Follow the kit instructions.","Have a dealer inspect or replace the tyre afterwards. Wheel removal needs special tools and expertise."],
-  "difficulty":"intermediate","tools":["Tubeless tyre repair kit","Air pressure gauge"],
-  "warnings":["Riding on a temporary repair is risky. Do not exceed 50 km/h until the tyre is replaced.","This scooter uses tubeless tyres only. Do not fit an inner tube.","Stop and seek a mechanic if the tyre has cuts, bulges, exposed cords, or a large puncture."],
-  "relatedProblemIds":[],"keywords":["flat tire","flat tyre","puncture","nail"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-blown-fuse","title":"Blown fuse","categoryId":"electrical-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"An electrical item has stopped working and a fuse may have blown.",
-  "symptoms":["An electrical component stops working","No power to some systems"],
-  "possibleCauses":["A blown fuse","An electrical fault, if fuses fail repeatedly"],
-  "diagnosticSteps":["Turn the ignition Off.","Remove the battery lid and the battery cover from the step floor (remove the screw).","Pull out the fuses one at a time and look for a blown one.","Spare fuses are on the back of the battery cover."],
-  "solutions":["Replace a blown fuse with a spare of exactly the same rating (main fuse 25 A, other fuses 10 A).","If fuses keep failing, have a Honda dealer inspect the scooter."],
-  "difficulty":"beginner","tools":["Phillips screwdriver (tool kit)","Spare fuses of the correct rating"],
-  "warnings":["A fuse with a higher rating greatly increases the chance of electrical damage.","Non-Honda electrical accessories can overload the system.","Stop and seek a mechanic if a replacement fuse blows again."],
-  "relatedProblemIds":["click-starter-no-operation"],"keywords":["fuse","electrical","no power"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-intermittent-unstable-engine","title":"Engine runs unstably, on and off","categoryId":"fuel-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"The engine runs unevenly from time to time while riding, even with enough fuel.",
-  "symptoms":["Intermittent unstable running while riding"],
-  "possibleCauses":["A clogged fuel pump filter"],
-  "diagnosticSteps":["Confirm that there is sufficient petrol in the tank."],
-  "solutions":["If it keeps happening with enough fuel, have a Honda dealer inspect the scooter soon. The manual says you can continue riding with this symptom."],
-  "difficulty":"advanced","tools":["Dealer service"],
-  "warnings":["Stop and seek a mechanic if the engine stalls, the PGM-FI light is on, or you smell petrol."],
-  "relatedProblemIds":["click-mil-on"],"keywords":["hesitation","stuttering","sputter","fuel pump"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-fuel-gauge-error","title":"Fuel gauge shows a failure indication","categoryId":"fuel-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"The fuel gauge indicator flashes in a repeating pattern or goes off.",
-  "symptoms":["Fuel gauge flashes in a repeating pattern","Fuel gauge turns off"],
-  "possibleCauses":["An error in the fuel system or fuel gauge"],
-  "diagnosticSteps":["Note the display pattern. Do not rely on the gauge until it is inspected."],
-  "solutions":["See a Honda dealer as soon as possible."],
-  "difficulty":"advanced","tools":["Dealer service"],
-  "warnings":["Do not rely on the gauge. Refuel early so you do not run out of petrol."],
-  "relatedProblemIds":["click-mil-on"],"keywords":["fuel gauge","fuel meter","flashing"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"click-led-light-out","title":"A light is not working (all lights are LED)","categoryId":"electrical-system","motorcycleIds":["honda-click-125i-ph"],
-  "description":"A headlight, signal, brake or tail light does not come on.",
-  "symptoms":["A light does not turn on when it should"],
-  "possibleCauses":["A failed LED unit (this scooter uses LEDs for all lights)"],
-  "diagnosticSteps":["Check the relevant fuse first (see the blown fuse entry)."],
-  "solutions":["There are no replaceable bulbs. See a Honda dealer for servicing."],
-  "difficulty":"advanced","tools":["Dealer service"],
-  "warnings":["Do not ride at night with a failed headlight or brake light."],
-  "relatedProblemIds":["click-blown-fuse"],"keywords":["headlight","brake light","signal","led"],
-  "sourceIds":["src-honda-click125i-om"],"reviewStatus":"reviewed"},
-
- {"id":"honda-general-wont-start","title":"Engine will not start: simple checks","categoryId":"starting-system","motorcycleIds":["honda-general"],
-  "description":"Common checks to make when a Honda motorcycle will not start, before assuming a serious fault.",
-  "symptoms":["Engine does not start","Starter may crank or may not"],
-  "possibleCauses":["Correct starting sequence not followed","No petrol","Engine stop switch (kill switch) in the OFF position","Transmission not in neutral, side stand not fully raised, or brake/clutch lever not pulled where the model requires it","Fuel valve off or choke not used on a carbureted model","Weak battery"],
-  "diagnosticSteps":["Follow the starting sequence in your owner's manual.","Turn the ignition On. If the display and indicators do not light, see the no-display entry.","Check petrol. With no gauge, look in with a flashlight and rock the bike gently. You should hear sloshing if some fuel remains.","Check the engine stop switch is at RUN.","Check the transmission is in neutral.","Check the side stand is fully raised (dirt or rust at its joint can stop it from fully raising).","Pull the brake lever, or the clutch lever, if your model requires it.","Fuel-injected model: check whether the check engine light (PGM-FI MIL) stays on.","Carbureted model: check the fuel valve is ON (use RES only if ON gives no fuel, and wait for fuel to reach the carburetor), and pull the choke if the engine is cold.","Listen to the starter. A weak sound suggests a weak battery."],
-  "solutions":["Correct whichever simple item was wrong and try again calmly.","Recharge a weak battery with a motorcycle charger, or have a Honda dealer inspect it.","If the check engine light is on, do not ride at high speed. Have a dealer inspect it soon."],
-  "difficulty":"beginner","tools":["Flashlight (for checking fuel)","Motorcycle battery charger (for a weak battery)"],
-  "warnings":["Do not keep cranking over and over, or start removing parts. This can make things worse.","Keeping the starter running with a weak battery can run it flat.","Stop and seek a mechanic if you are unsure what is wrong."],
-  "relatedProblemIds":["honda-general-no-display"],"keywords":["won't start","kill switch","side stand","choke","fuel valve","battery"],
-  "sourceIds":["src-honda-global-wont-start"],"reviewStatus":"reviewed"},
-
- {"id":"honda-general-no-display","title":"No display or indicators with ignition On","categoryId":"electrical-system","motorcycleIds":["honda-general"],
-  "description":"With the ignition On, the meter and indicators do not light at all.",
-  "symptoms":["Dark meter","No indicator lights","No starter response"],
-  "possibleCauses":["Completely exhausted battery","A failure in the electrical system"],
-  "diagnosticSteps":["The cause is not easy to identify at home."],
-  "solutions":["Have a Honda dealer inspect and repair it."],
-  "difficulty":"advanced","tools":["Dealer service"],
-  "warnings":["Stop and seek a mechanic if you see damaged wiring or smell burning."],
-  "relatedProblemIds":["honda-general-wont-start"],"keywords":["dead","no lights","electrical"],
-  "sourceIds":["src-honda-global-wont-start"],"reviewStatus":"reviewed"},
-
- {"id":"yamaha-general-hard-starting","title":"Hard starting: fuel, compression, ignition and battery checks","categoryId":"starting-system","motorcycleIds":["yamaha-general"],
-  "description":"Draft. A general order of checks used in Yamaha scooter manuals: fuel, compression, ignition, then battery. It is not specific to the Philippine models.",
-  "symptoms":["Engine does not start","Engine turns over slowly or quickly"],
-  "possibleCauses":["No fuel","Poor compression","Spark plug problem (fouled, wet, or wrong gap)","Weak battery or loose battery leads"],
-  "diagnosticSteps":["Check the fuel level.","Notice how the engine turns over with the electric starter: quickly, or slowly.","If it turns slowly, check the battery lead connections and charge the battery if needed.","If it turns quickly but will not start, the chart leads to compression and spark plug checks. Have a Yamaha dealer perform these."],
-  "solutions":["Refuel or recharge the battery where that is the cause.","Otherwise have a Yamaha dealer check the vehicle."],
-  "difficulty":"intermediate","tools":["Motorcycle battery charger"],
-  "warnings":["Draft content from other Yamaha models. Verify against your own owner's manual.","Spark plug and compression checks should be done by a mechanic unless you have the skills and tools.","Stop and seek a mechanic if you are unsure."],
-  "relatedProblemIds":[],"keywords":["yamaha","won't start","mio","hard start"],
-  "sourceIds":["src-yamaha-chart"],"reviewStatus":"draft"}
+  {
+    "id": "click-starter-spins-no-start",
+    "title": "Starter turns the engine but it does not start",
+    "categoryId": "starting-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "You press the start button and the engine cranks, but it does not fire up and run.",
+    "symptoms": [
+      "The starter motor turns the engine over normally",
+      "The engine does not catch or run",
+      "The engine warning light (PGM-FI MIL) may be on"
+    ],
+    "possibleCauses": [
+      "The starting sequence was not followed correctly",
+      "No petrol, or very little petrol, in the tank",
+      "A fault in the fuel-injection system (often shown by the PGM-FI warning light)",
+      "A flooded engine after repeated cranking"
+    ],
+    "diagnosticSteps": [
+      "Re-read the starting procedure in the owner's manual: centre stand, ignition On, rear brake squeezed, throttle fully closed, then press the start button.",
+      "With the ignition On, confirm that the PGM-FI warning light and the high coolant temperature indicator are off.",
+      "Check that there is petrol in the tank. The fuel gauge starts flashing its first segment when roughly 1.2 L remains.",
+      "Check whether the PGM-FI warning light is on. If it is, stop here and contact a Honda dealer.",
+      "If the engine still does not start, the manual describes opening the throttle slightly (about 3 mm without freeplay), and if needed fully while cranking for 5 seconds, then repeating the normal sequence. Wait 10 seconds between attempts."
+    ],
+    "solutions": [
+      "Add petrol if the tank is empty (outdoors, engine off).",
+      "Follow the starting sequence exactly as in the manual.",
+      "If the warning light is on, or the engine still will not start, have a Honda dealer inspect the scooter."
+    ],
+    "difficulty": "beginner",
+    "tools": ["None required"],
+    "warnings": [
+      "If the engine does not start within 5 seconds, turn the ignition Off and wait 10 seconds before trying again, to let the battery recover.",
+      "Never run the engine in a garage or other enclosed space. Exhaust contains toxic carbon monoxide.",
+      "Petrol is highly flammable. Refuel outdoors with the engine stopped and wipe up spills.",
+      "Stop and seek a mechanic if you smell petrol, see a fuel leak, or the warning light stays on."
+    ],
+    "relatedProblemIds": ["click-starter-no-operation", "click-mil-on"],
+    "keywords": ["no start", "won't start", "cranks", "flooded", "click 125i"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-starter-no-operation",
+    "title": "Starter motor does not operate",
+    "categoryId": "starting-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "Pressing the start button does nothing, or the engine will not crank.",
+    "symptoms": [
+      "No cranking sound when the start button is pressed",
+      "Display may be dim or off",
+      "Other electrical items may also be weak"
+    ],
+    "possibleCauses": [
+      "The starting sequence was not followed (the starter works only with the rear brake squeezed and the side stand up)",
+      "A blown fuse",
+      "A loose battery connection or corroded battery terminals",
+      "A weak or discharged battery"
+    ],
+    "diagnosticSteps": [
+      "Confirm the side stand is fully up and the rear brake lever is squeezed, then try the normal starting sequence.",
+      "Turn the ignition Off. Inspect the fuses (see the blown fuse entry) and replace any blown fuse with one of the same rating.",
+      "Check the battery connections for looseness and the terminals for white corrosion.",
+      "Check the battery condition (see the weak or dead battery entry)."
+    ],
+    "solutions": [
+      "Replace a blown fuse with the same rating.",
+      "Clean corroded terminals and secure the connections.",
+      "Charge the battery with a motorcycle battery charger.",
+      "If the problem continues, have a Honda dealer inspect the scooter."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Phillips screwdriver (in the scooter tool kit)",
+      "Motorcycle battery charger",
+      "Wire brush or sandpaper and safety glasses (only if terminals are heavily corroded)"
+    ],
+    "warnings": [
+      "Batteries give off explosive hydrogen gas. Keep sparks and flame away, wear protective clothing and a face shield, or have a skilled mechanic do the work.",
+      "If battery electrolyte gets in your eyes, rinse with cool water for at least 15 minutes and see a doctor.",
+      "Never fit a fuse with a higher rating than specified.",
+      "Stop and seek a mechanic if wiring is damaged, the battery is swollen, leaking or hot, or you are unsure how to do a check."
+    ],
+    "relatedProblemIds": ["click-blown-fuse", "click-battery-weak-dead"],
+    "keywords": ["starter", "won't crank", "dead", "start button"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-overheating",
+    "title": "Overheating: high coolant temperature indicator is on",
+    "categoryId": "cooling",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "The high coolant temperature indicator comes on and the scooter feels sluggish.",
+    "symptoms": [
+      "High coolant temperature indicator is on",
+      "Acceleration becomes sluggish"
+    ],
+    "possibleCauses": [
+      "Low coolant level or a coolant leak",
+      "Extended fast idling can also make the indicator come on"
+    ],
+    "diagnosticSteps": [
+      "Pull over safely and stop the engine with the ignition switch.",
+      "Let the engine cool with the ignition Off.",
+      "When cool, inspect the radiator hose for leaks. If there is a leak, do not start the engine.",
+      "Check the coolant level in the reserve tank while the engine is cold, scooter upright on level ground. The level should sit between the UPPER and LOWER marks.",
+      "If everything checks out normal, you may continue riding but watch the indicator closely."
+    ],
+    "solutions": [
+      "If the level is low, add the recommended coolant through the reserve tank only, up to the UPPER mark.",
+      "If there is a leak or the level keeps dropping, transport the scooter to a Honda dealer rather than riding it."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Honda PRE-MIX COOLANT (undiluted)",
+      "Screwdriver for the reserve tank cover screw"
+    ],
+    "warnings": [
+      "Never remove the radiator cap while the engine is hot. Scalding coolant can spray out.",
+      "Do not add fluid at the radiator cap. Use the reserve tank cap.",
+      "Continuing to ride while overheated can cause serious engine damage.",
+      "Stop riding if the indicator comes back on, or if you find a leak."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["overheat", "coolant", "temperature", "hot", "radiator"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-mil-on",
+    "title": "Engine warning light (PGM-FI MIL) is on",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "The PGM-FI malfunction indicator lamp comes on while riding, or stays on after the ignition is switched On.",
+    "symptoms": [
+      "PGM-FI warning light on while riding",
+      "Warning light stays on after ignition On",
+      "Idling Stop system may stop working"
+    ],
+    "possibleCauses": [
+      "A fault detected in the programmed fuel-injection system (the lamp does not identify which part)"
+    ],
+    "diagnosticSteps": [
+      "Note when the light came on and how the scooter is behaving.",
+      "Do not try to clear or bypass it."
+    ],
+    "solutions": [
+      "Reduce speed and have the scooter inspected by a Honda dealer as soon as possible."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Dealer diagnostic equipment"],
+    "warnings": [
+      "The manual says the problem may be serious. Ride slowly and get it inspected promptly.",
+      "Stop and seek a mechanic if the scooter runs roughly, stalls, or loses power."
+    ],
+    "relatedProblemIds": ["click-starter-spins-no-start", "click-idling-stop-indicator-off"],
+    "keywords": ["check engine", "mil", "pgm-fi", "warning light", "fuel injection"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-battery-weak-dead",
+    "title": "Battery weak or goes dead",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "The battery is low, discharged, or the battery charging indicator comes on while riding.",
+    "symptoms": [
+      "Slow or weak cranking",
+      "Battery charging condition indicator on while riding",
+      "Anti-theft alarm not working",
+      "Idling Stop does not restart the engine"
+    ],
+    "possibleCauses": [
+      "Low battery voltage or reduced battery performance",
+      "Leaving the ignition On with the engine stopped",
+      "A long period stopped by the Idling Stop system with the headlight on",
+      "Non-Honda electrical accessories overloading the system"
+    ],
+    "diagnosticSteps": [
+      "Use the meter's battery voltage (V) display mode to see the current voltage.",
+      "Check for loose connections or corrosion at the battery terminals.",
+      "If the charging indicator comes on while riding, plan an inspection by a dealer."
+    ],
+    "solutions": [
+      "Remove the battery and charge it with a motorcycle battery charger.",
+      "If it does not recover after charging, contact your dealer.",
+      "Replace with the same type of maintenance-free battery (GTZ6V for the PH type)."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Motorcycle battery charger", "Phillips screwdriver (tool kit)"],
+    "warnings": [
+      "Do not use an automobile-type charger. It can overheat a scooter battery.",
+      "Do not jump-start from a car battery. It can damage the electrical system.",
+      "Do not remove the cap strip on this maintenance-free battery.",
+      "Batteries give off explosive hydrogen gas. Keep sparks and flame away.",
+      "Stop and seek a mechanic if the battery is swollen, leaking or hot."
+    ],
+    "relatedProblemIds": ["click-starter-no-operation", "click-idling-stop-wont-restart"],
+    "keywords": ["battery", "charging indicator", "dead battery", "jump start"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-idling-stop-indicator-off",
+    "title": "Idling Stop indicator does not come on",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "The Idling Stop system does not become ready, so the engine does not stop at a standstill.",
+    "symptoms": [
+      "Idling Stop indicator never lights",
+      "Engine keeps idling at stops"
+    ],
+    "possibleCauses": [
+      "The Idling Stop switch is set to IDLING",
+      "The engine is not warm yet",
+      "The scooter has not been ridden above 10 km/h since starting",
+      "The PGM-FI warning light is on (the system is disabled to protect the engine)",
+      "Low battery voltage"
+    ],
+    "diagnosticSteps": [
+      "Set the Idling Stop switch to IDLING STOP.",
+      "Warm up the engine.",
+      "Ride above 10 km/h at least once.",
+      "Check whether the PGM-FI warning light is on.",
+      "Restart with the start button using the standard procedure and see if the system returns."
+    ],
+    "solutions": [
+      "Correct the switch position, warm the engine, and ride above 10 km/h.",
+      "If it happens frequently, contact a Honda dealer."
+    ],
+    "difficulty": "beginner",
+    "tools": ["None required"],
+    "warnings": ["If the PGM-FI warning light is on, see your dealer."],
+    "relatedProblemIds": ["click-mil-on", "click-battery-weak-dead"],
+    "keywords": ["idling stop", "stop and go", "indicator"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-idling-stop-wont-stop",
+    "title": "Engine not stopped by Idling Stop although the indicator is on",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "The Idling Stop indicator is lit but the engine keeps running when you stop.",
+    "symptoms": [
+      "Indicator lit at a stop",
+      "Engine continues to idle"
+    ],
+    "possibleCauses": [
+      "The scooter is not completely stopped (speed must be 0 km/h)",
+      "The throttle is not fully closed"
+    ],
+    "diagnosticSteps": [
+      "Bring the scooter to a complete stop.",
+      "Close the throttle fully."
+    ],
+    "solutions": [
+      "Stop completely with the throttle fully closed. If it still does not work, contact a Honda dealer."
+    ],
+    "difficulty": "beginner",
+    "tools": ["None required"],
+    "warnings": [],
+    "relatedProblemIds": ["click-idling-stop-indicator-off"],
+    "keywords": ["idling stop", "engine keeps running"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-idling-stop-wont-restart",
+    "title": "Engine does not restart after Idling Stop",
+    "categoryId": "starting-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "The engine stopped at a standstill but does not restart when you open the throttle.",
+    "symptoms": [
+      "Throttle opened but engine does not restart",
+      "Idling Stop indicator stopped flashing"
+    ],
+    "possibleCauses": [
+      "The side stand was lowered (this cancels the system)",
+      "The Idling Stop switch was moved to IDLING (this cancels the system)",
+      "Low or dead battery, or a loose battery lead"
+    ],
+    "diagnosticSteps": [
+      "Check whether the indicator is still flashing. If not, the system has been cancelled.",
+      "Check the battery and its terminals."
+    ],
+    "solutions": [
+      "If cancelled, restart using the start button and the standard starting procedure.",
+      "If the indicator flashes but the engine does not restart, check the battery. If it is weak, contact your dealer."
+    ],
+    "difficulty": "beginner",
+    "tools": ["None required"],
+    "warnings": [
+      "Do not walk away while the Idling Stop indicator is flashing. Turn the ignition Off. The engine may start unexpectedly if the throttle is opened.",
+      "Leaving the headlight on during a long Idling Stop can run the battery down."
+    ],
+    "relatedProblemIds": ["click-battery-weak-dead"],
+    "keywords": ["idling stop", "restart", "stalls at stop"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-tyre-puncture",
+    "title": "Tyre puncture",
+    "categoryId": "tires-wheels",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "A tyre loses air because of a puncture.",
+    "symptoms": [
+      "Tyre pressure dropping",
+      "Nail or object in the tread",
+      "Handling feels unstable"
+    ],
+    "possibleCauses": ["Puncture from a nail or sharp object"],
+    "diagnosticSteps": [
+      "Stop safely and inspect the tyre for embedded objects, cuts or bulges.",
+      "Check how fast the air is escaping."
+    ],
+    "solutions": [
+      "For a minor puncture, an emergency repair with a tubeless tyre repair kit is possible. Follow the kit instructions.",
+      "Have a dealer inspect or replace the tyre afterwards. Wheel removal needs special tools and expertise."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Tubeless tyre repair kit", "Air pressure gauge"],
+    "warnings": [
+      "Riding on a temporary repair is risky. Do not exceed 50 km/h until the tyre is replaced.",
+      "This scooter uses tubeless tyres only. Do not fit an inner tube.",
+      "Stop and seek a mechanic if the tyre has cuts, bulges, exposed cords, or a large puncture."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["flat tire", "flat tyre", "puncture", "nail"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-blown-fuse",
+    "title": "Blown fuse",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "An electrical item has stopped working and a fuse may have blown.",
+    "symptoms": [
+      "An electrical component stops working",
+      "No power to some systems"
+    ],
+    "possibleCauses": [
+      "A blown fuse",
+      "An electrical fault, if fuses fail repeatedly"
+    ],
+    "diagnosticSteps": [
+      "Turn the ignition Off.",
+      "Remove the battery lid and the battery cover from the step floor (remove the screw).",
+      "Pull out the fuses one at a time and look for a blown one.",
+      "Spare fuses are on the back of the battery cover."
+    ],
+    "solutions": [
+      "Replace a blown fuse with a spare of exactly the same rating (main fuse 25 A, other fuses 10 A).",
+      "If fuses keep failing, have a Honda dealer inspect the scooter."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Phillips screwdriver (tool kit)", "Spare fuses of the correct rating"],
+    "warnings": [
+      "A fuse with a higher rating greatly increases the chance of electrical damage.",
+      "Non-Honda electrical accessories can overload the system.",
+      "Stop and seek a mechanic if a replacement fuse blows again."
+    ],
+    "relatedProblemIds": ["click-starter-no-operation"],
+    "keywords": ["fuse", "electrical", "no power"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-intermittent-unstable-engine",
+    "title": "Engine runs unstably, on and off",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "The engine runs unevenly from time to time while riding, even with enough fuel.",
+    "symptoms": ["Intermittent unstable running while riding"],
+    "possibleCauses": ["A clogged fuel pump filter"],
+    "diagnosticSteps": ["Confirm that there is sufficient petrol in the tank."],
+    "solutions": [
+      "If it keeps happening with enough fuel, have a Honda dealer inspect the scooter soon. The manual says you can continue riding with this symptom."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Dealer service"],
+    "warnings": [
+      "Stop and seek a mechanic if the engine stalls, the PGM-FI light is on, or you smell petrol."
+    ],
+    "relatedProblemIds": ["click-mil-on"],
+    "keywords": ["hesitation", "stuttering", "sputter", "fuel pump"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-fuel-gauge-error",
+    "title": "Fuel gauge shows a failure indication",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "The fuel gauge indicator flashes in a repeating pattern or goes off.",
+    "symptoms": [
+      "Fuel gauge flashes in a repeating pattern",
+      "Fuel gauge turns off"
+    ],
+    "possibleCauses": ["An error in the fuel system or fuel gauge"],
+    "diagnosticSteps": ["Note the display pattern. Do not rely on the gauge until it is inspected."],
+    "solutions": ["See a Honda dealer as soon as possible."],
+    "difficulty": "advanced",
+    "tools": ["Dealer service"],
+    "warnings": ["Do not rely on the gauge. Refuel early so you do not run out of petrol."],
+    "relatedProblemIds": ["click-mil-on"],
+    "keywords": ["fuel gauge", "fuel meter", "flashing"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "click-led-light-out",
+    "title": "A light is not working (all lights are LED)",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "A headlight, signal, brake or tail light does not come on.",
+    "symptoms": ["A light does not turn on when it should"],
+    "possibleCauses": ["A failed LED unit (this scooter uses LEDs for all lights)"],
+    "diagnosticSteps": ["Check the relevant fuse first (see the blown fuse entry)."],
+    "solutions": ["There are no replaceable bulbs. See a Honda dealer for servicing."],
+    "difficulty": "advanced",
+    "tools": ["Dealer service"],
+    "warnings": ["Do not ride at night with a failed headlight or brake light."],
+    "relatedProblemIds": ["click-blown-fuse"],
+    "keywords": ["headlight", "brake light", "signal", "led"],
+    "sourceIds": ["src-honda-click125i-om"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "honda-general-wont-start",
+    "title": "Engine will not start: simple checks",
+    "categoryId": "starting-system",
+    "motorcycleIds": ["honda-general"],
+    "description": "Common checks to make when a Honda motorcycle will not start, before assuming a serious fault.",
+    "symptoms": [
+      "Engine does not start",
+      "Starter may crank or may not"
+    ],
+    "possibleCauses": [
+      "Correct starting sequence not followed",
+      "No petrol",
+      "Engine stop switch (kill switch) in the OFF position",
+      "Transmission not in neutral, side stand not fully raised, or brake/clutch lever not pulled where the model requires it",
+      "Fuel valve off or choke not used on a carbureted model",
+      "Weak battery"
+    ],
+    "diagnosticSteps": [
+      "Follow the starting sequence in your owner's manual.",
+      "Turn the ignition On. If the display and indicators do not light, see the no-display entry.",
+      "Check petrol. With no gauge, look in with a flashlight and rock the bike gently. You should hear sloshing if some fuel remains.",
+      "Check the engine stop switch is at RUN.",
+      "Check the transmission is in neutral.",
+      "Check the side stand is fully raised (dirt or rust at its joint can stop it from fully raising).",
+      "Pull the brake lever, or the clutch lever, if your model requires it.",
+      "Fuel-injected model: check whether the check engine light (PGM-FI MIL) stays on.",
+      "Carbureted model: check the fuel valve is ON (use RES only if ON gives no fuel, and wait for fuel to reach the carburetor), and pull the choke if the engine is cold.",
+      "Listen to the starter. A weak sound suggests a weak battery."
+    ],
+    "solutions": [
+      "Correct whichever simple item was wrong and try again calmly.",
+      "Recharge a weak battery with a motorcycle charger, or have a Honda dealer inspect it.",
+      "If the check engine light is on, do not ride at high speed. Have a dealer inspect it soon."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Flashlight (for checking fuel)",
+      "Motorcycle battery charger (for a weak battery)"
+    ],
+    "warnings": [
+      "Do not keep cranking over and over, or start removing parts. This can make things worse.",
+      "Keeping the starter running with a weak battery can run it flat.",
+      "Stop and seek a mechanic if you are unsure what is wrong."
+    ],
+    "relatedProblemIds": ["honda-general-no-display"],
+    "keywords": ["won't start", "kill switch", "side stand", "choke", "fuel valve", "battery"],
+    "sourceIds": ["src-honda-global-wont-start"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "honda-general-no-display",
+    "title": "No display or indicators with ignition On",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["honda-general"],
+    "description": "With the ignition On, the meter and indicators do not light at all.",
+    "symptoms": [
+      "Dark meter",
+      "No indicator lights",
+      "No starter response"
+    ],
+    "possibleCauses": [
+      "Completely exhausted battery",
+      "A failure in the electrical system"
+    ],
+    "diagnosticSteps": ["The cause is not easy to identify at home."],
+    "solutions": ["Have a Honda dealer inspect and repair it."],
+    "difficulty": "advanced",
+    "tools": ["Dealer service"],
+    "warnings": ["Stop and seek a mechanic if you see damaged wiring or smell burning."],
+    "relatedProblemIds": ["honda-general-wont-start"],
+    "keywords": ["dead", "no lights", "electrical"],
+    "sourceIds": ["src-honda-global-wont-start"],
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "yamaha-general-hard-starting",
+    "title": "Hard starting: fuel, compression, ignition and battery checks",
+    "categoryId": "starting-system",
+    "motorcycleIds": ["yamaha-general"],
+    "description": "Draft. A general order of checks used in Yamaha scooter manuals: fuel, compression, ignition, then battery. It is not specific to the Philippine models.",
+    "symptoms": [
+      "Engine does not start",
+      "Engine turns over slowly or quickly"
+    ],
+    "possibleCauses": [
+      "No fuel",
+      "Poor compression",
+      "Spark plug problem (fouled, wet, or wrong gap)",
+      "Weak battery or loose battery leads"
+    ],
+    "diagnosticSteps": [
+      "Check the fuel level.",
+      "Notice how the engine turns over with the electric starter: quickly, or slowly.",
+      "If it turns slowly, check the battery lead connections and charge the battery if needed.",
+      "If it turns quickly but will not start, the chart leads to compression and spark plug checks. Have a Yamaha dealer perform these."
+    ],
+    "solutions": [
+      "Refuel or recharge the battery where that is the cause.",
+      "Otherwise have a Yamaha dealer check the vehicle."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Motorcycle battery charger"],
+    "warnings": [
+      "Draft content from other Yamaha models. Verify against your own owner's manual.",
+      "Spark plug and compression checks should be done by a mechanic unless you have the skills and tools.",
+      "Stop and seek a mechanic if you are unsure."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["yamaha", "won't start", "mio", "hard start"],
+    "sourceIds": ["src-yamaha-chart"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-general-brake-squeak-weak",
+    "title": "Brakes squeaking or feeling weak",
+    "categoryId": "brakes",
+    "motorcycleIds": ["honda-general"],
+    "description": "Brake performance feels spongy or weak, or the brakes squeak when applied.",
+    "symptoms": [
+      "Squeaking or grinding noise when braking",
+      "Longer stopping distance",
+      "Brake lever feels spongy or travels too far"
+    ],
+    "possibleCauses": [
+      "Worn brake pads or brake shoes",
+      "Dust or dirt on the brake disc or drum",
+      "Low brake fluid level or air in the hydraulic brake line",
+      "Improperly adjusted rear drum brake freeplay"
+    ],
+    "diagnosticSteps": [
+      "Inspect the brake pad wear indicator grooves on disc brakes, or the wear indicator arrow on drum brakes.",
+      "Check the brake fluid reservoir level through the sight glass (on disc-brake models).",
+      "Check brake lever freeplay against your owner's manual."
+    ],
+    "solutions": [
+      "Replace worn brake pads or shoes before the metal backing plate damages the disc or drum.",
+      "Adjust rear drum brake freeplay if needed.",
+      "Have a Honda dealer bleed the brakes or top up with the specified DOT 3 or DOT 4 brake fluid."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Owner's manual", "Open-end wrench (for drum brake adjuster nut)"],
+    "warnings": [
+      "Do not ride with worn-out brakes or a leaking brake line.",
+      "Keep brake fluid off painted surfaces and plastic parts, as it damages finishes."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["brakes", "squeak", "spongy", "brake pads", "honda"],
+    "sourceIds": ["src-honda-global-wont-start"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-general-engine-stalls-idle",
+    "title": "Engine stalls at idle or low speed",
+    "categoryId": "engine",
+    "motorcycleIds": ["honda-general"],
+    "description": "The motorcycle starts, but stalls when you close the throttle at traffic lights or slow down.",
+    "symptoms": [
+      "Engine dies when coming to a stop",
+      "Unstable or very low idle speed",
+      "Needs throttle input to stay running"
+    ],
+    "possibleCauses": [
+      "Dirty air filter element",
+      "Fouled or worn spark plug",
+      "Dirty throttle body or carburetor",
+      "Low idle speed setting (on adjustable models)"
+    ],
+    "diagnosticSteps": [
+      "Check if the air filter is clogged with dust or oil.",
+      "Check when the spark plug was last replaced.",
+      "Listen for whether the idle speed drops unusually low once warmed up."
+    ],
+    "solutions": [
+      "Clean or replace the air filter element according to your maintenance schedule.",
+      "Replace a fouled or worn spark plug with the specified type.",
+      "Have a Honda dealer clean the throttle body/carburetor and check fuel injection or valve clearance."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Screwdriver", "Spark plug wrench (if experienced)"],
+    "warnings": [
+      "Let the engine cool completely before removing the spark plug.",
+      "Do not overtighten the spark plug when reinstalling."
+    ],
+    "relatedProblemIds": ["honda-general-wont-start"],
+    "keywords": ["stalling", "idle", "dies at stop", "air filter", "spark plug"],
+    "sourceIds": ["src-honda-global-wont-start"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-general-chain-noise-slack",
+    "title": "Drive chain rattling, slapping, or loose (chain-drive models)",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": ["honda-general"],
+    "description": "A rattling or slapping sound comes from the drive chain, especially over bumps or when accelerating.",
+    "symptoms": [
+      "Rattling or slapping noise from the rear wheel area",
+      "Jerky acceleration when opening the throttle",
+      "Visible excessive sag in the drive chain"
+    ],
+    "possibleCauses": [
+      "Normal chain stretch over time",
+      "Dry or unlubricated drive chain",
+      "Worn sprockets or uneven chain wear"
+    ],
+    "diagnosticSteps": [
+      "Place the motorcycle on its center stand (or level ground) with the transmission in neutral.",
+      "Measure the vertical slack at the midpoint of the lower chain run and compare it to your owner's manual.",
+      "Check the chain for rust, stiff links, or dry rollers."
+    ],
+    "solutions": [
+      "Clean and lubricate the chain with motorcycle chain lube.",
+      "Adjust the chain slack to the specification in your owner's manual, keeping the rear wheel aligned.",
+      "Replace the chain and sprockets as a set if they are worn or unevenly stretched."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Ruler or tape measure", "Wrenches for rear axle and adjuster nuts", "Chain cleaner and chain lube"],
+    "warnings": [
+      "Never clean or lubricate the chain while the engine is running.",
+      "A chain that is too tight can damage the transmission output shaft and bearings."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["chain", "slack", "rattle", "sprocket", "drivetrain"],
+    "sourceIds": ["src-honda-global-wont-start"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "yamaha-general-cvt-vibration",
+    "title": "CVT shudder or vibration when accelerating from a stop",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": ["yamaha-general"],
+    "description": "The scooter vibrates or shudders noticeably when taking off from a standstill.",
+    "symptoms": [
+      "Shuddering or jerking at low speed takeoff",
+      "Squealing or slipping feeling from the transmission side"
+    ],
+    "possibleCauses": [
+      "Dust and glaze buildup on the clutch shoes and clutch bell",
+      "Worn V-belt or flat-spotted roller weights",
+      "Weak clutch springs"
+    ],
+    "diagnosticSteps": [
+      "Note if the vibration only happens from a dead stop and smooths out at higher speeds.",
+      "Check when the CVT was last cleaned and inspected."
+    ],
+    "solutions": [
+      "Have a mechanic or Yamaha dealer open the CVT cover, clean out dust, and inspect the clutch shoes, bell, rollers, and V-belt.",
+      "Replace any worn CVT consumables."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["CVT cover tools / impact wrench (best done by a mechanic)"],
+    "warnings": [
+      "Do not apply grease or oil to the clutch shoes, clutch bell, or V-belt.",
+      "Wear a dust mask when cleaning CVT dust."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["cvt", "dragging", "vibration", "shudder", "clutch", "yamaha"],
+    "sourceIds": ["src-yamaha-chart"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "yamaha-general-check-engine-light",
+    "title": "Engine trouble warning light (MIL) stays on or flashes",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["yamaha-general"],
+    "description": "The engine warning light on the instrument panel stays lit or blinks while riding.",
+    "symptoms": [
+      "Engine warning light on or blinking",
+      "Possible loss of power or rough running",
+      "Error code may appear on digital meters"
+    ],
+    "possibleCauses": [
+      "A sensor or actuator fault in the fuel-injection system",
+      "Loose or corroded wiring connector",
+      "Low battery voltage triggering a fault code"
+    ],
+    "diagnosticSteps": [
+      "Note any error code number shown on the LCD display.",
+      "Check if the battery terminals are clean and tight."
+    ],
+    "solutions": [
+      "Have a Yamaha dealer read the fault code with a diagnostic tool and repair the affected circuit."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Yamaha diagnostic tool"],
+    "warnings": [
+      "Do not ignore a blinking or steady warning light; ride gently to a service center."
+    ],
+    "relatedProblemIds": ["yamaha-general-hard-starting"],
+    "keywords": ["check engine", "mil", "error code", "fi", "yamaha"],
+    "sourceIds": ["src-yamaha-chart"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "yamaha-general-brake-lever-spongy",
+    "title": "Soft or spongy front brake lever",
+    "categoryId": "brakes",
+    "motorcycleIds": ["yamaha-general"],
+    "description": "The front brake lever pulls closer to the handlebar than normal and feels soft.",
+    "symptoms": [
+      "Spongy brake lever feel",
+      "Reduced front braking power"
+    ],
+    "possibleCauses": [
+      "Air trapped in the brake fluid line",
+      "Worn front brake pads",
+      "Old or contaminated brake fluid"
+    ],
+    "diagnosticSteps": [
+      "Check the front brake pad thickness.",
+      "Inspect the brake fluid level in the master cylinder window.",
+      "Check around the caliper and hose fittings for fluid leaks."
+    ],
+    "solutions": [
+      "Replace worn brake pads.",
+      "Have a Yamaha dealer bleed the hydraulic brake system and replace old brake fluid."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Brake fluid (DOT 3 or DOT 4 per manual)", "Bleeder wrench (mechanic recommended)"],
+    "warnings": [
+      "Do not ride if the brake lever pulls all the way to the grip.",
+      "Brake fluid damages paint and plastics."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["brakes", "spongy", "front brake", "brake fluid", "yamaha"],
+    "sourceIds": ["src-yamaha-chart"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "yamaha-general-tire-wear-pressure",
+    "title": "Uneven tire wear or heavy steering",
+    "categoryId": "tires-wheels",
+    "motorcycleIds": ["yamaha-general"],
+    "description": "The scooter feels heavy to steer, wanders in corners, or the tires show uneven tread wear.",
+    "symptoms": [
+      "Heavy or sluggish steering",
+      "Center or edges of the tire wearing faster than normal"
+    ],
+    "possibleCauses": [
+      "Under-inflated or over-inflated tires",
+      "Bent rim from hitting potholes",
+      "Worn steering head bearings"
+    ],
+    "diagnosticSteps": [
+      "Check cold tire pressure with a gauge against the label on the scooter.",
+      "Inspect both tires for nails, bulges, or flat spots."
+    ],
+    "solutions": [
+      "Inflate tires to the recommended pressure when cold.",
+      "Replace worn or damaged tires and have a mechanic check steering bearings if handling remains poor."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Tire pressure gauge", "Air pump"],
+    "warnings": [
+      "Riding on severely under-inflated tires can cause a blowout or rim damage."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["tire pressure", "steering", "tires", "wear", "yamaha"],
+    "sourceIds": ["src-yamaha-chart"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-cvt-dragging",
+    "title": "CVT dragging and heavy vibration on takeoff",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": ["yamaha-mio-i-125"],
+    "description": "A very common Mio i 125 issue where the scooter shudders or vibrates strongly when accelerating from a stop.",
+    "symptoms": [
+      "Strong vibration from the rear/left side when starting from a stop",
+      "Jerky low-speed acceleration",
+      "Squeaking or grinding from the CVT housing"
+    ],
+    "possibleCauses": [
+      "Dust and carbon buildup on the clutch lining and clutch bell",
+      "Glazed clutch shoes",
+      "Worn or flat-spotted flyballs (roller weights) or V-belt"
+    ],
+    "diagnosticSteps": [
+      "Check if the vibration happens only between 0 and 20 km/h and disappears at cruising speed.",
+      "Check the odometer to see if it has been over 4,000–5,000 km since the last CVT cleaning."
+    ],
+    "solutions": [
+      "Have a mechanic clean the CVT assembly, lightly scuff glazed clutch shoes, and clean the clutch bell.",
+      "Replace worn roller weights, slider pieces, or V-belt if needed."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["CVT socket/impact tools (mechanic recommended)"],
+    "warnings": [
+      "Never lubricate the clutch shoes, clutch bell, or belt.",
+      "Avoid breathing in CVT brake/clutch dust."
+    ],
+    "relatedProblemIds": ["yamaha-general-cvt-vibration"],
+    "keywords": ["mio i 125", "m3", "dragging", "pangilid", "cvt", "vibration"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-misfire-stalling",
+    "title": "Engine misfires, loses power, or stalls while riding",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["yamaha-mio-i-125"],
+    "description": "The Mio i 125 sputters, loses throttle response, or suddenly stalls on the road.",
+    "symptoms": [
+      "Engine hesitates or sputters when twisting the throttle",
+      "Sudden loss of power or stalling",
+      "Hard to restart after stalling"
+    ],
+    "possibleCauses": [
+      "Clogged fuel filter or weak fuel pump",
+      "Dirty fuel injector or throttle body",
+      "Worn or fouled spark plug",
+      "Loose battery or ignition coil wiring"
+    ],
+    "diagnosticSteps": [
+      "Listen for the fuel pump priming whine when turning the key On.",
+      "Check the spark plug condition and gap.",
+      "Check battery terminal tightness."
+    ],
+    "solutions": [
+      "Replace a worn spark plug.",
+      "Have a mechanic clean the throttle body and injector, and inspect the fuel filter/pump assembly."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Spark plug wrench", "Phillips screwdriver"],
+    "warnings": [
+      "Pull over safely if the engine stalls in traffic.",
+      "Fuel system parts are pressurized; let a mechanic handle fuel pump or injector removal."
+    ],
+    "relatedProblemIds": ["yamaha-general-hard-starting"],
+    "keywords": ["mio i 125", "misfire", "stalling", "fuel pump", "injector", "palyado"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-oil-leak-pulley",
+    "title": "Oil leak on the pulley / CVT side",
+    "categoryId": "engine",
+    "motorcycleIds": ["yamaha-mio-i-125"],
+    "description": "Engine oil or gear oil leaks into the CVT compartment, causing oil stains under the transmission cover and belt slippage.",
+    "symptoms": [
+      "Oil dripping from the bottom of the CVT cover",
+      "Engine oil level dropping between changes",
+      "Slipping or sluggish acceleration"
+    ],
+    "possibleCauses": [
+      "Worn crankshaft oil seal on the pulley side",
+      "Worn transmission input shaft oil seal",
+      "Overfilled engine or gear oil"
+    ],
+    "diagnosticSteps": [
+      "Check the engine oil dipstick level.",
+      "Look for fresh oil residue around the CVT cover drain hole."
+    ],
+    "solutions": [
+      "Have a mechanic open the CVT cover, identify which seal is leaking, and replace the crankshaft or gearbox oil seal.",
+      "Clean any oil off the V-belt and pulleys (replace the belt if soaked in oil)."
+    ],
+    "difficulty": "advanced",
+    "tools": ["CVT tools", "Oil seal puller (mechanic recommended)"],
+    "warnings": [
+      "Riding with low engine oil can cause severe engine damage.",
+      "Oil on the V-belt will cause it to slip and wear out rapidly."
+    ],
+    "relatedProblemIds": ["mio-i-125-cvt-dragging"],
+    "keywords": ["mio i 125", "oil leak", "pulley", "oil seal", "cvt"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-fuel-gauge-inaccurate",
+    "title": "Fuel gauge reads empty or fluctuates inaccurately",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["yamaha-mio-i-125"],
+    "description": "The fuel gauge suddenly drops to empty, stays stuck, or gives erratic readings even when the tank has petrol.",
+    "symptoms": [
+      "Fuel needle/bars drop to empty unexpectedly",
+      "Gauge does not move after refueling"
+    ],
+    "possibleCauses": [
+      "Damaged or bent fuel level floater/sender inside the tank",
+      "Worn resistor contact on the fuel sender",
+      "Loose connector under the seat/tank area"
+    ],
+    "diagnosticSteps": [
+      "Visually check the fuel level in the tank.",
+      "Check if the connector to the fuel pump/sender unit is seated properly."
+    ],
+    "solutions": [
+      "Have a Yamaha mechanic inspect or replace the fuel sender/floater unit.",
+      "Be careful during fuel filter service so the floater stopper is not bent or broken."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Screwdriver", "Multimeter (for mechanic)"],
+    "warnings": [
+      "Keep sparks and flames away when inspecting near the fuel tank."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mio i 125", "fuel gauge", "floater", "fuel sender"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-front-brake-caliper-sticking",
+    "title": "Front brake caliper sticking or dragging",
+    "categoryId": "brakes",
+    "motorcycleIds": ["yamaha-mio-i-125"],
+    "description": "The front wheel feels hard to push or the front brake squeals continuously because the caliper pistons are dirty or sticking.",
+    "symptoms": [
+      "Front wheel drags when pushed",
+      "Continuous squealing from the front disc",
+      "Uneven brake pad wear"
+    ],
+    "possibleCauses": [
+      "Road grime and brake dust around the caliper pistons and slide pins",
+      "Worn brake pads",
+      "Dry slide pin boots"
+    ],
+    "diagnosticSteps": [
+      "Put the scooter on the center stand, lift the front wheel, and spin it by hand to feel for drag.",
+      "Inspect the brake pads for remaining thickness."
+    ],
+    "solutions": [
+      "Clean the brake caliper, pistons, and slide pins, and apply proper brake caliper grease to the slide pins.",
+      "Replace worn brake pads."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Socket/Allen wrenches", "Brake cleaner", "Caliper pin grease"],
+    "warnings": [
+      "Do not get grease on the brake pads or brake disc."
+    ],
+    "relatedProblemIds": ["yamaha-general-brake-lever-spongy"],
+    "keywords": ["mio i 125", "caliper", "front brake", "dragging", "squeal"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-error-12",
+    "title": "Error 12 (Crankshaft Position Sensor / Stator socket fault)",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["yamaha-aerox-155"],
+    "description": "A well-known Aerox 155 issue where Error 12 appears on the dash and the engine refuses to start or stalls.",
+    "symptoms": [
+      "Error code 12 displayed on the meter",
+      "Check engine light on",
+      "Engine cranks but will not start, or suddenly dies while riding"
+    ],
+    "possibleCauses": [
+      "Burnt, melted, or corroded stator/CKP wiring connector socket",
+      "Loose pin inside the stator coupler",
+      "Faulty crankshaft position (CKP) sensor"
+    ],
+    "diagnosticSteps": [
+      "Turn the ignition On and check if Error 12 appears.",
+      "Inspect the stator/CKP connector near the engine/underbody for melted plastic, burn marks, or green corrosion."
+    ],
+    "solutions": [
+      "Have a qualified mechanic clean or replace the burnt socket with a heavy-duty/ceramic connector, or repair the wiring harness.",
+      "Replace the stator/CKP assembly if the sensor itself has failed."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Multimeter", "Soldering/wiring tools (mechanic recommended)"],
+    "warnings": [
+      "Avoid aftermarket electrical accessories that overload the charging/stator circuit.",
+      "Poorly insulated wire repairs can cause short circuits or fire."
+    ],
+    "relatedProblemIds": ["yamaha-general-check-engine-light"],
+    "keywords": ["aerox 155", "error 12", "code 12", "stator", "socket", "no start"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-stalling-no-error-code",
+    "title": "Engine stalls or won't start with no error code",
+    "categoryId": "starting-system",
+    "motorcycleIds": ["yamaha-aerox-155"],
+    "description": "The Aerox 155 cranks or stalls unexpectedly without showing any fault code on the display.",
+    "symptoms": [
+      "Engine cranks normally but does not fire",
+      "No error code on the LCD",
+      "Sudden stalling at idle or low speed"
+    ],
+    "possibleCauses": [
+      "Fouled or worn spark plug, or loose spark plug cap",
+      "Dirty Idle Speed Control (ISC) valve or throttle body",
+      "Weak battery or poor ground connection"
+    ],
+    "diagnosticSteps": [
+      "Check the spark plug cap to ensure it is pushed in firmly.",
+      "Check battery voltage on the meter.",
+      "Inspect the spark plug for carbon fouling."
+    ],
+    "solutions": [
+      "Replace the spark plug if fouled or worn.",
+      "Have a Yamaha mechanic clean the throttle body and ISC valve, and reset/calibrate if needed."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Spark plug wrench", "Screwdriver"],
+    "warnings": [
+      "Do not force the spark plug cap off by pulling only on the wire."
+    ],
+    "relatedProblemIds": ["yamaha-general-hard-starting"],
+    "keywords": ["aerox 155", "no error code", "stalls", "spark plug", "isc"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-overheating-coolant",
+    "title": "High coolant temperature warning or coolant loss",
+    "categoryId": "cooling",
+    "motorcycleIds": ["yamaha-aerox-155"],
+    "description": "The coolant temperature warning indicator lights up, or the coolant reserve tank level drops repeatedly.",
+    "symptoms": [
+      "High coolant temperature warning on the dash",
+      "Coolant reserve tank level below the LOW mark",
+      "Sweet smell or wet coolant spots under the scooter"
+    ],
+    "possibleCauses": [
+      "Low coolant level or air pockets in the cooling system",
+      "Leaking radiator hose or loose clamp",
+      "Worn water pump mechanical seal",
+      "Clogged radiator fins from mud and road debris"
+    ],
+    "diagnosticSteps": [
+      "Stop the engine and let it cool completely.",
+      "Check the coolant level in the reserve tank.",
+      "Inspect the radiator hoses, water pump weep hole, and radiator core for leaks or mud blockage."
+    ],
+    "solutions": [
+      "Top up the reserve tank with recommended premixed coolant.",
+      "Gently rinse mud off the radiator fins with low-pressure water.",
+      "Have a mechanic pressure-test the system and replace leaking hoses or water pump seals."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Premixed motorcycle coolant", "Screwdriver"],
+    "warnings": [
+      "Never open the radiator cap while the engine is hot.",
+      "Do not use high-pressure washers directly on radiator fins, as it bends them."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["aerox 155", "overheat", "coolant", "radiator", "water pump"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-cvt-vibration",
+    "title": "CVT shudder or dragging at low speed",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": ["yamaha-aerox-155"],
+    "description": "The Aerox 155 vibrates or shudders when accelerating from a standstill.",
+    "symptoms": [
+      "Vibration felt through the footboard on takeoff",
+      "Squealing noise from the CVT cover"
+    ],
+    "possibleCauses": [
+      "Dust buildup on the clutch shoes and clutch bell",
+      "Worn V-belt or roller weights"
+    ],
+    "diagnosticSteps": [
+      "Note if the shudder happens only on initial acceleration.",
+      "Check your maintenance log for the last CVT service."
+    ],
+    "solutions": [
+      "Have a mechanic clean the CVT, inspect the clutch lining, bell, and belt, and replace worn parts."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["CVT service tools (mechanic recommended)"],
+    "warnings": [
+      "Do not grease the clutch pads or V-belt."
+    ],
+    "relatedProblemIds": ["yamaha-general-cvt-vibration"],
+    "keywords": ["aerox 155", "cvt", "dragging", "vibration", "clutch"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-rear-suspension-bottoming",
+    "title": "Rear suspension feels too soft or bottoms out",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": ["yamaha-aerox-155"],
+    "description": "The rear shocks feel bouncy or hit the bump stops over potholes, especially with a passenger.",
+    "symptoms": [
+      "Harsh clunking over speed bumps or potholes",
+      "Unstable rear end in corners"
+    ],
+    "possibleCauses": [
+      "Preload too soft for rider/passenger weight",
+      "Leaking or worn-out rear shock absorbers"
+    ],
+    "diagnosticSteps": [
+      "Inspect both rear shock absorbers for oil leaks on the shaft.",
+      "Check if the shocks rebound smoothly when pressed down."
+    ],
+    "solutions": [
+      "Adjust rear shock preload if adjustable, or replace leaking/worn shock absorbers."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Shock spanner wrench (if adjustable)"],
+    "warnings": [
+      "Riding with blown rear shocks reduces stability and braking control."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["aerox 155", "suspension", "rear shock", "bottoming out"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-sputtering-hesitation",
+    "title": "Engine sputters or hesitates under throttle",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["suzuki-raider-r150-fi"],
+    "description": "The Raider R150 Fi stumbles, shakes, or sputters when opening the throttle, especially at low to mid RPM.",
+    "symptoms": [
+      "Engine sputters or hesitates when accelerating",
+      "Rough throttle response",
+      "May improve slightly when pulling the clutch"
+    ],
+    "possibleCauses": [
+      "Dirty fuel injector or throttle body",
+      "Clogged fuel pump filter",
+      "Fouled spark plug or weak ignition coil",
+      "Faulty TPS or O2 sensor"
+    ],
+    "diagnosticSteps": [
+      "Check if the FI warning light is on.",
+      "Inspect the spark plug condition.",
+      "Check if the air filter is clogged."
+    ],
+    "solutions": [
+      "Replace a worn or fouled spark plug and clean/replace the air filter.",
+      "Have a Suzuki mechanic clean the throttle body/injector and test fuel pump pressure."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Spark plug wrench", "Screwdriver"],
+    "warnings": [
+      "Do not adjust throttle body stop screws without proper diagnostic equipment."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["raider r150 fi", "sputter", "hesitation", "throttle body", "fuel pump"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-no-display-fuse",
+    "title": "No dashboard display or power when turning key On",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["suzuki-raider-r150-fi"],
+    "description": "Turning the ignition key On produces no LCD display, no indicator lights, and no starter response.",
+    "symptoms": [
+      "Blank digital instrument cluster",
+      "No fuel pump priming sound",
+      "Horn and lights do not work"
+    ],
+    "possibleCauses": [
+      "Blown main fuse",
+      "Dead or disconnected battery",
+      "Loose battery terminal or ground wire"
+    ],
+    "diagnosticSteps": [
+      "Check the battery terminals for tightness and corrosion.",
+      "Inspect the main fuse and sub-fuses near the battery."
+    ],
+    "solutions": [
+      "Clean and tighten battery terminals.",
+      "Replace any blown fuse with one of the exact same amperage rating.",
+      "Charge or replace a dead battery."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Phillips screwdriver", "Spare fuses"],
+    "warnings": [
+      "Never use a higher-amp fuse or bypass a fuse with wire."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["raider r150 fi", "no display", "fuse", "dead battery"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-head-exhaust-bolts",
+    "title": "Loose or snapping cylinder head / exhaust bolts",
+    "categoryId": "engine",
+    "motorcycleIds": ["suzuki-raider-r150-fi"],
+    "description": "Exhaust or cylinder head bolts can corrode, loosen, or snap if not checked during maintenance.",
+    "symptoms": [
+      "Loud exhaust ticking or leak near the cylinder head",
+      "Visible loose or missing exhaust flange bolts"
+    ],
+    "possibleCauses": [
+      "Heat cycling and vibration loosening bolts",
+      "Rust/corrosion seizing bolts in the cylinder head",
+      "Overtightening during previous service"
+    ],
+    "diagnosticSteps": [
+      "When the engine is completely cold, visually inspect the exhaust header bolts.",
+      "Listen for exhaust leaks near the head when starting."
+    ],
+    "solutions": [
+      "Have a mechanic apply penetrating oil and carefully extract any seized or broken bolts.",
+      "Torque new bolts to Suzuki's specification using anti-seize where appropriate."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Torque wrench", "Penetrating oil (mechanic recommended for broken bolts)"],
+    "warnings": [
+      "Never force a seized bolt on a hot cylinder head; it will snap."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["raider r150 fi", "exhaust bolt", "cylinder head", "exhaust leak"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-chain-noise-tension",
+    "title": "Noisy drive chain or uneven chain tension",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": ["suzuki-raider-r150-fi"],
+    "description": "The drive chain makes a loud rattling sound or alternates between tight and loose spots.",
+    "symptoms": [
+      "Clattering chain noise while riding",
+      "Chain slack varies as you rotate the rear wheel"
+    ],
+    "possibleCauses": [
+      "Dry or unlubricated chain",
+      "Unevenly stretched chain",
+      "Worn front or rear sprockets"
+    ],
+    "diagnosticSteps": [
+      "Spin the rear wheel on a stand and check chain slack at several points.",
+      "Inspect sprocket teeth for hooking or wear."
+    ],
+    "solutions": [
+      "Clean and lubricate the chain regularly.",
+      "Adjust chain slack to spec, or replace the chain and sprockets as a complete set if unevenly stretched."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Wrenches", "Chain lube", "Ruler"],
+    "warnings": [
+      "Never adjust or lube the chain with the engine running."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["raider r150 fi", "chain", "noisy chain", "sprocket"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-engine-ticking-cam-chain",
+    "title": "Engine ticking or rattling noise (cam chain / valve clearance)",
+    "categoryId": "engine",
+    "motorcycleIds": ["suzuki-raider-r150-fi"],
+    "description": "A noticeable metallic ticking or rattling sound from the top end of the DOHC engine.",
+    "symptoms": [
+      "Rattling or ticking noise from the cylinder head area",
+      "Noise changes with engine RPM"
+    ],
+    "possibleCauses": [
+      "Loose or failing cam chain tensioner",
+      "Out-of-spec valve clearance",
+      "Low engine oil level or overdue oil change"
+    ],
+    "diagnosticSteps": [
+      "Check the engine oil level through the sight glass with the bike upright.",
+      "Note whether the sound is a light valve tick or a louder cam chain rattle."
+    ],
+    "solutions": [
+      "Top up or change the engine oil if low or overdue.",
+      "Have a Suzuki mechanic inspect the cam chain tensioner and check valve clearances."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Mechanic service"],
+    "warnings": [
+      "Do not ignore loud cam chain rattle, as it can lead to jumped timing."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["raider r150 fi", "lagitik", "ticking", "cam chain", "valve clearance"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-isc-idle-problem",
+    "title": "Unstable idle or stalling (ISC / throttle body issue)",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["suzuki-burgman-street"],
+    "description": "The Burgman Street idles erratically, revs too high, or stalls at stops.",
+    "symptoms": [
+      "Engine stalls when coming to a stop",
+      "Fluctuating or high idle speed",
+      "Hard starting when warm or cold"
+    ],
+    "possibleCauses": [
+      "Carbon buildup in the Idle Speed Control (ISC) valve or throttle body",
+      "Dirty air filter",
+      "Sensor calibration drift"
+    ],
+    "diagnosticSteps": [
+      "Check the air filter for heavy dust.",
+      "Note if the idle stabilizes after warming up or stays erratic."
+    ],
+    "solutions": [
+      "Clean or replace the air filter.",
+      "Have a Suzuki mechanic clean the throttle body and ISC valve, and perform an ISC reset."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Screwdriver", "Throttle body cleaner (mechanic recommended)"],
+    "warnings": [
+      "Do not spray cleaner directly into sensors without proper disassembly."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["burgman street", "isc", "idle", "stalling", "throttle body"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-hard-suspension-bottoming",
+    "title": "Stiff ride or bottoming out over humps",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": ["suzuki-burgman-street"],
+    "description": "The scooter feels stiff when riding solo, or the bottom/center stand scrapes over speed humps.",
+    "symptoms": [
+      "Harsh jolt over sharp bumps",
+      "Underbody or center stand scraping on tall humps",
+      "Wobble or wallowing with a heavy passenger"
+    ],
+    "possibleCauses": [
+      "Stock suspension damping characteristics and ground clearance",
+      "Under-inflated tires",
+      "Worn rear shock absorber"
+    ],
+    "diagnosticSteps": [
+      "Check front and rear tire pressures.",
+      "Inspect the rear shock for oil leaks."
+    ],
+    "solutions": [
+      "Maintain correct tire pressures.",
+      "Slow down and cross tall speed humps at a slight angle if needed; replace worn shocks."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Tire pressure gauge"],
+    "warnings": [
+      "Avoid overloading the scooter beyond its rated weight capacity."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["burgman street", "suspension", "humps", "scraping", "stiff"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-exhaust-bolt-rattle",
+    "title": "Loose silencer/exhaust bolts or rattling heat shield",
+    "categoryId": "other",
+    "motorcycleIds": ["suzuki-burgman-street"],
+    "description": "A metallic rattle comes from the exhaust muffler or heat shield due to loose bolts or worn rubber grommets.",
+    "symptoms": [
+      "Rattling or buzzing noise from the right rear side",
+      "Loose exhaust cover or silencer"
+    ],
+    "possibleCauses": [
+      "Vibration loosening the silencer mounting bolts",
+      "Worn or hardened rubber mounting bushings"
+    ],
+    "diagnosticSteps": [
+      "With the exhaust completely cool, gently tap or wiggle the heat shield and muffler to locate the rattle."
+    ],
+    "solutions": [
+      "Tighten loose exhaust/heat shield bolts.",
+      "Replace worn rubber bushings or missing bolts."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Socket/Allen wrench"],
+    "warnings": [
+      "Never touch the exhaust or heat shield while hot."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["burgman street", "exhaust", "rattle", "silencer", "bolt"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-battery-drain",
+    "title": "Weak battery or frequent battery replacement",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["suzuki-burgman-street"],
+    "description": "The electric starter cranks slowly or fails, especially if the scooter is used for short trips.",
+    "symptoms": [
+      "Slow cranking",
+      "Dim meter or lights when pressing start",
+      "Starter clicks without turning the engine"
+    ],
+    "possibleCauses": [
+      "Short daily trips not fully recharging the battery",
+      "Parasitic drain from aftermarket accessories",
+      "Aging battery (typically 1.5–2 years)"
+    ],
+    "diagnosticSteps": [
+      "Check battery voltage with a multimeter (should be ~12.6 V+ at rest).",
+      "Inspect battery terminals for tightness."
+    ],
+    "solutions": [
+      "Recharge the battery with a motorcycle charger.",
+      "Replace the battery if it no longer holds a charge, and remove any unnecessary aftermarket electrical loads."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Multimeter", "Motorcycle battery charger", "Screwdriver"],
+    "warnings": [
+      "Do not jump-start from a car battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["burgman street", "battery", "won't start", "weak crank"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-cvt-dust-shudder",
+    "title": "CVT shudder or sluggish pickup",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": ["suzuki-burgman-street"],
+    "description": "The scooter feels sluggish off the line or shudders slightly when accelerating.",
+    "symptoms": [
+      "Shuddering at low speed",
+      "Reduced acceleration"
+    ],
+    "possibleCauses": [
+      "CVT dust accumulation on clutch shoes and bell",
+      "Worn roller weights or V-belt"
+    ],
+    "diagnosticSteps": [
+      "Check when the CVT was last cleaned."
+    ],
+    "solutions": [
+      "Have a mechanic clean the CVT housing and inspect the belt, rollers, and clutch."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["CVT tools (mechanic recommended)"],
+    "warnings": [
+      "Do not apply grease to the belt or clutch pads."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["burgman street", "cvt", "shudder", "pickup", "belt"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-stalling-no-idle",
+    "title": "Engine stalls while riding or loses idle",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["kawasaki-rouser-ns125-fi"],
+    "description": "The Rouser NS125 Fi stalls when pulling the clutch, coming to a stop, or while cruising.",
+    "symptoms": [
+      "Engine dies when closing the throttle",
+      "Unstable or missing idle",
+      "Hard starting"
+    ],
+    "possibleCauses": [
+      "Dirty throttle body or fuel injector",
+      "Faulty TPS (Throttle Position Sensor) or MAP sensor",
+      "Fouled spark plug",
+      "Clogged air filter"
+    ],
+    "diagnosticSteps": [
+      "Check if the check engine light is on.",
+      "Inspect the air filter and spark plug."
+    ],
+    "solutions": [
+      "Clean or replace the air filter and spark plug.",
+      "Have a mechanic clean the throttle body and check/reset the TPS and sensors."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Spark plug wrench", "Screwdriver"],
+    "warnings": [
+      "Pull over safely if the engine stalls in traffic."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["rouser ns125 fi", "stalling", "no idle", "tps", "throttle body"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-oil-leak-base-gasket",
+    "title": "Engine oil leak at cylinder base or head gasket",
+    "categoryId": "engine",
+    "motorcycleIds": ["kawasaki-rouser-ns125-fi"],
+    "description": "Oil seepage or dripping appears around the cylinder base gasket or valve cover.",
+    "symptoms": [
+      "Oil film or drips on the engine fins/crankcase",
+      "Dust sticking to oily residue on the engine",
+      "Gradual drop in engine oil level"
+    ],
+    "possibleCauses": [
+      "Worn or damaged cylinder base gasket or O-ring",
+      "Unevenly torqued cylinder head/cover bolts"
+    ],
+    "diagnosticSteps": [
+      "Clean the engine exterior, ride briefly, and inspect where fresh oil first appears.",
+      "Check the engine oil level."
+    ],
+    "solutions": [
+      "Have a mechanic replace the leaking base gasket or valve cover gasket and torque bolts to spec."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Mechanic service"],
+    "warnings": [
+      "Keep the engine oil topped up until repaired to prevent engine damage."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["rouser ns125 fi", "oil leak", "base gasket", "gasket"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-ignition-switch-cutout",
+    "title": "Intermittent power loss or shutoff from ignition switch / wiring",
+    "categoryId": "electrical-system",
+    "motorcycleIds": ["kawasaki-rouser-ns125-fi"],
+    "description": "The motorcycle suddenly loses electrical power or shuts off when turning the handlebars.",
+    "symptoms": [
+      "Meter and engine cut out when turning the handlebar",
+      "Intermittent no-power condition"
+    ],
+    "possibleCauses": [
+      "Worn or shorted ignition key barrel",
+      "Pinched or frayed wire in the steering neck harness"
+    ],
+    "diagnosticSteps": [
+      "With the bike parked and key On, gently wiggle the key and turn the handlebars left and right to see if the dash flickers."
+    ],
+    "solutions": [
+      "Have a mechanic inspect and repair the wiring harness or replace the ignition switch."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter (mechanic recommended)"],
+    "warnings": [
+      "Do not ride if the power cuts out while steering."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["rouser ns125 fi", "ignition switch", "wiring", "cuts out"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-hard-cold-start",
+    "title": "Hard starting when engine is cold",
+    "categoryId": "starting-system",
+    "motorcycleIds": ["kawasaki-rouser-ns125-fi"],
+    "description": "The bike takes multiple cranking attempts to start first thing in the morning.",
+    "symptoms": [
+      "Long cranking time when cold",
+      "Starts normally once warmed up"
+    ],
+    "possibleCauses": [
+      "Weak battery",
+      "Worn spark plug",
+      "Tight valve clearances"
+    ],
+    "diagnosticSteps": [
+      "Listen to whether the starter cranks strongly or weakly.",
+      "Check the spark plug condition."
+    ],
+    "solutions": [
+      "Charge or replace a weak battery.",
+      "Replace the spark plug and have a mechanic check valve clearances if the issue persists."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Motorcycle battery charger", "Spark plug wrench"],
+    "warnings": [
+      "Do not crank continuously for more than 5 seconds at a time."
+    ],
+    "relatedProblemIds": ["rouser-ns125-fi-stalling-no-idle"],
+    "keywords": ["rouser ns125 fi", "hard start", "cold start", "battery"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-chain-slack-noise",
+    "title": "Drive chain noise or premature slack",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": ["kawasaki-rouser-ns125-fi"],
+    "description": "The drive chain rattles or needs frequent adjustment.",
+    "symptoms": [
+      "Chain slapping sound over bumps",
+      "Visible sag in the lower chain run"
+    ],
+    "possibleCauses": [
+      "Dry chain",
+      "Normal chain stretch",
+      "Worn sprockets"
+    ],
+    "diagnosticSteps": [
+      "Measure chain slack on the center stand.",
+      "Check for dry or rusty links."
+    ],
+    "solutions": [
+      "Clean, lubricate, and adjust the chain to the manual's specification."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Wrenches", "Chain lube", "Ruler"],
+    "warnings": [
+      "Never lubricate the chain while the engine is running."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["rouser ns125 fi", "chain", "slack", "drivetrain"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-carburetor-overflow-palyado",
+    "title": "Carburetor overflowing or engine running rough (palyado)",
+    "categoryId": "fuel-system",
+    "motorcycleIds": ["kawasaki-barako-ii"],
+    "description": "Fuel drips from the carburetor overflow tube, or the engine stumbles and stalls.",
+    "symptoms": [
+      "Petrol dripping from the carburetor overflow hose",
+      "Strong smell of petrol",
+      "Engine stumbles, sputters, or stalls"
+    ],
+    "possibleCauses": [
+      "Dirt or debris stuck in the carburetor float needle valve",
+      "Water or low-quality fuel in the float bowl",
+      "Clogged pilot or main jet"
+    ],
+    "diagnosticSteps": [
+      "Turn the fuel petcock OFF when parked and check if dripping stops.",
+      "Drain the carburetor float bowl into a clear container to check for water or dirt."
+    ],
+    "solutions": [
+      "Have a mechanic clean the carburetor, float needle, and jets, and install/clean an inline fuel filter."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Screwdriver", "Container for draining fuel"],
+    "warnings": [
+      "Petrol is highly flammable. Work outdoors away from sparks and flames."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["barako ii", "barako 175", "carburetor", "overflow", "palyado"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-engine-ticking-lagitik",
+    "title": "Top-end ticking noise (lagitik) or oil starvation",
+    "categoryId": "engine",
+    "motorcycleIds": ["kawasaki-barako-ii"],
+    "description": "A loud metallic ticking or knocking sound from the cylinder head, sometimes caused by improper oil filter installation or restricted oil flow.",
+    "symptoms": [
+      "Loud ticking or clatter from the top end",
+      "Premature rocker arm or camshaft wear"
+    ],
+    "possibleCauses": [
+      "Oil filter installed backwards or missing O-ring",
+      "Clogged oil passage or banjo bolt",
+      "Loose valve clearance",
+      "Low engine oil"
+    ],
+    "diagnosticSteps": [
+      "Check the engine oil level immediately.",
+      "Recall if the oil filter was recently replaced."
+    ],
+    "solutions": [
+      "Have a mechanic verify correct oil filter orientation, clean oil passages/banjo bolts, and adjust valve clearances."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Mechanic service"],
+    "warnings": [
+      "Running with restricted oil flow will rapidly destroy the camshaft and rocker arms."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["barako ii", "barako 175", "lagitik", "oil filter", "ticking"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-timing-chain-slack",
+    "title": "Loose timing chain rattle and loss of pulling power",
+    "categoryId": "engine",
+    "motorcycleIds": ["kawasaki-barako-ii"],
+    "description": "A rattling sound from the engine side accompanied by weak pulling power, especially under heavy tricycle/sidecar loads.",
+    "symptoms": [
+      "Metallic rattle from the timing chain side",
+      "Sluggish acceleration or loss of power"
+    ],
+    "possibleCauses": [
+      "Stretched timing chain",
+      "Worn timing chain tensioner or guides"
+    ],
+    "diagnosticSteps": [
+      "Listen for chain slap at idle and when revving."
+    ],
+    "solutions": [
+      "Have a mechanic inspect and replace the timing chain and tensioner if worn."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Mechanic service"],
+    "warnings": [
+      "A severely loose timing chain can jump teeth and cause engine damage."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["barako ii", "barako 175", "timing chain", "loss of power"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-throttle-cable-snap",
+    "title": "Stiff throttle or snapped throttle cable",
+    "categoryId": "other",
+    "motorcycleIds": ["kawasaki-barako-ii"],
+    "description": "The throttle grip feels heavy, sticks, or suddenly goes slack because the cable frayed or snapped.",
+    "symptoms": [
+      "Stiff or sticky throttle twist",
+      "Throttle grip spins freely with no engine response"
+    ],
+    "possibleCauses": [
+      "Dry or rusted inner throttle cable",
+      "Frayed cable strands from heavy daily use"
+    ],
+    "diagnosticSteps": [
+      "Check if the throttle snaps back smoothly when released.",
+      "Inspect the cable ends at the grip and carburetor."
+    ],
+    "solutions": [
+      "Lubricate the cable if it is just stiff.",
+      "Replace a frayed or snapped throttle cable immediately."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Screwdriver", "Wrench", "Cable lube"],
+    "warnings": [
+      "Never ride with a sticky throttle that does not snap closed."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["barako ii", "barako 175", "throttle cable", "sticky throttle"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "barako-ii-oil-in-air-filter",
+    "title": "Engine oil accumulating in the air filter box",
+    "categoryId": "engine",
+    "motorcycleIds": ["kawasaki-barako-ii"],
+    "description": "Engine oil collects inside the air cleaner housing, soaking the air filter.",
+    "symptoms": [
+      "Oil dripping from the airbox drain tube",
+      "Oil-soaked air filter element",
+      "Sluggish performance or smoke"
+    ],
+    "possibleCauses": [
+      "Overfilled engine oil",
+      "High crankcase pressure from worn piston rings (blow-by)"
+    ],
+    "diagnosticSteps": [
+      "Check the engine oil level to see if it was overfilled.",
+      "Inspect the air filter element for oil saturation."
+    ],
+    "solutions": [
+      "Drain excess oil to the proper level and clean/replace the air filter.",
+      "If the oil level is correct and oil keeps entering the airbox, have a mechanic perform a compression test."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Screwdriver", "Drain pan"],
+    "warnings": [
+      "Do not overfill engine oil during oil changes."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["barako ii", "barako 175", "air filter", "oil in airbox"],
+    "sourceIds": ["src-web-search"],
+    "reviewStatus": "draft"
+  }
 ]
