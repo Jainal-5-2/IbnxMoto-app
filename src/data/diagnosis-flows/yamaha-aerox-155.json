@@ -1,0 +1,398 @@
+[
+  {
+    "id": "flow-aerox-error-12",
+    "title": "Error Code 12 / Engine suddenly dies",
+    "description": "Checks for the common Yamaha Aerox 155 Error 12 (crankshaft position sensor / stator socket) issue.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-code",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-code",
+        "text": "Does the dashboard show Error 12, or did the engine shut off and refuse to crank?",
+        "options": [
+          {
+            "label": "Yes, Error 12 is showing",
+            "next": {
+              "resultId": "res-err12"
+            }
+          },
+          {
+            "label": "No Error 12, but it shut off while riding",
+            "next": {
+              "resultId": "res-stall"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-err12",
+        "type": "stop",
+        "title": "Error 12 (Stator socket / CKP sensor fault)",
+        "summary": "A very common Aerox 155 issue caused by a loose or burnt stator/magneto connector.",
+        "causes": [
+          {
+            "text": "Burnt or loose stator/magneto wire socket",
+            "why": "High current and heat melt the stock connector, cutting the crankshaft position signal."
+          },
+          {
+            "text": "Faulty crankshaft position (CKP) sensor",
+            "why": "Prevents the ECU from firing the ignition."
+          }
+        ],
+        "checks": [
+          "Do not keep forcing the starter."
+        ],
+        "recommendedAction": "Have a mechanic inspect and clean/replace the stator socket (many upgrade to a heavy-duty socket) or test the CKP sensor.",
+        "problemIds": [
+          "aerox-error-12"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-stall",
+        "type": "possibleCauses",
+        "title": "Fuel or ignition interruption",
+        "summary": "Could be a loose battery terminal, sidestand switch, or fuel issue.",
+        "causes": [
+          {
+            "text": "Loose battery terminal",
+            "why": "Cuts power over bumps."
+          },
+          {
+            "text": "Dirty sidestand switch",
+            "why": "Tricks the ECU into thinking the stand is down."
+          }
+        ],
+        "checks": [
+          "Check that battery terminals are tight.",
+          "Make sure the sidestand is fully up."
+        ],
+        "recommendedAction": "If it happens again, have a Yamaha mechanic scan the ECU.",
+        "problemIds": [
+          "aerox-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-overheating",
+    "title": "High coolant temperature warning",
+    "description": "Checks when the Aerox 155 temperature warning light comes on.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-coolant",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-coolant",
+        "text": "After letting the engine cool completely, is the coolant reserve tank empty?",
+        "options": [
+          {
+            "label": "Yes, it is low or empty",
+            "next": {
+              "resultId": "res-low"
+            }
+          },
+          {
+            "label": "No, the reserve tank is full",
+            "next": {
+              "resultId": "res-fan"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-low",
+        "type": "stop",
+        "title": "Low coolant or leak",
+        "summary": "The liquid-cooled VVA engine can overheat quickly without enough coolant.",
+        "causes": [
+          {
+            "text": "Coolant leak at hose or water pump",
+            "why": "Reduces cooling capacity."
+          },
+          {
+            "text": "Air pockets in the cooling system",
+            "why": "Blocks coolant circulation."
+          }
+        ],
+        "checks": [
+          "Look for green/blue drips under the engine or radiator."
+        ],
+        "recommendedAction": "Do not ride if leaking. Have a mechanic pressure-test and bleed the cooling system.",
+        "problemIds": [
+          "aerox-overheating"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fan",
+        "type": "stop",
+        "title": "Radiator fan or thermostat issue",
+        "summary": "Coolant is present, so it may not be circulating or cooling.",
+        "causes": [
+          {
+            "text": "Radiator fan not spinning",
+            "why": "Causes overheating in traffic."
+          },
+          {
+            "text": "Stuck thermostat",
+            "why": "Blocks coolant flow to the radiator."
+          }
+        ],
+        "checks": [
+          "Check if the radiator is clogged with mud."
+        ],
+        "recommendedAction": "Have a mechanic check the radiator fan, fuse, and thermostat.",
+        "problemIds": [
+          "aerox-overheating"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-smart-key",
+    "title": "Smart Key / Keyless system not responding",
+    "description": "Checks when the Aerox 155 knob will not turn or the scooter does not detect the key fob.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-fob",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-fob",
+        "text": "When you press the button on the Smart Key fob, does its small red LED blink?",
+        "options": [
+          {
+            "label": "Yes, it blinks",
+            "next": {
+              "resultId": "res-bikebatt"
+            }
+          },
+          {
+            "label": "No, or it is very dim",
+            "next": {
+              "resultId": "res-fobbatt"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fobbatt",
+        "type": "possibleCauses",
+        "title": "Weak Smart Key fob battery",
+        "summary": "The fob battery usually lasts 1–2 years.",
+        "causes": [
+          {
+            "text": "Dead CR2032 battery in the key fob",
+            "why": "The fob cannot send a signal to the scooter."
+          }
+        ],
+        "checks": [
+          "Replace the CR2032 coin battery inside the key fob."
+        ],
+        "recommendedAction": "Replace the fob battery. If still stuck, use your emergency PIN code from your manual.",
+        "problemIds": [
+          "aerox-smart-key"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-bikebatt",
+        "type": "possibleCauses",
+        "title": "Main scooter battery dead or interference",
+        "summary": "The scooter's main battery powers the keyless receiver.",
+        "causes": [
+          {
+            "text": "Discharged main 12V battery",
+            "why": "The knob cannot unlock without power."
+          },
+          {
+            "text": "Radio interference nearby",
+            "why": "Strong signals can block the fob."
+          }
+        ],
+        "checks": [
+          "Try holding the fob right next to the ignition knob."
+        ],
+        "recommendedAction": "If the main battery is dead, have it charged or jump-started.",
+        "problemIds": [
+          "aerox-smart-key"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-cvt-dragging",
+    "title": "CVT dragging or vibration at low speed",
+    "description": "Checks for shuddering when accelerating from a stop.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-km",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-km",
+        "text": "Has it been more than 8,000 km since your last CVT cleaning?",
+        "options": [
+          {
+            "label": "Yes, or I am not sure",
+            "next": {
+              "resultId": "res-clean"
+            }
+          },
+          {
+            "label": "No, it was cleaned recently",
+            "next": {
+              "resultId": "res-wear"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-clean",
+        "type": "possibleCauses",
+        "title": "Dirty CVT clutch",
+        "summary": "Dust buildup causes uneven engagement.",
+        "causes": [
+          {
+            "text": "Glazed clutch shoes and dusty bell",
+            "why": "Very common in stop-and-go traffic."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic clean the CVT housing and clutch.",
+        "problemIds": [
+          "aerox-cvt-dragging"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-wear",
+        "type": "possibleCauses",
+        "title": "Worn rollers, belt, or center spring",
+        "summary": "Worn parts cause vibration even after cleaning.",
+        "causes": [
+          {
+            "text": "Worn V-belt, rollers, or clutch bell",
+            "why": "Parts may be out of round or worn past limits."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic inspect and replace worn CVT parts.",
+        "problemIds": [
+          "aerox-cvt-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-aerox-rough-idle",
+    "title": "Rough idle or stalling at stops",
+    "description": "Checks when the Aerox 155 idle drops too low or stalls.",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "startQuestionId": "q-start",
+    "sourceIds": [
+      "src-spec-yamaha-aerox"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-start",
+        "text": "Does it restart right away after stalling?",
+        "options": [
+          {
+            "label": "Yes, restarts easily",
+            "next": {
+              "resultId": "res-tb"
+            }
+          },
+          {
+            "label": "No, it cranks slowly or struggles",
+            "next": {
+              "resultId": "res-batt"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-tb",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body or spark plug",
+        "summary": "Carbon buildup disrupts idle air control.",
+        "causes": [
+          {
+            "text": "Dirty throttle body / ISC valve",
+            "why": "Restricts idle airflow."
+          },
+          {
+            "text": "Worn spark plug",
+            "why": "Causes weak idle spark."
+          }
+        ],
+        "checks": [
+          "Check when the air filter and spark plug were last changed."
+        ],
+        "recommendedAction": "Have a mechanic clean the throttle body and check the spark plug.",
+        "problemIds": [
+          "aerox-rough-idle"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery or charging issue",
+        "summary": "Low voltage affects the fuel pump and ECU.",
+        "causes": [
+          {
+            "text": "Weak battery or stator charging issue",
+            "why": "EFI bikes need steady voltage."
+          }
+        ],
+        "checks": [
+          "Check battery voltage on the dashboard if available."
+        ],
+        "recommendedAction": "Have a mechanic test the battery and charging system.",
+        "problemIds": [
+          "aerox-battery"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  }
+]

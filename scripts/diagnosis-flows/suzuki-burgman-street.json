@@ -1,0 +1,451 @@
+[
+  {
+    "id": "flow-burgman-wont-start",
+    "title": "Engine will not start",
+    "description": "Step-by-step check when the Burgman Street does not start.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-power",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-power",
+        "text": "Turn the ignition On. Does the display light up?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-seq"
+            }
+          },
+          {
+            "label": "No, everything is dark",
+            "next": {
+              "resultId": "res-dead"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-seq",
+        "text": "Is the side stand up and a brake lever squeezed when pressing the start button?",
+        "options": [
+          {
+            "label": "Yes, and it cranks but will not start",
+            "next": {
+              "resultId": "res-fuelspark"
+            }
+          },
+          {
+            "label": "Yes, and it cranks slowly or clicks",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "No, or nothing happens",
+            "next": {
+              "resultId": "res-switch"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-dead",
+        "type": "possibleCauses",
+        "title": "Dead battery or blown fuse",
+        "summary": "No power is reaching the scooter.",
+        "causes": [
+          {
+            "text": "Discharged battery",
+            "why": "Common if left unused."
+          },
+          {
+            "text": "Blown main fuse",
+            "why": "Cuts electrical power."
+          }
+        ],
+        "checks": [
+          "Check battery terminals and fuses."
+        ],
+        "recommendedAction": "Charge or replace the battery, or replace a blown fuse.",
+        "problemIds": [
+          "burgman-no-power"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fuelspark",
+        "type": "possibleCauses",
+        "title": "Fuel or spark issue",
+        "summary": "The engine cranks but does not fire.",
+        "causes": [
+          {
+            "text": "Fouled spark plug",
+            "why": "Prevents ignition."
+          },
+          {
+            "text": "Fuel pump or injector issue",
+            "why": "No fuel reaching the cylinder."
+          }
+        ],
+        "checks": [
+          "Check fuel level."
+        ],
+        "recommendedAction": "Have a mechanic inspect the spark plug and fuel system.",
+        "problemIds": [
+          "burgman-wont-start"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery",
+        "summary": "Low battery power causes slow cranking.",
+        "causes": [
+          {
+            "text": "Weak battery",
+            "why": "Cannot spin the starter fast enough."
+          }
+        ],
+        "checks": [
+          "Try the kickstarter if equipped."
+        ],
+        "recommendedAction": "Charge or replace the battery.",
+        "problemIds": [
+          "burgman-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-switch",
+        "type": "possibleCauses",
+        "title": "Safety switch or starter relay",
+        "summary": "The side stand or brake switch may be blocking the starter.",
+        "causes": [
+          {
+            "text": "Side stand down, brake not squeezed, or faulty switch",
+            "why": "Safety interlocks block starting."
+          }
+        ],
+        "checks": [
+          "Raise the side stand fully and squeeze the rear brake lever firmly."
+        ],
+        "recommendedAction": "If it still does not crank, have a mechanic check the switches and starter relay.",
+        "problemIds": [
+          "burgman-no-crank"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-cvt-vibration",
+    "title": "CVT vibration or dragging on takeoff",
+    "description": "Checks for shuddering when accelerating from a stop.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-when",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-when",
+        "text": "When does the vibration happen?",
+        "options": [
+          {
+            "label": "Only when taking off from a stop",
+            "next": {
+              "resultId": "res-clutch"
+            }
+          },
+          {
+            "label": "At cruising speeds or with loss of power",
+            "next": {
+              "resultId": "res-belt"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-clutch",
+        "type": "possibleCauses",
+        "title": "Dirty CVT clutch",
+        "summary": "Dust on the clutch shoes causes takeoff shudder.",
+        "causes": [
+          {
+            "text": "CVT dust and glazed clutch lining",
+            "why": "Common in city traffic."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic open and clean the CVT.",
+        "problemIds": [
+          "burgman-cvt-dragging"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-belt",
+        "type": "possibleCauses",
+        "title": "Worn drive belt or rollers",
+        "summary": "Worn CVT parts cause vibration at speed.",
+        "causes": [
+          {
+            "text": "Worn V-belt or flat-spotted rollers",
+            "why": "Needs replacement at service intervals."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic inspect the belt and rollers.",
+        "problemIds": [
+          "burgman-cvt-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-stalling-idle",
+    "title": "Rough idle or stalling",
+    "description": "Checks when the Burgman Street stalls at stoplights or idles unevenly.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-fi",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-fi",
+        "text": "Is the FI / Check Engine light on?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "resultId": "res-fi"
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "resultId": "res-tb"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fi",
+        "type": "stop",
+        "title": "Fuel-injection fault",
+        "summary": "The ECU detected a sensor or injection error.",
+        "causes": [
+          {
+            "text": "Faulty sensor or fuel-injection issue",
+            "why": "Warning light is on."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a Suzuki mechanic scan the ECU.",
+        "problemIds": [
+          "burgman-fi-light"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-tb",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body or spark plug",
+        "summary": "Carbon buildup or a worn plug causes rough idling.",
+        "causes": [
+          {
+            "text": "Dirty throttle body",
+            "why": "Restricts idle air."
+          },
+          {
+            "text": "Worn spark plug or dirty air filter",
+            "why": "Causes weak combustion."
+          }
+        ],
+        "checks": [
+          "Check when the air filter and spark plug were last replaced."
+        ],
+        "recommendedAction": "Have a mechanic clean the throttle body and check the spark plug.",
+        "problemIds": [
+          "burgman-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-brakes-squeak",
+    "title": "Weak or squeaking brakes",
+    "description": "Checks for reduced braking power or brake noise.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-which",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-which",
+        "text": "Which brake is having the issue?",
+        "options": [
+          {
+            "label": "Front disc brake",
+            "next": {
+              "resultId": "res-front"
+            }
+          },
+          {
+            "label": "Rear drum brake",
+            "next": {
+              "resultId": "res-rear"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-front",
+        "type": "possibleCauses",
+        "title": "Worn front pads or brake fluid",
+        "summary": "Worn pads squeal; old fluid feels spongy.",
+        "causes": [
+          {
+            "text": "Worn brake pads or low/old fluid",
+            "why": "Reduces stopping power."
+          }
+        ],
+        "checks": [
+          "Check the brake fluid sight glass."
+        ],
+        "recommendedAction": "Have a mechanic replace worn pads and bleed the fluid.",
+        "problemIds": [
+          "burgman-front-brake"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-rear",
+        "type": "possibleCauses",
+        "title": "Rear brake adjustment or shoe wear",
+        "summary": "Drum brakes need periodic adjustment.",
+        "causes": [
+          {
+            "text": "Loose cable or dusty/worn shoes",
+            "why": "Increases lever travel."
+          }
+        ],
+        "checks": [
+          "Check the rear brake wear indicator."
+        ],
+        "recommendedAction": "Adjust the rear brake or have a mechanic clean/replace the shoes.",
+        "problemIds": [
+          "burgman-rear-brake"
+        ],
+        "mechanicAdvised": false
+      }
+    ]
+  },
+  {
+    "id": "flow-burgman-suspension-bottoming",
+    "title": "Harsh ride or suspension bottoming out",
+    "description": "Checks when the scooter hits bumps hard or feels unstable.",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "startQuestionId": "q-tire",
+    "sourceIds": [
+      "src-spec-suzuki-burgman"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-tire",
+        "text": "Are your front and rear tires inflated to the correct pressure?",
+        "options": [
+          {
+            "label": "Yes, tire pressure is good",
+            "next": {
+              "resultId": "res-shock"
+            }
+          },
+          {
+            "label": "No, or I have not checked",
+            "next": {
+              "resultId": "res-air"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-air",
+        "type": "possibleCauses",
+        "title": "Incorrect tire pressure",
+        "summary": "Low pressure makes bumps feel harsh and hurts handling.",
+        "causes": [
+          {
+            "text": "Underinflated tires",
+            "why": "Absorbs bumps poorly and risks rim damage."
+          }
+        ],
+        "checks": [
+          "Check tire pressure cold."
+        ],
+        "recommendedAction": "Inflate tires to the owner's manual specification.",
+        "problemIds": [
+          "burgman-tire-pressure"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-shock",
+        "type": "possibleCauses",
+        "title": "Worn rear shock or leaking fork seal",
+        "summary": "Suspension components wear out over rough roads.",
+        "causes": [
+          {
+            "text": "Leaking front fork seal",
+            "why": "Loss of fork oil causes bottoming out."
+          },
+          {
+            "text": "Weak rear shock absorber",
+            "why": "Bounces or bottoms out with a passenger."
+          }
+        ],
+        "checks": [
+          "Look for oil residue on the front fork tubes."
+        ],
+        "recommendedAction": "Have a mechanic inspect the fork seals and rear shock.",
+        "problemIds": [
+          "burgman-suspension"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  }
+]

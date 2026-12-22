@@ -1,0 +1,482 @@
+[
+  {
+    "id": "flow-click-cvt-vibration",
+    "title": "CVT vibration or dragging on takeoff",
+    "description": "Checks for shuddering, jerking, or sluggish acceleration from a stop.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-when",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-when",
+        "text": "When do you feel the vibration or dragging?",
+        "options": [
+          {
+            "label": "Only when starting from a stop (low speed)",
+            "next": {
+              "resultId": "res-clutch"
+            }
+          },
+          {
+            "label": "At higher speeds or constant cruising",
+            "next": {
+              "resultId": "res-belt"
+            }
+          },
+          {
+            "label": "There is also a squealing or grinding noise",
+            "next": {
+              "resultId": "res-bearing"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-clutch",
+        "type": "possibleCauses",
+        "title": "Dirty or glazed CVT clutch",
+        "summary": "Dust buildup on the clutch shoes and bell is very common in city traffic.",
+        "causes": [
+          {
+            "text": "CVT dust and glazed clutch lining",
+            "why": "Causes the clutch to grab unevenly at takeoff."
+          },
+          {
+            "text": "Weak or worn clutch springs",
+            "why": "Engages too early and causes shuddering."
+          }
+        ],
+        "checks": [
+          "Note how many kilometers since your last CVT cleaning (usually every 8,000–12,000 km)."
+        ],
+        "recommendedAction": "Have a mechanic open and clean the CVT housing, sand the clutch shoes lightly, or replace worn parts.",
+        "problemIds": [
+          "click-cvt-dragging"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-belt",
+        "type": "possibleCauses",
+        "title": "Worn V-belt or flat-spotted rollers",
+        "summary": "Drive components wear out over time and cause vibration at speed.",
+        "causes": [
+          {
+            "text": "Worn or cracked drive belt",
+            "why": "A stretched belt slips and vibrates."
+          },
+          {
+            "text": "Worn roller weights (flyballs)",
+            "why": "Flat spots prevent smooth shifting."
+          }
+        ],
+        "checks": [
+          "Check your odometer against your manual's V-belt replacement interval."
+        ],
+        "recommendedAction": "Have a mechanic inspect the V-belt, rollers, and pulley faces.",
+        "problemIds": [
+          "click-cvt-wear"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-bearing",
+        "type": "stop",
+        "title": "Possible CVT or transmission bearing wear",
+        "summary": "Grinding noises can mean a failing bearing.",
+        "causes": [
+          {
+            "text": "Worn torque drive or gearbox bearing",
+            "why": "Metal-on-metal noise worsens if ridden."
+          }
+        ],
+        "checks": [
+          "Spin the rear wheel by hand while on the center stand to listen for roughness."
+        ],
+        "recommendedAction": "Have a mechanic inspect the CVT and final drive bearings before riding far.",
+        "problemIds": [
+          "click-cvt-noise"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-click-stalling-rough-idle",
+    "title": "Engine stalls or idles roughly",
+    "description": "Checks when the scooter dies at stoplights or has an unstable idle.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-mil",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-mil",
+        "text": "Is the PGM-FI warning light on or blinking?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "resultId": "res-mil"
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "questionId": "q-temp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-temp",
+        "text": "Does it stall only when the engine is cold, or even when fully warmed up?",
+        "options": [
+          {
+            "label": "Only when cold",
+            "next": {
+              "resultId": "res-cold"
+            }
+          },
+          {
+            "label": "Even when warm, especially at stops",
+            "next": {
+              "resultId": "res-throttle"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-mil",
+        "type": "stop",
+        "title": "Fuel-injection fault",
+        "summary": "The ECU detected a sensor or injection error.",
+        "causes": [
+          {
+            "text": "Faulty sensor or fuel-injection issue",
+            "why": "The warning light is active."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a Honda dealer scan the ECU for fault codes.",
+        "problemIds": [
+          "click-mil-on"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-cold",
+        "type": "possibleCauses",
+        "title": "Cold-start or spark plug issue",
+        "summary": "A fouled plug or dirty air filter makes cold idling rough.",
+        "causes": [
+          {
+            "text": "Worn or fouled spark plug",
+            "why": "Weak spark causes misfires when cold."
+          },
+          {
+            "text": "Dirty air cleaner element",
+            "why": "Restricts airflow."
+          }
+        ],
+        "checks": [
+          "Let the engine warm up for 1–2 minutes before riding.",
+          "Check when the spark plug and air filter were last replaced."
+        ],
+        "recommendedAction": "Replace the spark plug or air filter if overdue.",
+        "problemIds": [
+          "click-rough-idle"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-throttle",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body or fuel system",
+        "summary": "Carbon buildup disrupts idle air control.",
+        "causes": [
+          {
+            "text": "Dirty throttle body / IACV",
+            "why": "Blocks idle air passages."
+          },
+          {
+            "text": "Clogged fuel filter or weak fuel pump",
+            "why": "Starves the engine at low rpm."
+          }
+        ],
+        "checks": [
+          "Check if the idle speed sounds unusually low (spec is 1,700 +/- 100 rpm)."
+        ],
+        "recommendedAction": "Have a mechanic clean the throttle body and check fuel pressure.",
+        "problemIds": [
+          "click-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-click-brakes-weak-squeak",
+    "title": "Weak or squeaking brakes",
+    "description": "Checks for reduced stopping power, spongy lever feel, or brake noise.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-which",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-which",
+        "text": "Which brake is having the issue?",
+        "options": [
+          {
+            "label": "Front brake (disc)",
+            "next": {
+              "resultId": "res-front"
+            }
+          },
+          {
+            "label": "Rear brake (drum)",
+            "next": {
+              "resultId": "res-rear"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-front",
+        "type": "possibleCauses",
+        "title": "Front brake pads or fluid issue",
+        "summary": "Worn pads or air/old brake fluid reduce front stopping power.",
+        "causes": [
+          {
+            "text": "Worn front brake pads",
+            "why": "Causes squealing or metal-on-metal grinding."
+          },
+          {
+            "text": "Low or degraded brake fluid",
+            "why": "Makes the lever feel spongy."
+          }
+        ],
+        "checks": [
+          "Look at the brake fluid sight glass on the handlebar.",
+          "Visually check brake pad thickness at the caliper."
+        ],
+        "recommendedAction": "If pads are thin or the lever feels spongy, have a mechanic replace the pads and bleed the DOT 3/DOT 4 brake fluid.",
+        "problemIds": [
+          "click-front-brake"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-rear",
+        "type": "possibleCauses",
+        "title": "Rear brake adjustment or shoe wear",
+        "summary": "Rear drum brakes need periodic adjustment and cleaning.",
+        "causes": [
+          {
+            "text": "Rear brake cable needs adjustment",
+            "why": "Excessive lever free play reduces braking."
+          },
+          {
+            "text": "Worn or dusty rear brake shoes",
+            "why": "Brake dust causes squeaking."
+          }
+        ],
+        "checks": [
+          "Check the rear brake wear indicator arrow on the rear hub when squeezing the lever."
+        ],
+        "recommendedAction": "Adjust the rear brake nut if within limits, or have a mechanic clean/replace the brake shoes.",
+        "problemIds": [
+          "click-rear-brake"
+        ],
+        "mechanicAdvised": false
+      }
+    ]
+  },
+  {
+    "id": "flow-click-steering-suspension",
+    "title": "Stiff steering or front knocking noise",
+    "description": "Checks for heavy handling, steering notchiness, or clunking over bumps.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-symptom",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-symptom",
+        "text": "What do you feel or hear?",
+        "options": [
+          {
+            "label": "Steering feels heavy or pulls to one side",
+            "next": {
+              "resultId": "res-tire"
+            }
+          },
+          {
+            "label": "A knocking/clunking sound over bumps or when braking",
+            "next": {
+              "resultId": "res-fork"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-tire",
+        "type": "possibleCauses",
+        "title": "Low tire pressure or worn steering bearings",
+        "summary": "Underinflated tires are the most common cause of heavy steering.",
+        "causes": [
+          {
+            "text": "Low front tire pressure",
+            "why": "Makes steering heavy (spec: 200 kPa / 29 psi)."
+          },
+          {
+            "text": "Worn or notched steering stem bearings (ball race)",
+            "why": "Causes the handlebars to catch in the center."
+          }
+        ],
+        "checks": [
+          "Check front and rear tire pressure.",
+          "Put the scooter on the center stand and turn the handlebars left and right to feel for roughness."
+        ],
+        "recommendedAction": "Inflate tires to spec. If steering feels notched, have a mechanic replace the steering bearings.",
+        "problemIds": [
+          "click-steering-heavy"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-fork",
+        "type": "possibleCauses",
+        "title": "Loose steering stem or front fork issue",
+        "summary": "Potholes can loosen the steering stem or damage fork seals.",
+        "causes": [
+          {
+            "text": "Loose steering stem nut or worn ball race",
+            "why": "Creates a clunk when hitting bumps."
+          },
+          {
+            "text": "Low fork oil or leaking fork seal",
+            "why": "Causes the front suspension to bottom out."
+          }
+        ],
+        "checks": [
+          "Look at the front fork tubes for oil residue."
+        ],
+        "recommendedAction": "Have a mechanic tighten/replace the steering bearings or service the front forks.",
+        "problemIds": [
+          "click-front-knock"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-click-coolant-loss",
+    "title": "Coolant level dropping or leaking",
+    "description": "Checks when the reserve tank empties quickly or you see green/blue liquid under the scooter.",
+    "motorcycleIds": [
+      "honda-click-125i-ph"
+    ],
+    "startQuestionId": "q-leak",
+    "sourceIds": [
+      "src-honda-click125i-om"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-leak",
+        "text": "Do you see coolant dripping on the ground or around the engine?",
+        "options": [
+          {
+            "label": "Yes, there is a visible leak",
+            "next": {
+              "resultId": "res-leak"
+            }
+          },
+          {
+            "label": "No visible leak, but the reserve tank keeps dropping",
+            "next": {
+              "resultId": "res-internal"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-leak",
+        "type": "stop",
+        "title": "External coolant leak",
+        "summary": "Riding with a coolant leak risks severe engine overheating.",
+        "causes": [
+          {
+            "text": "Loose or cracked radiator hose",
+            "why": "Heat and vibration wear out rubber hoses."
+          },
+          {
+            "text": "Worn water pump mechanical seal",
+            "why": "Leaks coolant from the weep hole."
+          }
+        ],
+        "checks": [
+          "Do not open the radiator cap while the engine is hot."
+        ],
+        "recommendedAction": "Do not ride the scooter. Have a mechanic inspect and repair the leak.",
+        "problemIds": [
+          "click-overheating"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-internal",
+        "type": "possibleCauses",
+        "title": "Faulty radiator cap or internal leak",
+        "summary": "A weak cap lets coolant boil off; a bad gasket lets it enter the engine.",
+        "causes": [
+          {
+            "text": "Faulty radiator cap",
+            "why": "Fails to hold pressure, causing coolant loss."
+          },
+          {
+            "text": "Blown cylinder head gasket",
+            "why": "Allows coolant into the combustion chamber or oil."
+          }
+        ],
+        "checks": [
+          "Check the engine oil dipstick—if the oil looks milky, do not start the engine."
+        ],
+        "recommendedAction": "Top up the reserve tank with Honda PRE-MIX COOLANT when cool, and have a mechanic pressure-test the system.",
+        "problemIds": [
+          "click-overheating"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  }
+]

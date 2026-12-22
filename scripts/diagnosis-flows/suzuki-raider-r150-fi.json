@@ -1,0 +1,462 @@
+[
+  {
+    "id": "flow-raider-wont-start",
+    "title": "Engine will not start",
+    "description": "Step-by-step check when the Raider R150 Fi does not start.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-power",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-power",
+        "text": "Turn the ignition On. Does the digital meter light up and the fuel pump prime?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-crank"
+            }
+          },
+          {
+            "label": "No, everything is dark",
+            "next": {
+              "resultId": "res-dead"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-crank",
+        "text": "With the transmission in neutral (or clutch pulled), what happens when you press the starter?",
+        "options": [
+          {
+            "label": "It cranks normally, but will not start",
+            "next": {
+              "resultId": "res-fuelspark"
+            }
+          },
+          {
+            "label": "It cranks slowly or clicks",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "Nothing happens",
+            "next": {
+              "resultId": "res-switch"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-dead",
+        "type": "possibleCauses",
+        "title": "Dead battery or blown main fuse",
+        "summary": "No power is reaching the meter or ignition.",
+        "causes": [
+          {
+            "text": "Discharged battery",
+            "why": "Common if left parked for a long time."
+          },
+          {
+            "text": "Blown main fuse",
+            "why": "Cuts all power."
+          }
+        ],
+        "checks": [
+          "Check the battery terminals and main fuse."
+        ],
+        "recommendedAction": "Charge or replace the battery, or replace a blown fuse with the same rating.",
+        "problemIds": [
+          "raider-no-power"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fuelspark",
+        "type": "possibleCauses",
+        "title": "Fuel delivery or spark issue",
+        "summary": "The engine turns over but lacks fuel or spark.",
+        "causes": [
+          {
+            "text": "Fouled spark plug",
+            "why": "Prevents ignition."
+          },
+          {
+            "text": "Clogged fuel filter or weak fuel pump",
+            "why": "Starves the injector."
+          }
+        ],
+        "checks": [
+          "Check if there is petrol in the tank.",
+          "Listen for the fuel pump hum when turning the key On."
+        ],
+        "recommendedAction": "Have a mechanic check the spark plug and fuel pressure.",
+        "problemIds": [
+          "raider-wont-start"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery",
+        "summary": "Not enough power to spin the starter fast enough.",
+        "causes": [
+          {
+            "text": "Weak or aging battery",
+            "why": "Slow cranking or clicking relay."
+          }
+        ],
+        "checks": [
+          "Try starting with the kickstarter if equipped."
+        ],
+        "recommendedAction": "Charge or replace the battery.",
+        "problemIds": [
+          "raider-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-switch",
+        "type": "possibleCauses",
+        "title": "Clutch switch, neutral switch, or starter relay",
+        "summary": "The starter circuit is blocked or disconnected.",
+        "causes": [
+          {
+            "text": "Faulty clutch lever switch",
+            "why": "Prevents cranking when in gear."
+          },
+          {
+            "text": "Faulty starter relay or button",
+            "why": "Blocks power to the starter motor."
+          }
+        ],
+        "checks": [
+          "Shift to neutral and try again."
+        ],
+        "recommendedAction": "Have a mechanic inspect the clutch switch and starter relay.",
+        "problemIds": [
+          "raider-no-crank"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-fi-light",
+    "title": "FI warning light is on or blinking",
+    "description": "Checks when the fuel-injection (FI) indicator stays lit.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-run",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-run",
+        "text": "How is the bike running with the FI light on?",
+        "options": [
+          {
+            "label": "Engine runs poorly, hesitates, or stalls",
+            "next": {
+              "resultId": "res-stop"
+            }
+          },
+          {
+            "label": "Engine seems to run normally",
+            "next": {
+              "resultId": "res-scan"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-stop",
+        "type": "stop",
+        "title": "Stop and have the FI system scanned",
+        "summary": "A sensor or injection fault is affecting engine operation.",
+        "causes": [
+          {
+            "text": "Faulty sensor, loose coupler, or injector issue",
+            "why": "The ECU has logged a fault."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Do not ride hard. Have a Suzuki mechanic scan the ECU fault code.",
+        "problemIds": [
+          "raider-fi-light"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-scan",
+        "type": "possibleCauses",
+        "title": "Stored or minor sensor fault",
+        "summary": "Even if it runs okay, the ECU detected an issue.",
+        "causes": [
+          {
+            "text": "Loose sensor connector or minor sensor error",
+            "why": "Vibration or moisture can trigger a code."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a Suzuki dealer or mechanic read the fault code soon.",
+        "problemIds": [
+          "raider-fi-light"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-overheating",
+    "title": "Coolant temperature warning",
+    "description": "Checks when the Raider R150 Fi runs hot or shows a temperature warning.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-coolant",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-coolant",
+        "text": "Once the engine is completely cool, is the coolant reserve tank low or empty?",
+        "options": [
+          {
+            "label": "Yes, it is low or empty",
+            "next": {
+              "resultId": "res-leak"
+            }
+          },
+          {
+            "label": "No, it is at the proper level",
+            "next": {
+              "resultId": "res-fan"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-leak",
+        "type": "stop",
+        "title": "Coolant leak or low coolant",
+        "summary": "Riding without enough coolant can damage the DOHC engine.",
+        "causes": [
+          {
+            "text": "Leaking radiator hose, cap, or water pump seal",
+            "why": "Causes coolant loss."
+          }
+        ],
+        "checks": [
+          "Look for drips under the bike."
+        ],
+        "recommendedAction": "Do not ride if leaking. Have a mechanic inspect and refill the cooling system.",
+        "problemIds": [
+          "raider-overheating"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fan",
+        "type": "stop",
+        "title": "Radiator fan or thermostat fault",
+        "summary": "Coolant is present, so it may not be cooling properly.",
+        "causes": [
+          {
+            "text": "Radiator fan not turning on",
+            "why": "Causes overheating in traffic."
+          },
+          {
+            "text": "Stuck thermostat",
+            "why": "Blocks coolant flow."
+          }
+        ],
+        "checks": [
+          "Check if the radiator fins are clogged with mud."
+        ],
+        "recommendedAction": "Have a mechanic test the radiator fan, fuse, and thermostat.",
+        "problemIds": [
+          "raider-overheating"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-clutch-slip",
+    "title": "Clutch slipping or hard gear shifting",
+    "description": "Checks when the engine revs high without accelerating, or gears are stiff.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-symptom",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-symptom",
+        "text": "What is the main issue?",
+        "options": [
+          {
+            "label": "Engine revs up when accelerating, but speed does not match",
+            "next": {
+              "resultId": "res-slip"
+            }
+          },
+          {
+            "label": "Gears are hard to shift or neutral is hard to find",
+            "next": {
+              "resultId": "res-shift"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-slip",
+        "type": "possibleCauses",
+        "title": "Worn clutch plates or tight cable",
+        "summary": "The clutch is not locking up fully.",
+        "causes": [
+          {
+            "text": "Clutch cable has no free play",
+            "why": "Keeps the clutch slightly disengaged."
+          },
+          {
+            "text": "Worn clutch friction plates or weak springs",
+            "why": "Common on high-mileage or hard-ridden bikes."
+          }
+        ],
+        "checks": [
+          "Check clutch lever free play (should have a small gap before it pulls)."
+        ],
+        "recommendedAction": "Adjust the clutch cable free play. If it still slips, have a mechanic replace the clutch plates.",
+        "problemIds": [
+          "raider-clutch-slip"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-shift",
+        "type": "possibleCauses",
+        "title": "Clutch adjustment or old engine oil",
+        "summary": "Improper clutch disengagement makes shifting stiff.",
+        "causes": [
+          {
+            "text": "Too much clutch cable slack",
+            "why": "Clutch does not fully disengage."
+          },
+          {
+            "text": "Old or wrong-grade engine oil",
+            "why": "Makes wet-clutch shifting clunky."
+          }
+        ],
+        "checks": [
+          "Check when the engine oil was last changed."
+        ],
+        "recommendedAction": "Adjust the clutch cable and change the oil if overdue.",
+        "problemIds": [
+          "raider-hard-shifting"
+        ],
+        "mechanicAdvised": false
+      }
+    ]
+  },
+  {
+    "id": "flow-raider-chain-noise",
+    "title": "Chain rattling or jerking",
+    "description": "Checks for noise or jerky power delivery from the drive chain.",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "startQuestionId": "q-slack",
+    "sourceIds": [
+      "src-spec-suzuki-raider"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-slack",
+        "text": "How does the drive chain look and feel?",
+        "options": [
+          {
+            "label": "Very loose, dry, or rusty",
+            "next": {
+              "resultId": "res-adjust"
+            }
+          },
+          {
+            "label": "Tight in some spots and loose in others",
+            "next": {
+              "resultId": "res-replace"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-adjust",
+        "type": "possibleCauses",
+        "title": "Chain needs cleaning, lubrication, and adjustment",
+        "summary": "A dry or loose chain slaps and wears out sprockets.",
+        "causes": [
+          {
+            "text": "Stretched or dry chain",
+            "why": "Needs regular tensioning and lube."
+          }
+        ],
+        "checks": [
+          "Check chain slack at the middle of the lower run."
+        ],
+        "recommendedAction": "Clean, lubricate, and adjust the chain tension.",
+        "problemIds": [
+          "raider-chain-noise"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-replace",
+        "type": "possibleCauses",
+        "title": "Unevenly stretched chain or worn sprockets",
+        "summary": "Tight spots mean the chain is worn out.",
+        "causes": [
+          {
+            "text": "Kinked links or hooked sprocket teeth",
+            "why": "Cannot be fixed by adjustment alone."
+          }
+        ],
+        "checks": [
+          "Inspect the rear sprocket teeth for sharp, hooked tips."
+        ],
+        "recommendedAction": "Have a mechanic replace the chain and sprockets as a set.",
+        "problemIds": [
+          "raider-chain-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  }
+]

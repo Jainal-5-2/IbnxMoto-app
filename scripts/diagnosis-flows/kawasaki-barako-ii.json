@@ -1,0 +1,415 @@
+[
+  {
+    "id": "flow-barako-wont-start",
+    "title": "Engine will not start",
+    "description": "Step-by-step check when the Barako II does not start.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-fuel",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-fuel",
+        "text": "Is the fuel valve (petcock) ON, and is there petrol in the tank?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-choke"
+            }
+          },
+          {
+            "label": "No, or I am not sure",
+            "next": {
+              "resultId": "res-fuel"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-choke",
+        "text": "If the engine is cold, did you pull the choke?",
+        "options": [
+          {
+            "label": "Yes, and it still does not start",
+            "next": {
+              "resultId": "res-spark"
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "resultId": "res-choke"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fuel",
+        "type": "possibleCauses",
+        "title": "Fuel valve off or empty tank",
+        "summary": "No fuel is reaching the carburetor.",
+        "causes": [
+          {
+            "text": "Fuel valve OFF or low fuel",
+            "why": "Blocks fuel flow."
+          }
+        ],
+        "checks": [
+          "Turn the fuel valve to ON (or RES if low)."
+        ],
+        "recommendedAction": "Refuel if needed and try starting again.",
+        "problemIds": [
+          "barako-no-fuel"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-choke",
+        "type": "possibleCauses",
+        "title": "Cold engine needs choke",
+        "summary": "Carbureted engines need a richer mixture when cold.",
+        "causes": [
+          {
+            "text": "Choke not engaged",
+            "why": "Too much air for a cold start."
+          }
+        ],
+        "checks": [
+          "Pull the choke lever, start the engine, then push it back in once warm."
+        ],
+        "recommendedAction": "Use the choke for cold starts.",
+        "problemIds": [
+          "barako-cold-start"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-spark",
+        "type": "possibleCauses",
+        "title": "Spark plug or carburetor issue",
+        "summary": "Fuel is present, so check spark or carb cleanliness.",
+        "causes": [
+          {
+            "text": "Fouled spark plug",
+            "why": "Common on heavy-duty workhorses."
+          },
+          {
+            "text": "Clogged carburetor jets",
+            "why": "Dirt or water in fuel blocks flow."
+          }
+        ],
+        "checks": [
+          "Check if the spark plug cap is tight."
+        ],
+        "recommendedAction": "Have a mechanic clean or replace the spark plug and check the carburetor.",
+        "problemIds": [
+          "barako-wont-start"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-carb-bogging",
+    "title": "Engine bogs down or lacks power",
+    "description": "Checks when the Barako II hesitates under load or pulling a tricycle.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-air",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-air",
+        "text": "When was the air filter last cleaned or replaced?",
+        "options": [
+          {
+            "label": "Recently",
+            "next": {
+              "resultId": "res-carb"
+            }
+          },
+          {
+            "label": "A long time ago, or I am not sure",
+            "next": {
+              "resultId": "res-filter"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-filter",
+        "type": "possibleCauses",
+        "title": "Clogged air filter",
+        "summary": "A dirty air filter chokes the engine, especially in dusty areas.",
+        "causes": [
+          {
+            "text": "Dirty air cleaner element",
+            "why": "Restricts airflow."
+          }
+        ],
+        "checks": [
+          "Inspect the air filter for heavy dust or oil."
+        ],
+        "recommendedAction": "Clean or replace the air filter.",
+        "problemIds": [
+          "barako-air-filter"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-carb",
+        "type": "possibleCauses",
+        "title": "Dirty carburetor or fuel filter",
+        "summary": "Restricted fuel flow causes bogging under load.",
+        "causes": [
+          {
+            "text": "Clogged carburetor main jet",
+            "why": "Starves the engine at mid-to-full throttle."
+          },
+          {
+            "text": "Dirty fuel strainer/filter",
+            "why": "Slows fuel delivery."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic clean the carburetor and fuel strainer.",
+        "problemIds": [
+          "barako-carb-bogging"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-clutch-slip",
+    "title": "Clutch slipping under heavy load",
+    "description": "Checks when the engine revs high without pulling strongly.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-cable",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-cable",
+        "text": "Does the clutch lever have a small amount of free play before it starts pulling?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "resultId": "res-plates"
+            }
+          },
+          {
+            "label": "No, it feels tight right away",
+            "next": {
+              "resultId": "res-adjust"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-adjust",
+        "type": "possibleCauses",
+        "title": "Clutch cable too tight",
+        "summary": "No free play keeps the clutch partially disengaged.",
+        "causes": [
+          {
+            "text": "Tight clutch cable",
+            "why": "Causes premature slipping."
+          }
+        ],
+        "checks": [
+          "Loosen the cable adjuster slightly to give 2–3 mm of lever free play."
+        ],
+        "recommendedAction": "Adjust the clutch cable free play.",
+        "problemIds": [
+          "barako-clutch-adjustment"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-plates",
+        "type": "possibleCauses",
+        "title": "Worn clutch plates or springs",
+        "summary": "Heavy loads wear out clutch linings over time.",
+        "causes": [
+          {
+            "text": "Worn clutch friction plates",
+            "why": "Cannot hold power under load."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic replace the clutch plates and springs.",
+        "problemIds": [
+          "barako-clutch-slip"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-chain-wear",
+    "title": "Chain slapping or sprocket wear",
+    "description": "Checks for drive chain noise or slipping.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-slack",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-slack",
+        "text": "Is the chain simply loose, or are the sprocket teeth sharp and hooked?",
+        "options": [
+          {
+            "label": "Just loose or dry",
+            "next": {
+              "resultId": "res-lube"
+            }
+          },
+          {
+            "label": "Sprocket teeth look sharp/hooked",
+            "next": {
+              "resultId": "res-set"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-lube",
+        "type": "possibleCauses",
+        "title": "Chain needs adjustment and oil",
+        "summary": "Regular tensioning prevents chain slap.",
+        "causes": [
+          {
+            "text": "Loose or dry chain",
+            "why": "Normal stretch from riding."
+          }
+        ],
+        "checks": [
+          "Check chain slack."
+        ],
+        "recommendedAction": "Adjust and lubricate the chain.",
+        "problemIds": [
+          "barako-chain-noise"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-set",
+        "type": "possibleCauses",
+        "title": "Worn chain and sprockets",
+        "summary": "Hooked teeth can cause the chain to jump.",
+        "causes": [
+          {
+            "text": "Worn-out chain and sprockets",
+            "why": "Heavy-duty use wears them down."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic replace the chain and sprockets together.",
+        "problemIds": [
+          "barako-chain-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-barako-drum-brakes",
+    "title": "Weak or squeaking drum brakes",
+    "description": "Checks for poor stopping power on the Barako II.",
+    "motorcycleIds": [
+      "kawasaki-barako-ii"
+    ],
+    "startQuestionId": "q-play",
+    "sourceIds": [
+      "src-spec-kawasaki-barako"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-play",
+        "text": "Do you have to press the brake pedal or squeeze the lever very far before it bites?",
+        "options": [
+          {
+            "label": "Yes, lots of travel",
+            "next": {
+              "resultId": "res-adjust"
+            }
+          },
+          {
+            "label": "No, it feels firm but squeaks or grabs weakly",
+            "next": {
+              "resultId": "res-shoes"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-adjust",
+        "type": "possibleCauses",
+        "title": "Brake needs adjustment",
+        "summary": "Brake rods and cables stretch with use.",
+        "causes": [
+          {
+            "text": "Excessive brake free play",
+            "why": "Delays braking."
+          }
+        ],
+        "checks": [
+          "Check the brake wear indicator arrow on the hub."
+        ],
+        "recommendedAction": "Tighten the brake adjusting nut if within wear limits.",
+        "problemIds": [
+          "barako-brake-adjustment"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-shoes",
+        "type": "possibleCauses",
+        "title": "Worn or dusty brake shoes",
+        "summary": "Brake dust or glazed shoes reduce friction.",
+        "causes": [
+          {
+            "text": "Worn or glazed brake shoes",
+            "why": "Needs cleaning or replacement."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic inspect, clean, or replace the brake shoes.",
+        "problemIds": [
+          "barako-brake-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  }
+]

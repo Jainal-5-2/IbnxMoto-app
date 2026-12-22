@@ -1,0 +1,462 @@
+[
+  {
+    "id": "flow-mio-wont-start",
+    "title": "Engine will not start or hard starting",
+    "description": "Step-by-step check when the Mio i 125 cranks slowly, spins without starting, or stays dead.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-power",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-power",
+        "text": "Turn the key On. Do the dashboard lights and fuel pump prime?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-crank"
+            }
+          },
+          {
+            "label": "No, everything is dead",
+            "next": {
+              "resultId": "res-dead"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-crank",
+        "text": "What happens when you squeeze the brake lever and press the start button?",
+        "options": [
+          {
+            "label": "It cranks normally, but does not start",
+            "next": {
+              "resultId": "res-nospark"
+            }
+          },
+          {
+            "label": "It cranks slowly or clicks",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "Nothing happens",
+            "next": {
+              "resultId": "res-switch"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-dead",
+        "type": "possibleCauses",
+        "title": "Dead battery or blown main fuse",
+        "summary": "No power is reaching the ignition.",
+        "causes": [
+          {
+            "text": "Discharged battery",
+            "why": "Common if the scooter sat unused."
+          },
+          {
+            "text": "Blown main fuse",
+            "why": "Cuts all electrical power."
+          }
+        ],
+        "checks": [
+          "Try the kickstarter if equipped.",
+          "Check the battery terminals and main fuse."
+        ],
+        "recommendedAction": "Charge or replace the battery, or replace a blown fuse with the same rating.",
+        "problemIds": [
+          "mio-no-power"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-nospark",
+        "type": "possibleCauses",
+        "title": "Fuel or spark issue",
+        "summary": "The engine turns over but lacks fuel or spark.",
+        "causes": [
+          {
+            "text": "Fouled or worn spark plug",
+            "why": "Prevents ignition."
+          },
+          {
+            "text": "Clogged fuel filter or weak fuel pump",
+            "why": "Common on older Mio i 125 units."
+          }
+        ],
+        "checks": [
+          "Verify there is petrol in the tank.",
+          "Listen for the fuel pump hum when turning the key On."
+        ],
+        "recommendedAction": "Have a mechanic inspect the spark plug, fuel filter, and fuel pump.",
+        "problemIds": [
+          "mio-wont-start"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery",
+        "summary": "Not enough power to spin the starter fast enough.",
+        "causes": [
+          {
+            "text": "Weak or aging battery",
+            "why": "Slow cranking or clicking relay."
+          }
+        ],
+        "checks": [
+          "Use the kickstarter to get home."
+        ],
+        "recommendedAction": "Charge or replace the battery.",
+        "problemIds": [
+          "mio-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-switch",
+        "type": "possibleCauses",
+        "title": "Brake switch or starter relay",
+        "summary": "The starter circuit is not receiving the signal.",
+        "causes": [
+          {
+            "text": "Faulty brake light switch",
+            "why": "The scooter only starts when a brake lever is squeezed."
+          },
+          {
+            "text": "Faulty start button or relay",
+            "why": "Blocks power to the starter motor."
+          }
+        ],
+        "checks": [
+          "Check if the brake light turns on when you squeeze either brake lever."
+        ],
+        "recommendedAction": "If the brake light does not turn on, have the brake switch replaced.",
+        "problemIds": [
+          "mio-no-crank"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-stalling-misfire",
+    "title": "Stalling or misfiring while riding",
+    "description": "Checks when the Mio i 125 hesitates, jerks, or suddenly shuts off on the road.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-symptom",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-symptom",
+        "text": "How does the engine behave before stalling?",
+        "options": [
+          {
+            "label": "It sputters or loses power when twisting the throttle",
+            "next": {
+              "resultId": "res-fuel"
+            }
+          },
+          {
+            "label": "It dies suddenly at stoplights or idle",
+            "next": {
+              "resultId": "res-idle"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fuel",
+        "type": "possibleCauses",
+        "title": "Fuel delivery or ignition misfire",
+        "summary": "A clogged fuel system or bad spark plug cap starves the engine.",
+        "causes": [
+          {
+            "text": "Clogged fuel filter or injector",
+            "why": "Commonly causes hesitation under load."
+          },
+          {
+            "text": "Loose or worn spark plug cap",
+            "why": "Causes misfires, especially in wet weather."
+          }
+        ],
+        "checks": [
+          "Check if the spark plug cap is pushed firmly onto the plug."
+        ],
+        "recommendedAction": "Have a mechanic clean the injector, replace the fuel filter, and check the spark plug.",
+        "problemIds": [
+          "mio-misfire"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-idle",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body",
+        "summary": "Carbon buildup restricts airflow at idle.",
+        "causes": [
+          {
+            "text": "Dirty throttle body",
+            "why": "Very common on Mio i 125s used in heavy traffic."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic clean the throttle body and reset the idle.",
+        "problemIds": [
+          "mio-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-cvt-vibration",
+    "title": "CVT vibration or sluggish acceleration",
+    "description": "Checks for shaking on takeoff or loss of top speed.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-feel",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-feel",
+        "text": "What is the main symptom?",
+        "options": [
+          {
+            "label": "Shaking/vibrating when starting from a stop",
+            "next": {
+              "resultId": "res-drag"
+            }
+          },
+          {
+            "label": "Engine revs high but scooter accelerates slowly",
+            "next": {
+              "resultId": "res-belt"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-drag",
+        "type": "possibleCauses",
+        "title": "Dirty CVT clutch",
+        "summary": "Dust and glazed clutch linings cause takeoff shudder.",
+        "causes": [
+          {
+            "text": "Dirty clutch bell and shoes",
+            "why": "Needs periodic cleaning."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic clean the CVT assembly.",
+        "problemIds": [
+          "mio-cvt-dragging"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-belt",
+        "type": "possibleCauses",
+        "title": "Worn V-belt or flyballs",
+        "summary": "Worn CVT parts reduce power transfer.",
+        "causes": [
+          {
+            "text": "Worn V-belt",
+            "why": "Slips under acceleration."
+          },
+          {
+            "text": "Flat-spotted flyballs (rollers)",
+            "why": "Prevents smooth pulley movement."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic inspect and replace the V-belt and rollers.",
+        "problemIds": [
+          "mio-cvt-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-oil-leak-low",
+    "title": "Engine oil leak or low oil level",
+    "description": "Checks for oil spots under the scooter or oil inside the CVT cover.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-where",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-where",
+        "text": "Where do you see the oil?",
+        "options": [
+          {
+            "label": "Dripping from the CVT (pulley) side",
+            "next": {
+              "resultId": "res-seal"
+            }
+          },
+          {
+            "label": "No visible drip, but oil level drops between changes",
+            "next": {
+              "resultId": "res-burn"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-seal",
+        "type": "stop",
+        "title": "Crankshaft or gear oil seal leak",
+        "summary": "Oil on the pulley side can contaminate the V-belt and cause slipping.",
+        "causes": [
+          {
+            "text": "Worn crankshaft oil seal",
+            "why": "Allows engine oil into the CVT housing."
+          }
+        ],
+        "checks": [
+          "Check the engine oil dipstick immediately."
+        ],
+        "recommendedAction": "Do not ride with low oil. Have a mechanic replace the oil seal and clean the CVT.",
+        "problemIds": [
+          "mio-oil-leak"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-burn",
+        "type": "possibleCauses",
+        "title": "Engine burning oil",
+        "summary": "Worn piston rings or valve seals can consume oil.",
+        "causes": [
+          {
+            "text": "Worn piston rings or valve stem seals",
+            "why": "Common on high-mileage engines."
+          }
+        ],
+        "checks": [
+          "Check for bluish smoke from the exhaust.",
+          "Check oil level weekly."
+        ],
+        "recommendedAction": "Top up oil as needed and have a mechanic inspect the engine.",
+        "problemIds": [
+          "mio-oil-consumption"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-mio-brakes-weak",
+    "title": "Weak or squeaking brakes",
+    "description": "Checks for poor braking performance on the Mio i 125.",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "startQuestionId": "q-type",
+    "sourceIds": [
+      "src-spec-yamaha-mio"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-type",
+        "text": "Which brake feels weak or noisy?",
+        "options": [
+          {
+            "label": "Front disc brake",
+            "next": {
+              "resultId": "res-front"
+            }
+          },
+          {
+            "label": "Rear drum brake",
+            "next": {
+              "resultId": "res-rear"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-front",
+        "type": "possibleCauses",
+        "title": "Worn front pads or low brake fluid",
+        "summary": "Front brakes handle most of your stopping power.",
+        "causes": [
+          {
+            "text": "Worn brake pads",
+            "why": "Causes squeaking and longer stopping distance."
+          },
+          {
+            "text": "Old or low brake fluid",
+            "why": "Causes a soft lever."
+          }
+        ],
+        "checks": [
+          "Check the brake fluid level in the master cylinder window."
+        ],
+        "recommendedAction": "Have a mechanic replace worn pads and bleed the brake fluid.",
+        "problemIds": [
+          "mio-front-brake"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-rear",
+        "type": "possibleCauses",
+        "title": "Rear brake adjustment or worn shoes",
+        "summary": "Rear drum brakes need periodic tightening.",
+        "causes": [
+          {
+            "text": "Loose brake cable or worn shoes",
+            "why": "Increases lever travel."
+          }
+        ],
+        "checks": [
+          "Check the rear brake wear indicator."
+        ],
+        "recommendedAction": "Adjust the rear brake nut or have a mechanic replace the shoes.",
+        "problemIds": [
+          "mio-rear-brake"
+        ],
+        "mechanicAdvised": false
+      }
+    ]
+  }
+]

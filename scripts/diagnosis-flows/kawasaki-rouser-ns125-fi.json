@@ -1,0 +1,451 @@
+[
+  {
+    "id": "flow-rouser-wont-start",
+    "title": "Engine will not start",
+    "description": "Step-by-step check when the Rouser NS125 Fi does not start.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-power",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-power",
+        "text": "Turn the ignition On and set the kill switch to RUN. Does the meter light up?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "questionId": "q-crank"
+            }
+          },
+          {
+            "label": "No, everything is dark",
+            "next": {
+              "resultId": "res-dead"
+            }
+          }
+        ]
+      },
+      {
+        "id": "q-crank",
+        "text": "In neutral (or with clutch pulled), what happens when you press the start button?",
+        "options": [
+          {
+            "label": "Cranks normally, but does not start",
+            "next": {
+              "resultId": "res-fuelspark"
+            }
+          },
+          {
+            "label": "Cranks slowly or clicks",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "Nothing happens",
+            "next": {
+              "resultId": "res-switch"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-dead",
+        "type": "possibleCauses",
+        "title": "Dead battery or blown fuse",
+        "summary": "No power is reaching the bike.",
+        "causes": [
+          {
+            "text": "Discharged battery",
+            "why": "Common if left parked."
+          },
+          {
+            "text": "Blown main fuse",
+            "why": "Cuts all power."
+          }
+        ],
+        "checks": [
+          "Check battery terminals and fuses."
+        ],
+        "recommendedAction": "Charge or replace the battery, or replace a blown fuse.",
+        "problemIds": [
+          "rouser-no-power"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-fuelspark",
+        "type": "possibleCauses",
+        "title": "Fuel or spark issue",
+        "summary": "The engine turns over but lacks fuel or spark.",
+        "causes": [
+          {
+            "text": "Fouled spark plug",
+            "why": "Prevents ignition."
+          },
+          {
+            "text": "Fuel pump or injector issue",
+            "why": "No fuel reaching the cylinder."
+          }
+        ],
+        "checks": [
+          "Verify there is petrol in the tank."
+        ],
+        "recommendedAction": "Have a mechanic check the spark plug and fuel system.",
+        "problemIds": [
+          "rouser-wont-start"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Weak battery",
+        "summary": "Not enough power to spin the starter.",
+        "causes": [
+          {
+            "text": "Weak battery",
+            "why": "Slow cranking or clicking relay."
+          }
+        ],
+        "checks": [
+          "Try the kickstarter if equipped."
+        ],
+        "recommendedAction": "Charge or replace the battery.",
+        "problemIds": [
+          "rouser-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-switch",
+        "type": "possibleCauses",
+        "title": "Kill switch, clutch switch, or relay",
+        "summary": "The starter circuit is blocked.",
+        "causes": [
+          {
+            "text": "Kill switch OFF, faulty clutch switch, or starter relay",
+            "why": "Prevents the starter from engaging."
+          }
+        ],
+        "checks": [
+          "Confirm the engine kill switch is at RUN and the bike is in neutral."
+        ],
+        "recommendedAction": "If it still does not crank, have a mechanic check the switches and relay.",
+        "problemIds": [
+          "rouser-no-crank"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-stalling-fi",
+    "title": "Stalling, rough idle, or FI light on",
+    "description": "Checks when the Rouser NS125 Fi stalls or shows a check-engine light.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-mil",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-mil",
+        "text": "Is the check-engine (FI) light on?",
+        "options": [
+          {
+            "label": "Yes",
+            "next": {
+              "resultId": "res-fi"
+            }
+          },
+          {
+            "label": "No",
+            "next": {
+              "resultId": "res-idle"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-fi",
+        "type": "stop",
+        "title": "Fuel-injection fault",
+        "summary": "The ECU detected a sensor or injection error.",
+        "causes": [
+          {
+            "text": "Sensor or injection fault",
+            "why": "Warning light is active."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a Kawasaki mechanic scan the ECU for fault codes.",
+        "problemIds": [
+          "rouser-fi-light"
+        ],
+        "mechanicAdvised": true
+      },
+      {
+        "id": "res-idle",
+        "type": "possibleCauses",
+        "title": "Dirty throttle body or spark plug",
+        "summary": "Common causes of rough idle and stalling.",
+        "causes": [
+          {
+            "text": "Dirty throttle body",
+            "why": "Restricts idle airflow."
+          },
+          {
+            "text": "Worn spark plug or dirty air filter",
+            "why": "Causes weak combustion."
+          }
+        ],
+        "checks": [
+          "Check when the spark plug and air filter were last serviced."
+        ],
+        "recommendedAction": "Have a mechanic clean the throttle body and inspect the spark plug.",
+        "problemIds": [
+          "rouser-stalling"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-clutch-shift",
+    "title": "Hard shifting or clutch slipping",
+    "description": "Checks for stiff gear changes or slipping clutch.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-issue",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-issue",
+        "text": "What are you experiencing?",
+        "options": [
+          {
+            "label": "Gears are hard to shift",
+            "next": {
+              "resultId": "res-shift"
+            }
+          },
+          {
+            "label": "Engine revs high without matching acceleration",
+            "next": {
+              "resultId": "res-slip"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-shift",
+        "type": "possibleCauses",
+        "title": "Clutch cable slack or old oil",
+        "summary": "Improper clutch disengagement makes shifting stiff.",
+        "causes": [
+          {
+            "text": "Too much clutch lever free play",
+            "why": "Clutch does not fully disengage."
+          },
+          {
+            "text": "Old engine oil",
+            "why": "Degraded oil makes shifting clunky."
+          }
+        ],
+        "checks": [
+          "Check clutch lever free play."
+        ],
+        "recommendedAction": "Adjust the clutch cable and change the engine oil if due.",
+        "problemIds": [
+          "rouser-hard-shifting"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-slip",
+        "type": "possibleCauses",
+        "title": "Worn clutch plates or tight cable",
+        "summary": "The clutch is slipping under load.",
+        "causes": [
+          {
+            "text": "No cable free play or worn clutch plates",
+            "why": "Prevents full clutch lockup."
+          }
+        ],
+        "checks": [
+          "Ensure the clutch lever has a small amount of free play."
+        ],
+        "recommendedAction": "If free play is correct and it still slips, have a mechanic replace the clutch plates.",
+        "problemIds": [
+          "rouser-clutch-slip"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-chain-noise",
+    "title": "Drive chain noise or jerking",
+    "description": "Checks for rattling or jerky power delivery from the chain.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-chain",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-chain",
+        "text": "How does the chain look?",
+        "options": [
+          {
+            "label": "Loose or dry",
+            "next": {
+              "resultId": "res-lube"
+            }
+          },
+          {
+            "label": "Unevenly tight and loose",
+            "next": {
+              "resultId": "res-worn"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-lube",
+        "type": "possibleCauses",
+        "title": "Chain needs adjustment and lube",
+        "summary": "A dry or loose chain slaps and wears fast.",
+        "causes": [
+          {
+            "text": "Stretched or dry chain",
+            "why": "Needs regular maintenance."
+          }
+        ],
+        "checks": [
+          "Check chain slack."
+        ],
+        "recommendedAction": "Clean, lubricate, and adjust the chain.",
+        "problemIds": [
+          "rouser-chain-noise"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-worn",
+        "type": "possibleCauses",
+        "title": "Worn chain and sprockets",
+        "summary": "Tight spots mean the chain is stretched unevenly.",
+        "causes": [
+          {
+            "text": "Worn chain links or sprocket teeth",
+            "why": "Cannot be fixed by adjustment."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic replace the chain and sprockets as a set.",
+        "problemIds": [
+          "rouser-chain-wear"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  },
+  {
+    "id": "flow-rouser-electrical-battery",
+    "title": "Dim lights or battery draining quickly",
+    "description": "Checks when the battery dies repeatedly or lights flicker.",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "startQuestionId": "q-age",
+    "sourceIds": [
+      "src-spec-kawasaki-rouser"
+    ],
+    "reviewStatus": "draft",
+    "questions": [
+      {
+        "id": "q-age",
+        "text": "Is the battery more than 2 years old, or does it die even after a long ride?",
+        "options": [
+          {
+            "label": "Old battery",
+            "next": {
+              "resultId": "res-batt"
+            }
+          },
+          {
+            "label": "Newer battery, but still drains",
+            "next": {
+              "resultId": "res-charge"
+            }
+          }
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "res-batt",
+        "type": "possibleCauses",
+        "title": "Aging battery",
+        "summary": "Batteries lose capacity over time.",
+        "causes": [
+          {
+            "text": "Worn-out battery",
+            "why": "Can no longer hold a charge."
+          }
+        ],
+        "checks": [
+          "Check battery terminals for corrosion."
+        ],
+        "recommendedAction": "Replace the battery.",
+        "problemIds": [
+          "rouser-weak-battery"
+        ],
+        "mechanicAdvised": false
+      },
+      {
+        "id": "res-charge",
+        "type": "possibleCauses",
+        "title": "Charging system or parasitic drain",
+        "summary": "The regulator/rectifier or stator may not be charging.",
+        "causes": [
+          {
+            "text": "Faulty regulator/rectifier or stator",
+            "why": "Fails to recharge the battery while riding."
+          }
+        ],
+        "checks": [],
+        "recommendedAction": "Have a mechanic test the charging voltage.",
+        "problemIds": [
+          "rouser-charging"
+        ],
+        "mechanicAdvised": true
+      }
+    ]
+  }
+]
