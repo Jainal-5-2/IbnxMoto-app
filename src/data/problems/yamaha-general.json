@@ -1,0 +1,239 @@
+[
+  {
+    "id": "yamaha-general-hard-starting",
+    "title": "Hard starting: fuel, compression, ignition and battery checks",
+    "categoryId": "starting-system",
+    "motorcycleIds": [
+      "yamaha-general"
+    ],
+    "description": "Draft. A general order of checks used in Yamaha scooter manuals: fuel, compression, ignition, then battery. It is not specific to the Philippine models.",
+    "symptoms": [
+      "Engine does not start",
+      "Engine turns over slowly or quickly"
+    ],
+    "possibleCauses": [
+      "No fuel",
+      "Poor compression",
+      "Spark plug problem (fouled, wet, or wrong gap)",
+      "Weak battery or loose battery leads"
+    ],
+    "diagnosticSteps": [
+      "Check the fuel level.",
+      "Notice how the engine turns over with the electric starter: quickly, or slowly.",
+      "If it turns slowly, check the battery lead connections and charge the battery if needed.",
+      "If it turns quickly but will not start, the chart leads to compression and spark plug checks. Have a Yamaha dealer perform these."
+    ],
+    "solutions": [
+      "Refuel or recharge the battery where that is the cause.",
+      "Otherwise have a Yamaha dealer check the vehicle."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Motorcycle battery charger"
+    ],
+    "warnings": [
+      "Draft content from other Yamaha models. Verify against your own owner's manual.",
+      "Spark plug and compression checks should be done by a mechanic unless you have the skills and tools.",
+      "Stop and seek a mechanic if you are unsure."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "yamaha",
+      "won't start",
+      "mio",
+      "hard start"
+    ],
+    "sourceIds": [
+      "src-yamaha-chart"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "yamaha-general-cvt-vibration",
+    "title": "CVT shudder or vibration when accelerating from a stop",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "yamaha-general"
+    ],
+    "description": "The scooter vibrates or shudders noticeably when taking off from a standstill.",
+    "symptoms": [
+      "Shuddering or jerking at low speed takeoff",
+      "Squealing or slipping feeling from the transmission side"
+    ],
+    "possibleCauses": [
+      "Dust and glaze buildup on the clutch shoes and clutch bell",
+      "Worn V-belt or flat-spotted roller weights",
+      "Weak clutch springs"
+    ],
+    "diagnosticSteps": [
+      "Note if the vibration only happens from a dead stop and smooths out at higher speeds.",
+      "Check when the CVT was last cleaned and inspected."
+    ],
+    "solutions": [
+      "Have a mechanic or Yamaha dealer open the CVT cover, clean out dust, and inspect the clutch shoes, bell, rollers, and V-belt.",
+      "Replace any worn CVT consumables."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT cover tools / impact wrench (best done by a mechanic)"
+    ],
+    "warnings": [
+      "Do not apply grease or oil to the clutch shoes, clutch bell, or V-belt.",
+      "Wear a dust mask when cleaning CVT dust."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "cvt",
+      "dragging",
+      "vibration",
+      "shudder",
+      "clutch",
+      "yamaha"
+    ],
+    "sourceIds": [
+      "src-yamaha-chart"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "yamaha-general-check-engine-light",
+    "title": "Engine trouble warning light (MIL) stays on or flashes",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "yamaha-general"
+    ],
+    "description": "The engine warning light on the instrument panel stays lit or blinks while riding.",
+    "symptoms": [
+      "Engine warning light on or blinking",
+      "Possible loss of power or rough running",
+      "Error code may appear on digital meters"
+    ],
+    "possibleCauses": [
+      "A sensor or actuator fault in the fuel-injection system",
+      "Loose or corroded wiring connector",
+      "Low battery voltage triggering a fault code"
+    ],
+    "diagnosticSteps": [
+      "Note any error code number shown on the LCD display.",
+      "Check if the battery terminals are clean and tight."
+    ],
+    "solutions": [
+      "Have a Yamaha dealer read the fault code with a diagnostic tool and repair the affected circuit."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Yamaha diagnostic tool"
+    ],
+    "warnings": [
+      "Do not ignore a blinking or steady warning light; ride gently to a service center."
+    ],
+    "relatedProblemIds": [
+      "yamaha-general-hard-starting"
+    ],
+    "keywords": [
+      "check engine",
+      "mil",
+      "error code",
+      "fi",
+      "yamaha"
+    ],
+    "sourceIds": [
+      "src-yamaha-chart"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "yamaha-general-brake-lever-spongy",
+    "title": "Soft or spongy front brake lever",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "yamaha-general"
+    ],
+    "description": "The front brake lever pulls closer to the handlebar than normal and feels soft.",
+    "symptoms": [
+      "Spongy brake lever feel",
+      "Reduced front braking power"
+    ],
+    "possibleCauses": [
+      "Air trapped in the brake fluid line",
+      "Worn front brake pads",
+      "Old or contaminated brake fluid"
+    ],
+    "diagnosticSteps": [
+      "Check the front brake pad thickness.",
+      "Inspect the brake fluid level in the master cylinder window.",
+      "Check around the caliper and hose fittings for fluid leaks."
+    ],
+    "solutions": [
+      "Replace worn brake pads.",
+      "Have a Yamaha dealer bleed the hydraulic brake system and replace old brake fluid."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Brake fluid (DOT 3 or DOT 4 per manual)",
+      "Bleeder wrench (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not ride if the brake lever pulls all the way to the grip.",
+      "Brake fluid damages paint and plastics."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "brakes",
+      "spongy",
+      "front brake",
+      "brake fluid",
+      "yamaha"
+    ],
+    "sourceIds": [
+      "src-yamaha-chart"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "yamaha-general-tire-wear-pressure",
+    "title": "Uneven tire wear or heavy steering",
+    "categoryId": "tires-wheels",
+    "motorcycleIds": [
+      "yamaha-general"
+    ],
+    "description": "The scooter feels heavy to steer, wanders in corners, or the tires show uneven tread wear.",
+    "symptoms": [
+      "Heavy or sluggish steering",
+      "Center or edges of the tire wearing faster than normal"
+    ],
+    "possibleCauses": [
+      "Under-inflated or over-inflated tires",
+      "Bent rim from hitting potholes",
+      "Worn steering head bearings"
+    ],
+    "diagnosticSteps": [
+      "Check cold tire pressure with a gauge against the label on the scooter.",
+      "Inspect both tires for nails, bulges, or flat spots."
+    ],
+    "solutions": [
+      "Inflate tires to the recommended pressure when cold.",
+      "Replace worn or damaged tires and have a mechanic check steering bearings if handling remains poor."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tire pressure gauge",
+      "Air pump"
+    ],
+    "warnings": [
+      "Riding on severely under-inflated tires can cause a blowout or rim damage."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "tire pressure",
+      "steering",
+      "tires",
+      "wear",
+      "yamaha"
+    ],
+    "sourceIds": [
+      "src-yamaha-chart"
+    ],
+    "reviewStatus": "draft"
+  }
+]

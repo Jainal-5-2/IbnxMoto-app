@@ -1,0 +1,241 @@
+[
+  {
+    "id": "aerox-155-error-12",
+    "title": "Error 12 (Crankshaft Position Sensor / Stator socket fault)",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "description": "A well-known Aerox 155 issue where Error 12 appears on the dash and the engine refuses to start or stalls.",
+    "symptoms": [
+      "Error code 12 displayed on the meter",
+      "Check engine light on",
+      "Engine cranks but will not start, or suddenly dies while riding"
+    ],
+    "possibleCauses": [
+      "Burnt, melted, or corroded stator/CKP wiring connector socket",
+      "Loose pin inside the stator coupler",
+      "Faulty crankshaft position (CKP) sensor"
+    ],
+    "diagnosticSteps": [
+      "Turn the ignition On and check if Error 12 appears.",
+      "Inspect the stator/CKP connector near the engine/underbody for melted plastic, burn marks, or green corrosion."
+    ],
+    "solutions": [
+      "Have a qualified mechanic clean or replace the burnt socket with a heavy-duty/ceramic connector, or repair the wiring harness.",
+      "Replace the stator/CKP assembly if the sensor itself has failed."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Multimeter",
+      "Soldering/wiring tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Avoid aftermarket electrical accessories that overload the charging/stator circuit.",
+      "Poorly insulated wire repairs can cause short circuits or fire."
+    ],
+    "relatedProblemIds": [
+      "yamaha-general-check-engine-light"
+    ],
+    "keywords": [
+      "aerox 155",
+      "error 12",
+      "code 12",
+      "stator",
+      "socket",
+      "no start"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-stalling-no-error-code",
+    "title": "Engine stalls or won't start with no error code",
+    "categoryId": "starting-system",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "description": "The Aerox 155 cranks or stalls unexpectedly without showing any fault code on the display.",
+    "symptoms": [
+      "Engine cranks normally but does not fire",
+      "No error code on the LCD",
+      "Sudden stalling at idle or low speed"
+    ],
+    "possibleCauses": [
+      "Fouled or worn spark plug, or loose spark plug cap",
+      "Dirty Idle Speed Control (ISC) valve or throttle body",
+      "Weak battery or poor ground connection"
+    ],
+    "diagnosticSteps": [
+      "Check the spark plug cap to ensure it is pushed in firmly.",
+      "Check battery voltage on the meter.",
+      "Inspect the spark plug for carbon fouling."
+    ],
+    "solutions": [
+      "Replace the spark plug if fouled or worn.",
+      "Have a Yamaha mechanic clean the throttle body and ISC valve, and reset/calibrate if needed."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Spark plug wrench",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Do not force the spark plug cap off by pulling only on the wire."
+    ],
+    "relatedProblemIds": [
+      "yamaha-general-hard-starting"
+    ],
+    "keywords": [
+      "aerox 155",
+      "no error code",
+      "stalls",
+      "spark plug",
+      "isc"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-overheating-coolant",
+    "title": "High coolant temperature warning or coolant loss",
+    "categoryId": "cooling",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "description": "The coolant temperature warning indicator lights up, or the coolant reserve tank level drops repeatedly.",
+    "symptoms": [
+      "High coolant temperature warning on the dash",
+      "Coolant reserve tank level below the LOW mark",
+      "Sweet smell or wet coolant spots under the scooter"
+    ],
+    "possibleCauses": [
+      "Low coolant level or air pockets in the cooling system",
+      "Leaking radiator hose or loose clamp",
+      "Worn water pump mechanical seal",
+      "Clogged radiator fins from mud and road debris"
+    ],
+    "diagnosticSteps": [
+      "Stop the engine and let it cool completely.",
+      "Check the coolant level in the reserve tank.",
+      "Inspect the radiator hoses, water pump weep hole, and radiator core for leaks or mud blockage."
+    ],
+    "solutions": [
+      "Top up the reserve tank with recommended premixed coolant.",
+      "Gently rinse mud off the radiator fins with low-pressure water.",
+      "Have a mechanic pressure-test the system and replace leaking hoses or water pump seals."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Premixed motorcycle coolant",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Never open the radiator cap while the engine is hot.",
+      "Do not use high-pressure washers directly on radiator fins, as it bends them."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "aerox 155",
+      "overheat",
+      "coolant",
+      "radiator",
+      "water pump"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-cvt-vibration",
+    "title": "CVT shudder or dragging at low speed",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "description": "The Aerox 155 vibrates or shudders when accelerating from a standstill.",
+    "symptoms": [
+      "Vibration felt through the footboard on takeoff",
+      "Squealing noise from the CVT cover"
+    ],
+    "possibleCauses": [
+      "Dust buildup on the clutch shoes and clutch bell",
+      "Worn V-belt or roller weights"
+    ],
+    "diagnosticSteps": [
+      "Note if the shudder happens only on initial acceleration.",
+      "Check your maintenance log for the last CVT service."
+    ],
+    "solutions": [
+      "Have a mechanic clean the CVT, inspect the clutch lining, bell, and belt, and replace worn parts."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT service tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not grease the clutch pads or V-belt."
+    ],
+    "relatedProblemIds": [
+      "yamaha-general-cvt-vibration"
+    ],
+    "keywords": [
+      "aerox 155",
+      "cvt",
+      "dragging",
+      "vibration",
+      "clutch"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "aerox-155-rear-suspension-bottoming",
+    "title": "Rear suspension feels too soft or bottoms out",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "yamaha-aerox-155"
+    ],
+    "description": "The rear shocks feel bouncy or hit the bump stops over potholes, especially with a passenger.",
+    "symptoms": [
+      "Harsh clunking over speed bumps or potholes",
+      "Unstable rear end in corners"
+    ],
+    "possibleCauses": [
+      "Preload too soft for rider/passenger weight",
+      "Leaking or worn-out rear shock absorbers"
+    ],
+    "diagnosticSteps": [
+      "Inspect both rear shock absorbers for oil leaks on the shaft.",
+      "Check if the shocks rebound smoothly when pressed down."
+    ],
+    "solutions": [
+      "Adjust rear shock preload if adjustable, or replace leaking/worn shock absorbers."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Shock spanner wrench (if adjustable)"
+    ],
+    "warnings": [
+      "Riding with blown rear shocks reduces stability and braking control."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "aerox 155",
+      "suspension",
+      "rear shock",
+      "bottoming out"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

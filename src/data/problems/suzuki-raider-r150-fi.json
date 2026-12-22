@@ -1,0 +1,234 @@
+[
+  {
+    "id": "raider-r150-fi-sputtering-hesitation",
+    "title": "Engine sputters or hesitates under throttle",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "description": "The Raider R150 Fi stumbles, shakes, or sputters when opening the throttle, especially at low to mid RPM.",
+    "symptoms": [
+      "Engine sputters or hesitates when accelerating",
+      "Rough throttle response",
+      "May improve slightly when pulling the clutch"
+    ],
+    "possibleCauses": [
+      "Dirty fuel injector or throttle body",
+      "Clogged fuel pump filter",
+      "Fouled spark plug or weak ignition coil",
+      "Faulty TPS or O2 sensor"
+    ],
+    "diagnosticSteps": [
+      "Check if the FI warning light is on.",
+      "Inspect the spark plug condition.",
+      "Check if the air filter is clogged."
+    ],
+    "solutions": [
+      "Replace a worn or fouled spark plug and clean/replace the air filter.",
+      "Have a Suzuki mechanic clean the throttle body/injector and test fuel pump pressure."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Spark plug wrench",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Do not adjust throttle body stop screws without proper diagnostic equipment."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "raider r150 fi",
+      "sputter",
+      "hesitation",
+      "throttle body",
+      "fuel pump"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-no-display-fuse",
+    "title": "No dashboard display or power when turning key On",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "description": "Turning the ignition key On produces no LCD display, no indicator lights, and no starter response.",
+    "symptoms": [
+      "Blank digital instrument cluster",
+      "No fuel pump priming sound",
+      "Horn and lights do not work"
+    ],
+    "possibleCauses": [
+      "Blown main fuse",
+      "Dead or disconnected battery",
+      "Loose battery terminal or ground wire"
+    ],
+    "diagnosticSteps": [
+      "Check the battery terminals for tightness and corrosion.",
+      "Inspect the main fuse and sub-fuses near the battery."
+    ],
+    "solutions": [
+      "Clean and tighten battery terminals.",
+      "Replace any blown fuse with one of the exact same amperage rating.",
+      "Charge or replace a dead battery."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Phillips screwdriver",
+      "Spare fuses"
+    ],
+    "warnings": [
+      "Never use a higher-amp fuse or bypass a fuse with wire."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "raider r150 fi",
+      "no display",
+      "fuse",
+      "dead battery"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-head-exhaust-bolts",
+    "title": "Loose or snapping cylinder head / exhaust bolts",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "description": "Exhaust or cylinder head bolts can corrode, loosen, or snap if not checked during maintenance.",
+    "symptoms": [
+      "Loud exhaust ticking or leak near the cylinder head",
+      "Visible loose or missing exhaust flange bolts"
+    ],
+    "possibleCauses": [
+      "Heat cycling and vibration loosening bolts",
+      "Rust/corrosion seizing bolts in the cylinder head",
+      "Overtightening during previous service"
+    ],
+    "diagnosticSteps": [
+      "When the engine is completely cold, visually inspect the exhaust header bolts.",
+      "Listen for exhaust leaks near the head when starting."
+    ],
+    "solutions": [
+      "Have a mechanic apply penetrating oil and carefully extract any seized or broken bolts.",
+      "Torque new bolts to Suzuki's specification using anti-seize where appropriate."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Torque wrench",
+      "Penetrating oil (mechanic recommended for broken bolts)"
+    ],
+    "warnings": [
+      "Never force a seized bolt on a hot cylinder head; it will snap."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "raider r150 fi",
+      "exhaust bolt",
+      "cylinder head",
+      "exhaust leak"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-chain-noise-tension",
+    "title": "Noisy drive chain or uneven chain tension",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "description": "The drive chain makes a loud rattling sound or alternates between tight and loose spots.",
+    "symptoms": [
+      "Clattering chain noise while riding",
+      "Chain slack varies as you rotate the rear wheel"
+    ],
+    "possibleCauses": [
+      "Dry or unlubricated chain",
+      "Unevenly stretched chain",
+      "Worn front or rear sprockets"
+    ],
+    "diagnosticSteps": [
+      "Spin the rear wheel on a stand and check chain slack at several points.",
+      "Inspect sprocket teeth for hooking or wear."
+    ],
+    "solutions": [
+      "Clean and lubricate the chain regularly.",
+      "Adjust chain slack to spec, or replace the chain and sprockets as a complete set if unevenly stretched."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Wrenches",
+      "Chain lube",
+      "Ruler"
+    ],
+    "warnings": [
+      "Never adjust or lube the chain with the engine running."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "raider r150 fi",
+      "chain",
+      "noisy chain",
+      "sprocket"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "raider-r150-fi-engine-ticking-cam-chain",
+    "title": "Engine ticking or rattling noise (cam chain / valve clearance)",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "suzuki-raider-r150-fi"
+    ],
+    "description": "A noticeable metallic ticking or rattling sound from the top end of the DOHC engine.",
+    "symptoms": [
+      "Rattling or ticking noise from the cylinder head area",
+      "Noise changes with engine RPM"
+    ],
+    "possibleCauses": [
+      "Loose or failing cam chain tensioner",
+      "Out-of-spec valve clearance",
+      "Low engine oil level or overdue oil change"
+    ],
+    "diagnosticSteps": [
+      "Check the engine oil level through the sight glass with the bike upright.",
+      "Note whether the sound is a light valve tick or a louder cam chain rattle."
+    ],
+    "solutions": [
+      "Top up or change the engine oil if low or overdue.",
+      "Have a Suzuki mechanic inspect the cam chain tensioner and check valve clearances."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Mechanic service"
+    ],
+    "warnings": [
+      "Do not ignore loud cam chain rattle, as it can lead to jumped timing."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "raider r150 fi",
+      "lagitik",
+      "ticking",
+      "cam chain",
+      "valve clearance"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

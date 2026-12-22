@@ -1,0 +1,209 @@
+[
+  {
+    "id": "skydrive-sport-cvt-shudder",
+    "title": "CVT shudder or vibration on takeoff",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "suzuki-skydrive-sport"
+    ],
+    "description": "The Skydrive Sport shudders when accelerating from a stop.",
+    "symptoms": [
+      "Low-speed vibration",
+      "Sluggish takeoff"
+    ],
+    "possibleCauses": [
+      "Clutch dust buildup",
+      "Worn roller weights or V-belt"
+    ],
+    "diagnosticSteps": [
+      "Inspect CVT housing for dust and wear."
+    ],
+    "solutions": [
+      "Clean CVT assembly and replace worn parts."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not grease clutch shoes or belt."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "skydrive sport",
+      "cvt",
+      "shudder",
+      "vibration"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "skydrive-sport-stalling-idle",
+    "title": "Engine stalls at idle or hesitates",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "suzuki-skydrive-sport"
+    ],
+    "description": "The engine stalls at stops or sputters on acceleration.",
+    "symptoms": [
+      "Stalls at idle",
+      "Sputtering throttle"
+    ],
+    "possibleCauses": [
+      "Dirty throttle body",
+      "Clogged air filter",
+      "Fouled spark plug"
+    ],
+    "diagnosticSteps": [
+      "Inspect air filter and spark plug."
+    ],
+    "solutions": [
+      "Replace spark plug/air filter and clean throttle body."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Spark plug wrench"
+    ],
+    "warnings": [
+      "Let engine cool before removing spark plug."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "skydrive sport",
+      "stalling",
+      "idle",
+      "throttle body"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "skydrive-sport-battery-no-start",
+    "title": "Weak battery or electric starter not cranking",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "suzuki-skydrive-sport"
+    ],
+    "description": "Starter cranks slowly or fails to turn the engine.",
+    "symptoms": [
+      "Slow cranking",
+      "Dim display"
+    ],
+    "possibleCauses": [
+      "Discharged battery",
+      "Loose terminals"
+    ],
+    "diagnosticSteps": [
+      "Check battery voltage and terminals."
+    ],
+    "solutions": [
+      "Recharge or replace battery."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Do not jump-start from a car battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "skydrive sport",
+      "battery",
+      "no start"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "skydrive-sport-brake-squeak",
+    "title": "Brake squeaking or spongy front lever",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "suzuki-skydrive-sport"
+    ],
+    "description": "Brakes squeak or front brake lever feels soft.",
+    "symptoms": [
+      "Squeaking noise",
+      "Soft front lever"
+    ],
+    "possibleCauses": [
+      "Worn pads/shoes",
+      "Old brake fluid"
+    ],
+    "diagnosticSteps": [
+      "Check pad/shoe thickness and fluid level."
+    ],
+    "solutions": [
+      "Replace worn pads/shoes and bleed front brake."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Wrench",
+      "Bleed hose"
+    ],
+    "warnings": [
+      "Brake fluid damages paint."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "skydrive sport",
+      "brakes",
+      "squeak",
+      "spongy"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "skydrive-sport-suspension-stiff",
+    "title": "Stiff rear suspension over bumps",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "suzuki-skydrive-sport"
+    ],
+    "description": "The rear end feels harsh over potholes and speed bumps.",
+    "symptoms": [
+      "Harsh jolts over bumps"
+    ],
+    "possibleCauses": [
+      "Overinflated tires",
+      "Worn rear shock"
+    ],
+    "diagnosticSteps": [
+      "Check cold tire pressures."
+    ],
+    "solutions": [
+      "Set tire pressures to spec or replace worn shock."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tire pressure gauge"
+    ],
+    "warnings": [
+      "Do not underinflate tires."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "skydrive sport",
+      "suspension",
+      "stiff",
+      "shock"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

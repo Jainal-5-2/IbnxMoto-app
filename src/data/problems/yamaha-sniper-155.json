@@ -1,0 +1,219 @@
+[
+  {
+    "id": "sniper-155-chain-slack",
+    "title": "Noisy or loose drive chain",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "yamaha-sniper-155"
+    ],
+    "description": "The drive chain rattles or develops uneven slack.",
+    "symptoms": [
+      "Chain slapping noise",
+      "Jerky acceleration"
+    ],
+    "possibleCauses": [
+      "Dry chain",
+      "Normal stretch",
+      "Worn sprockets"
+    ],
+    "diagnosticSteps": [
+      "Check chain slack at multiple points.",
+      "Inspect sprockets."
+    ],
+    "solutions": [
+      "Clean, lube, and adjust chain, or replace chain/sprockets as a set."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Wrenches",
+      "Chain lube",
+      "Ruler"
+    ],
+    "warnings": [
+      "Never lube chain with engine running."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "sniper 155",
+      "chain",
+      "slack",
+      "sprocket"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "sniper-155-clutch-slip",
+    "title": "Clutch slipping or hard gear shifting",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "yamaha-sniper-155"
+    ],
+    "description": "Clutch slips under hard acceleration or shifting feels stiff.",
+    "symptoms": [
+      "RPMs flare without acceleration",
+      "Clunky gear changes"
+    ],
+    "possibleCauses": [
+      "Incorrect clutch lever freeplay",
+      "Worn clutch plates",
+      "Old oil"
+    ],
+    "diagnosticSteps": [
+      "Check clutch lever freeplay.",
+      "Check engine oil condition."
+    ],
+    "solutions": [
+      "Adjust clutch cable freeplay or replace worn clutch plates."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Wrenches"
+    ],
+    "warnings": [
+      "Use JASO MA/MA2 motorcycle oil."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "sniper 155",
+      "clutch",
+      "slipping",
+      "shifting"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "sniper-155-coolant-overheat",
+    "title": "High coolant temperature warning",
+    "categoryId": "cooling",
+    "motorcycleIds": [
+      "yamaha-sniper-155"
+    ],
+    "description": "Engine runs hot or coolant warning indicator lights up.",
+    "symptoms": [
+      "Temperature warning on dash",
+      "Low coolant level"
+    ],
+    "possibleCauses": [
+      "Low coolant",
+      "Clogged radiator fins",
+      "Leaking hose"
+    ],
+    "diagnosticSteps": [
+      "Let engine cool and check reserve tank.",
+      "Inspect radiator fins."
+    ],
+    "solutions": [
+      "Top up coolant and clean radiator fins gently."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Coolant",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Never open radiator cap while hot."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "sniper 155",
+      "coolant",
+      "overheat",
+      "radiator"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "sniper-155-stalling-idle",
+    "title": "Engine stalls at idle or hesitates",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "yamaha-sniper-155"
+    ],
+    "description": "The Sniper 155 stalls when pulling the clutch or hesitates on throttle.",
+    "symptoms": [
+      "Stalls at stops",
+      "Hesitation on acceleration"
+    ],
+    "possibleCauses": [
+      "Dirty throttle body/injector",
+      "Fouled spark plug",
+      "Clogged air filter"
+    ],
+    "diagnosticSteps": [
+      "Inspect spark plug and air filter."
+    ],
+    "solutions": [
+      "Replace spark plug/air filter and have mechanic clean throttle body."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Spark plug wrench",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Pull over safely if engine stalls in traffic."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "sniper 155",
+      "stalling",
+      "idle",
+      "throttle body"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "sniper-155-battery-no-start",
+    "title": "Weak battery or starter not cranking",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "yamaha-sniper-155"
+    ],
+    "description": "The electric starter cranks slowly or clicks.",
+    "symptoms": [
+      "Slow cranking",
+      "Clicking sound when pressing start"
+    ],
+    "possibleCauses": [
+      "Discharged GTZ5S battery",
+      "Loose battery terminals"
+    ],
+    "diagnosticSteps": [
+      "Check battery voltage and terminal tightness."
+    ],
+    "solutions": [
+      "Recharge or replace battery and tighten terminals."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Do not jump-start from a car battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "sniper 155",
+      "battery",
+      "no start",
+      "starter"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

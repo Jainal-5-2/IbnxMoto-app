@@ -1,0 +1,216 @@
+[
+  {
+    "id": "tmx125-alpha-carburetor-flooding",
+    "title": "Carburetor flooding or rough running",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "honda-tmx125-alpha"
+    ],
+    "description": "Fuel drips from the carburetor overflow or the engine sputters.",
+    "symptoms": [
+      "Petrol dripping from overflow hose",
+      "Sputtering or stalling"
+    ],
+    "possibleCauses": [
+      "Dirt in float needle valve",
+      "Clogged jets",
+      "Water in fuel"
+    ],
+    "diagnosticSteps": [
+      "Turn fuel petcock OFF when parked.",
+      "Drain float bowl to check for dirt/water."
+    ],
+    "solutions": [
+      "Clean the carburetor, float needle, and jets."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Drain container"
+    ],
+    "warnings": [
+      "Petrol is highly flammable; work outdoors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "tmx125",
+      "carburetor",
+      "overflow",
+      "sputter"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "tmx125-alpha-valve-ticking",
+    "title": "OHV pushrod/valve ticking noise",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "honda-tmx125-alpha"
+    ],
+    "description": "A metallic ticking sound comes from the top end of the OHV engine.",
+    "symptoms": [
+      "Rhythmic ticking from cylinder head",
+      "Slight power loss"
+    ],
+    "possibleCauses": [
+      "Loose valve clearance",
+      "Low engine oil"
+    ],
+    "diagnosticSteps": [
+      "Check engine oil level.",
+      "Listen at idle when warm."
+    ],
+    "solutions": [
+      "Top up oil if low and have a mechanic adjust valve clearances."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Feeler gauge",
+      "Wrenches (mechanic recommended)"
+    ],
+    "warnings": [
+      "Adjust valves only when the engine is completely cold."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "tmx125",
+      "valve",
+      "ticking",
+      "ohv"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "tmx125-alpha-clutch-slip",
+    "title": "Clutch slipping under heavy load",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "honda-tmx125-alpha"
+    ],
+    "description": "Engine revs up without pulling strongly, especially with a sidecar or passenger.",
+    "symptoms": [
+      "Engine revs high without acceleration",
+      "Burnt clutch smell"
+    ],
+    "possibleCauses": [
+      "Worn clutch plates",
+      "Insufficient clutch cable freeplay"
+    ],
+    "diagnosticSteps": [
+      "Check clutch lever freeplay.",
+      "Test under load."
+    ],
+    "solutions": [
+      "Adjust clutch cable freeplay or replace worn clutch plates."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Open-end wrenches"
+    ],
+    "warnings": [
+      "Riding with a slipping clutch quickly ruins the pressure plates."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "tmx125",
+      "clutch",
+      "slipping",
+      "tricycle"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "tmx125-alpha-hard-cold-start",
+    "title": "Hard starting when cold",
+    "categoryId": "starting-system",
+    "motorcycleIds": [
+      "honda-tmx125-alpha"
+    ],
+    "description": "The engine is difficult to start in the morning.",
+    "symptoms": [
+      "Needs multiple kicks or long cranking",
+      "Stalls before warming up"
+    ],
+    "possibleCauses": [
+      "Choke not used",
+      "Fouled spark plug",
+      "Weak battery"
+    ],
+    "diagnosticSteps": [
+      "Check choke lever position.",
+      "Inspect spark plug."
+    ],
+    "solutions": [
+      "Use choke when cold, replace fouled spark plug, or charge battery."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Spark plug wrench"
+    ],
+    "warnings": [
+      "Turn choke off once the engine warms up."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "tmx125",
+      "cold start",
+      "choke",
+      "spark plug"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "tmx125-alpha-drum-brake-weak",
+    "title": "Weak front or rear drum brakes",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "honda-tmx125-alpha"
+    ],
+    "description": "Stopping distance increases or brakes squeak.",
+    "symptoms": [
+      "Long brake lever/pedal travel",
+      "Squeaking when braking"
+    ],
+    "possibleCauses": [
+      "Worn brake shoes",
+      "Out-of-adjustment brake rods"
+    ],
+    "diagnosticSteps": [
+      "Check wear indicators on brake hubs.",
+      "Check lever/pedal freeplay."
+    ],
+    "solutions": [
+      "Adjust brake freeplay or replace worn brake shoes."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Open-end wrench"
+    ],
+    "warnings": [
+      "Do not ride with worn-out brake shoes."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "tmx125",
+      "drum brake",
+      "weak brakes",
+      "squeak"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

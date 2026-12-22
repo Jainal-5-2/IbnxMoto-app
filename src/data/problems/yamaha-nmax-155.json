@@ -1,0 +1,214 @@
+[
+  {
+    "id": "nmax-155-error-12",
+    "title": "Error 12 (Crankshaft Position Sensor / Stator socket fault)",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "yamaha-nmax-155"
+    ],
+    "description": "Error 12 appears on the dash and the engine will not start.",
+    "symptoms": [
+      "Error 12 on display",
+      "Engine cranks but does not start"
+    ],
+    "possibleCauses": [
+      "Burnt or corroded stator/CKP connector",
+      "Faulty CKP sensor"
+    ],
+    "diagnosticSteps": [
+      "Inspect stator/CKP connector for melted plastic or corrosion."
+    ],
+    "solutions": [
+      "Have a mechanic replace the burnt connector or stator/CKP assembly."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Multimeter (mechanic recommended)"
+    ],
+    "warnings": [
+      "Avoid overloading the electrical system with high-draw accessories."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "nmax 155",
+      "error 12",
+      "stator",
+      "no start"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "nmax-155-cvt-vibration",
+    "title": "CVT shudder or vibration on takeoff",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "yamaha-nmax-155"
+    ],
+    "description": "The NMAX 155 shudders when accelerating from a stop.",
+    "symptoms": [
+      "Low-speed vibration",
+      "Squealing from CVT cover"
+    ],
+    "possibleCauses": [
+      "Clutch dust and glazing",
+      "Worn V-belt or roller weights"
+    ],
+    "diagnosticSteps": [
+      "Check CVT service history and inspect clutch/belt."
+    ],
+    "solutions": [
+      "Clean CVT assembly and replace worn rollers or belt."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not grease clutch pads or belt."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "nmax 155",
+      "cvt",
+      "vibration",
+      "shudder"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "nmax-155-coolant-overheat",
+    "title": "High coolant temperature warning or coolant loss",
+    "categoryId": "cooling",
+    "motorcycleIds": [
+      "yamaha-nmax-155"
+    ],
+    "description": "The coolant warning light turns on or reserve tank level drops.",
+    "symptoms": [
+      "High temperature warning",
+      "Low coolant in reserve tank"
+    ],
+    "possibleCauses": [
+      "Low coolant",
+      "Leaking hose/water pump seal",
+      "Clogged radiator"
+    ],
+    "diagnosticSteps": [
+      "Let engine cool and check reserve tank.",
+      "Inspect radiator and hoses."
+    ],
+    "solutions": [
+      "Top up coolant, clean radiator fins, or repair leaks."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Coolant"
+    ],
+    "warnings": [
+      "Never open radiator cap while hot."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "nmax 155",
+      "coolant",
+      "overheat",
+      "radiator"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "nmax-155-brake-spongy",
+    "title": "Spongy brake lever or ABS warning light",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "yamaha-nmax-155"
+    ],
+    "description": "Brake lever feels soft or ABS light stays on.",
+    "symptoms": [
+      "Soft brake lever",
+      "ABS indicator lit"
+    ],
+    "possibleCauses": [
+      "Worn brake pads",
+      "Air in brake lines",
+      "Dirty ABS wheel speed sensor"
+    ],
+    "diagnosticSteps": [
+      "Check brake pads and fluid level.",
+      "Inspect ABS sensor ring."
+    ],
+    "solutions": [
+      "Replace worn pads, bleed brakes, or clean ABS sensor."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Bleed hose",
+      "Wrench"
+    ],
+    "warnings": [
+      "Brake fluid damages paint and plastics."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "nmax 155",
+      "brakes",
+      "spongy",
+      "abs"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "nmax-155-rear-shock-stiff",
+    "title": "Stiff rear suspension over bumps",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "yamaha-nmax-155"
+    ],
+    "description": "The rear shocks feel harsh on rough pavement.",
+    "symptoms": [
+      "Hard jolts over potholes",
+      "Unsettled rear end"
+    ],
+    "possibleCauses": [
+      "Overinflated tires",
+      "Worn rear shocks"
+    ],
+    "diagnosticSteps": [
+      "Check tire pressures.",
+      "Inspect shocks for oil leaks."
+    ],
+    "solutions": [
+      "Set tire pressures to spec or replace worn shocks."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tire pressure gauge"
+    ],
+    "warnings": [
+      "Do not underinflate tires."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "nmax 155",
+      "suspension",
+      "stiff",
+      "rear shock"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

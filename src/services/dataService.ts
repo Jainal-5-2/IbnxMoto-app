@@ -9,7 +9,7 @@ import {
 const brandsRaw: Brand[] = require('../data/brands.json');
 const categoriesRaw: Category[] = require('../data/problem-categories.json');
 const motorcyclesRaw: Motorcycle[] = require('../data/motorcycles.json');
-const problemsRaw: Problem[] = require('../data/problems.json');
+const problemsRaw: Problem[] = require('../data/problems');
 const flowsRaw: DiagnosisFlow[] = require('../data/diagnosis-flows.json');
 const maintenanceRaw: MaintenanceTopic[] = require('../data/maintenance.json');
 const sourcesRaw: Source[] = require('../data/sources.json');

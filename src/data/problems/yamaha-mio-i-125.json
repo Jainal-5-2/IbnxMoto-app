@@ -1,0 +1,250 @@
+[
+  {
+    "id": "mio-i-125-cvt-dragging",
+    "title": "CVT dragging and heavy vibration on takeoff",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "description": "A very common Mio i 125 issue where the scooter shudders or vibrates strongly when accelerating from a stop.",
+    "symptoms": [
+      "Strong vibration from the rear/left side when starting from a stop",
+      "Jerky low-speed acceleration",
+      "Squeaking or grinding from the CVT housing"
+    ],
+    "possibleCauses": [
+      "Dust and carbon buildup on the clutch lining and clutch bell",
+      "Glazed clutch shoes",
+      "Worn or flat-spotted flyballs (roller weights) or V-belt"
+    ],
+    "diagnosticSteps": [
+      "Check if the vibration happens only between 0 and 20 km/h and disappears at cruising speed.",
+      "Check the odometer to see if it has been over 4,000–5,000 km since the last CVT cleaning."
+    ],
+    "solutions": [
+      "Have a mechanic clean the CVT assembly, lightly scuff glazed clutch shoes, and clean the clutch bell.",
+      "Replace worn roller weights, slider pieces, or V-belt if needed."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT socket/impact tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Never lubricate the clutch shoes, clutch bell, or belt.",
+      "Avoid breathing in CVT brake/clutch dust."
+    ],
+    "relatedProblemIds": [
+      "yamaha-general-cvt-vibration"
+    ],
+    "keywords": [
+      "mio i 125",
+      "m3",
+      "dragging",
+      "pangilid",
+      "cvt",
+      "vibration"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-misfire-stalling",
+    "title": "Engine misfires, loses power, or stalls while riding",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "description": "The Mio i 125 sputters, loses throttle response, or suddenly stalls on the road.",
+    "symptoms": [
+      "Engine hesitates or sputters when twisting the throttle",
+      "Sudden loss of power or stalling",
+      "Hard to restart after stalling"
+    ],
+    "possibleCauses": [
+      "Clogged fuel filter or weak fuel pump",
+      "Dirty fuel injector or throttle body",
+      "Worn or fouled spark plug",
+      "Loose battery or ignition coil wiring"
+    ],
+    "diagnosticSteps": [
+      "Listen for the fuel pump priming whine when turning the key On.",
+      "Check the spark plug condition and gap.",
+      "Check battery terminal tightness."
+    ],
+    "solutions": [
+      "Replace a worn spark plug.",
+      "Have a mechanic clean the throttle body and injector, and inspect the fuel filter/pump assembly."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Spark plug wrench",
+      "Phillips screwdriver"
+    ],
+    "warnings": [
+      "Pull over safely if the engine stalls in traffic.",
+      "Fuel system parts are pressurized; let a mechanic handle fuel pump or injector removal."
+    ],
+    "relatedProblemIds": [
+      "yamaha-general-hard-starting"
+    ],
+    "keywords": [
+      "mio i 125",
+      "misfire",
+      "stalling",
+      "fuel pump",
+      "injector",
+      "palyado"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-oil-leak-pulley",
+    "title": "Oil leak on the pulley / CVT side",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "description": "Engine oil or gear oil leaks into the CVT compartment, causing oil stains under the transmission cover and belt slippage.",
+    "symptoms": [
+      "Oil dripping from the bottom of the CVT cover",
+      "Engine oil level dropping between changes",
+      "Slipping or sluggish acceleration"
+    ],
+    "possibleCauses": [
+      "Worn crankshaft oil seal on the pulley side",
+      "Worn transmission input shaft oil seal",
+      "Overfilled engine or gear oil"
+    ],
+    "diagnosticSteps": [
+      "Check the engine oil dipstick level.",
+      "Look for fresh oil residue around the CVT cover drain hole."
+    ],
+    "solutions": [
+      "Have a mechanic open the CVT cover, identify which seal is leaking, and replace the crankshaft or gearbox oil seal.",
+      "Clean any oil off the V-belt and pulleys (replace the belt if soaked in oil)."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "CVT tools",
+      "Oil seal puller (mechanic recommended)"
+    ],
+    "warnings": [
+      "Riding with low engine oil can cause severe engine damage.",
+      "Oil on the V-belt will cause it to slip and wear out rapidly."
+    ],
+    "relatedProblemIds": [
+      "mio-i-125-cvt-dragging"
+    ],
+    "keywords": [
+      "mio i 125",
+      "oil leak",
+      "pulley",
+      "oil seal",
+      "cvt"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-fuel-gauge-inaccurate",
+    "title": "Fuel gauge reads empty or fluctuates inaccurately",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "description": "The fuel gauge suddenly drops to empty, stays stuck, or gives erratic readings even when the tank has petrol.",
+    "symptoms": [
+      "Fuel needle/bars drop to empty unexpectedly",
+      "Gauge does not move after refueling"
+    ],
+    "possibleCauses": [
+      "Damaged or bent fuel level floater/sender inside the tank",
+      "Worn resistor contact on the fuel sender",
+      "Loose connector under the seat/tank area"
+    ],
+    "diagnosticSteps": [
+      "Visually check the fuel level in the tank.",
+      "Check if the connector to the fuel pump/sender unit is seated properly."
+    ],
+    "solutions": [
+      "Have a Yamaha mechanic inspect or replace the fuel sender/floater unit.",
+      "Be careful during fuel filter service so the floater stopper is not bent or broken."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Multimeter (for mechanic)"
+    ],
+    "warnings": [
+      "Keep sparks and flames away when inspecting near the fuel tank."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio i 125",
+      "fuel gauge",
+      "floater",
+      "fuel sender"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-i-125-front-brake-caliper-sticking",
+    "title": "Front brake caliper sticking or dragging",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "yamaha-mio-i-125"
+    ],
+    "description": "The front wheel feels hard to push or the front brake squeals continuously because the caliper pistons are dirty or sticking.",
+    "symptoms": [
+      "Front wheel drags when pushed",
+      "Continuous squealing from the front disc",
+      "Uneven brake pad wear"
+    ],
+    "possibleCauses": [
+      "Road grime and brake dust around the caliper pistons and slide pins",
+      "Worn brake pads",
+      "Dry slide pin boots"
+    ],
+    "diagnosticSteps": [
+      "Put the scooter on the center stand, lift the front wheel, and spin it by hand to feel for drag.",
+      "Inspect the brake pads for remaining thickness."
+    ],
+    "solutions": [
+      "Clean the brake caliper, pistons, and slide pins, and apply proper brake caliper grease to the slide pins.",
+      "Replace worn brake pads."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Socket/Allen wrenches",
+      "Brake cleaner",
+      "Caliper pin grease"
+    ],
+    "warnings": [
+      "Do not get grease on the brake pads or brake disc."
+    ],
+    "relatedProblemIds": [
+      "yamaha-general-brake-lever-spongy"
+    ],
+    "keywords": [
+      "mio i 125",
+      "caliper",
+      "front brake",
+      "dragging",
+      "squeal"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "mio-fazzio-cvt-shudder",
+    "title": "CVT shudder or vibration on takeoff",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "yamaha-mio-fazzio"
+    ],
+    "description": "The Mio Fazzio vibrates when accelerating from a standstill.",
+    "symptoms": [
+      "Low-speed shudder",
+      "Sluggish takeoff"
+    ],
+    "possibleCauses": [
+      "Clutch dust buildup",
+      "Worn roller weights or belt"
+    ],
+    "diagnosticSteps": [
+      "Inspect CVT housing for dust and wear."
+    ],
+    "solutions": [
+      "Clean CVT assembly and replace worn parts."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not grease clutch shoes or belt."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio fazzio",
+      "cvt",
+      "shudder",
+      "vibration"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-fazzio-hybrid-battery-drain",
+    "title": "Battery drain or Stop & Start System not working",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "yamaha-mio-fazzio"
+    ],
+    "description": "The Stop & Start System stops activating or starter cranks weakly.",
+    "symptoms": [
+      "SSS not activating",
+      "Weak cranking"
+    ],
+    "possibleCauses": [
+      "Low YTZ6V battery voltage",
+      "Short trips not recharging battery"
+    ],
+    "diagnosticSteps": [
+      "Check battery voltage with a multimeter."
+    ],
+    "solutions": [
+      "Recharge or replace the 12V battery."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Motorcycle charger"
+    ],
+    "warnings": [
+      "Do not jump-start from a car battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio fazzio",
+      "battery",
+      "hybrid",
+      "sss"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-fazzio-stalling-idle",
+    "title": "Engine stalls at idle or hesitates",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "yamaha-mio-fazzio"
+    ],
+    "description": "The engine stalls at stops or hesitates when opening the throttle.",
+    "symptoms": [
+      "Stalls at idle",
+      "Hesitation on acceleration"
+    ],
+    "possibleCauses": [
+      "Dirty throttle body",
+      "Clogged air filter",
+      "Fouled spark plug"
+    ],
+    "diagnosticSteps": [
+      "Check air filter and spark plug."
+    ],
+    "solutions": [
+      "Replace spark plug/air filter and clean throttle body."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Spark plug wrench"
+    ],
+    "warnings": [
+      "Let engine cool before removing spark plug."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio fazzio",
+      "stalling",
+      "idle",
+      "throttle body"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-fazzio-brake-squeak",
+    "title": "Brake squeaking or soft brake lever",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "yamaha-mio-fazzio"
+    ],
+    "description": "Brakes squeak or lever feels spongy.",
+    "symptoms": [
+      "Squeaking noise",
+      "Soft brake lever"
+    ],
+    "possibleCauses": [
+      "Worn pads/shoes",
+      "Old brake fluid"
+    ],
+    "diagnosticSteps": [
+      "Inspect brake pads/shoes and fluid level."
+    ],
+    "solutions": [
+      "Replace worn pads/shoes and bleed front brake."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Wrench",
+      "Bleed hose"
+    ],
+    "warnings": [
+      "Brake fluid damages paint."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio fazzio",
+      "brakes",
+      "squeak",
+      "spongy"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mio-fazzio-suspension-stiff",
+    "title": "Stiff ride over bumps",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "yamaha-mio-fazzio"
+    ],
+    "description": "The scooter feels harsh over potholes and speed bumps.",
+    "symptoms": [
+      "Harsh jolts over bumps"
+    ],
+    "possibleCauses": [
+      "Overinflated tires",
+      "Worn rear shock"
+    ],
+    "diagnosticSteps": [
+      "Check cold tire pressures."
+    ],
+    "solutions": [
+      "Set tire pressures to spec or replace worn shock."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tire pressure gauge"
+    ],
+    "warnings": [
+      "Do not underinflate tires."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "mio fazzio",
+      "suspension",
+      "stiff",
+      "shock"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

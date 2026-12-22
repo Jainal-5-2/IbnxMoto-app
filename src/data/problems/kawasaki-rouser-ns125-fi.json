@@ -1,0 +1,226 @@
+[
+  {
+    "id": "rouser-ns125-fi-stalling-no-idle",
+    "title": "Engine stalls while riding or loses idle",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "description": "The Rouser NS125 Fi stalls when pulling the clutch, coming to a stop, or while cruising.",
+    "symptoms": [
+      "Engine dies when closing the throttle",
+      "Unstable or missing idle",
+      "Hard starting"
+    ],
+    "possibleCauses": [
+      "Dirty throttle body or fuel injector",
+      "Faulty TPS (Throttle Position Sensor) or MAP sensor",
+      "Fouled spark plug",
+      "Clogged air filter"
+    ],
+    "diagnosticSteps": [
+      "Check if the check engine light is on.",
+      "Inspect the air filter and spark plug."
+    ],
+    "solutions": [
+      "Clean or replace the air filter and spark plug.",
+      "Have a mechanic clean the throttle body and check/reset the TPS and sensors."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Spark plug wrench",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Pull over safely if the engine stalls in traffic."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "rouser ns125 fi",
+      "stalling",
+      "no idle",
+      "tps",
+      "throttle body"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-oil-leak-base-gasket",
+    "title": "Engine oil leak at cylinder base or head gasket",
+    "categoryId": "engine",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "description": "Oil seepage or dripping appears around the cylinder base gasket or valve cover.",
+    "symptoms": [
+      "Oil film or drips on the engine fins/crankcase",
+      "Dust sticking to oily residue on the engine",
+      "Gradual drop in engine oil level"
+    ],
+    "possibleCauses": [
+      "Worn or damaged cylinder base gasket or O-ring",
+      "Unevenly torqued cylinder head/cover bolts"
+    ],
+    "diagnosticSteps": [
+      "Clean the engine exterior, ride briefly, and inspect where fresh oil first appears.",
+      "Check the engine oil level."
+    ],
+    "solutions": [
+      "Have a mechanic replace the leaking base gasket or valve cover gasket and torque bolts to spec."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Mechanic service"
+    ],
+    "warnings": [
+      "Keep the engine oil topped up until repaired to prevent engine damage."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "rouser ns125 fi",
+      "oil leak",
+      "base gasket",
+      "gasket"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-ignition-switch-cutout",
+    "title": "Intermittent power loss or shutoff from ignition switch / wiring",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "description": "The motorcycle suddenly loses electrical power or shuts off when turning the handlebars.",
+    "symptoms": [
+      "Meter and engine cut out when turning the handlebar",
+      "Intermittent no-power condition"
+    ],
+    "possibleCauses": [
+      "Worn or shorted ignition key barrel",
+      "Pinched or frayed wire in the steering neck harness"
+    ],
+    "diagnosticSteps": [
+      "With the bike parked and key On, gently wiggle the key and turn the handlebars left and right to see if the dash flickers."
+    ],
+    "solutions": [
+      "Have a mechanic inspect and repair the wiring harness or replace the ignition switch."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Multimeter (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not ride if the power cuts out while steering."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "rouser ns125 fi",
+      "ignition switch",
+      "wiring",
+      "cuts out"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-hard-cold-start",
+    "title": "Hard starting when engine is cold",
+    "categoryId": "starting-system",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "description": "The bike takes multiple cranking attempts to start first thing in the morning.",
+    "symptoms": [
+      "Long cranking time when cold",
+      "Starts normally once warmed up"
+    ],
+    "possibleCauses": [
+      "Weak battery",
+      "Worn spark plug",
+      "Tight valve clearances"
+    ],
+    "diagnosticSteps": [
+      "Listen to whether the starter cranks strongly or weakly.",
+      "Check the spark plug condition."
+    ],
+    "solutions": [
+      "Charge or replace a weak battery.",
+      "Replace the spark plug and have a mechanic check valve clearances if the issue persists."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Motorcycle battery charger",
+      "Spark plug wrench"
+    ],
+    "warnings": [
+      "Do not crank continuously for more than 5 seconds at a time."
+    ],
+    "relatedProblemIds": [
+      "rouser-ns125-fi-stalling-no-idle"
+    ],
+    "keywords": [
+      "rouser ns125 fi",
+      "hard start",
+      "cold start",
+      "battery"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rouser-ns125-fi-chain-slack-noise",
+    "title": "Drive chain noise or premature slack",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "kawasaki-rouser-ns125-fi"
+    ],
+    "description": "The drive chain rattles or needs frequent adjustment.",
+    "symptoms": [
+      "Chain slapping sound over bumps",
+      "Visible sag in the lower chain run"
+    ],
+    "possibleCauses": [
+      "Dry chain",
+      "Normal chain stretch",
+      "Worn sprockets"
+    ],
+    "diagnosticSteps": [
+      "Measure chain slack on the center stand.",
+      "Check for dry or rusty links."
+    ],
+    "solutions": [
+      "Clean, lubricate, and adjust the chain to the manual's specification."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Wrenches",
+      "Chain lube",
+      "Ruler"
+    ],
+    "warnings": [
+      "Never lubricate the chain while the engine is running."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "rouser ns125 fi",
+      "chain",
+      "slack",
+      "drivetrain"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

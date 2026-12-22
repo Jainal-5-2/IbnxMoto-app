@@ -1,0 +1,227 @@
+[
+  {
+    "id": "burgman-street-isc-idle-problem",
+    "title": "Unstable idle or stalling (ISC / throttle body issue)",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "description": "The Burgman Street idles erratically, revs too high, or stalls at stops.",
+    "symptoms": [
+      "Engine stalls when coming to a stop",
+      "Fluctuating or high idle speed",
+      "Hard starting when warm or cold"
+    ],
+    "possibleCauses": [
+      "Carbon buildup in the Idle Speed Control (ISC) valve or throttle body",
+      "Dirty air filter",
+      "Sensor calibration drift"
+    ],
+    "diagnosticSteps": [
+      "Check the air filter for heavy dust.",
+      "Note if the idle stabilizes after warming up or stays erratic."
+    ],
+    "solutions": [
+      "Clean or replace the air filter.",
+      "Have a Suzuki mechanic clean the throttle body and ISC valve, and perform an ISC reset."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Throttle body cleaner (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not spray cleaner directly into sensors without proper disassembly."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "burgman street",
+      "isc",
+      "idle",
+      "stalling",
+      "throttle body"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-hard-suspension-bottoming",
+    "title": "Stiff ride or bottoming out over humps",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "description": "The scooter feels stiff when riding solo, or the bottom/center stand scrapes over speed humps.",
+    "symptoms": [
+      "Harsh jolt over sharp bumps",
+      "Underbody or center stand scraping on tall humps",
+      "Wobble or wallowing with a heavy passenger"
+    ],
+    "possibleCauses": [
+      "Stock suspension damping characteristics and ground clearance",
+      "Under-inflated tires",
+      "Worn rear shock absorber"
+    ],
+    "diagnosticSteps": [
+      "Check front and rear tire pressures.",
+      "Inspect the rear shock for oil leaks."
+    ],
+    "solutions": [
+      "Maintain correct tire pressures.",
+      "Slow down and cross tall speed humps at a slight angle if needed; replace worn shocks."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tire pressure gauge"
+    ],
+    "warnings": [
+      "Avoid overloading the scooter beyond its rated weight capacity."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "burgman street",
+      "suspension",
+      "humps",
+      "scraping",
+      "stiff"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-exhaust-bolt-rattle",
+    "title": "Loose silencer/exhaust bolts or rattling heat shield",
+    "categoryId": "other",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "description": "A metallic rattle comes from the exhaust muffler or heat shield due to loose bolts or worn rubber grommets.",
+    "symptoms": [
+      "Rattling or buzzing noise from the right rear side",
+      "Loose exhaust cover or silencer"
+    ],
+    "possibleCauses": [
+      "Vibration loosening the silencer mounting bolts",
+      "Worn or hardened rubber mounting bushings"
+    ],
+    "diagnosticSteps": [
+      "With the exhaust completely cool, gently tap or wiggle the heat shield and muffler to locate the rattle."
+    ],
+    "solutions": [
+      "Tighten loose exhaust/heat shield bolts.",
+      "Replace worn rubber bushings or missing bolts."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Socket/Allen wrench"
+    ],
+    "warnings": [
+      "Never touch the exhaust or heat shield while hot."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "burgman street",
+      "exhaust",
+      "rattle",
+      "silencer",
+      "bolt"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-battery-drain",
+    "title": "Weak battery or frequent battery replacement",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "description": "The electric starter cranks slowly or fails, especially if the scooter is used for short trips.",
+    "symptoms": [
+      "Slow cranking",
+      "Dim meter or lights when pressing start",
+      "Starter clicks without turning the engine"
+    ],
+    "possibleCauses": [
+      "Short daily trips not fully recharging the battery",
+      "Parasitic drain from aftermarket accessories",
+      "Aging battery (typically 1.5–2 years)"
+    ],
+    "diagnosticSteps": [
+      "Check battery voltage with a multimeter (should be ~12.6 V+ at rest).",
+      "Inspect battery terminals for tightness."
+    ],
+    "solutions": [
+      "Recharge the battery with a motorcycle charger.",
+      "Replace the battery if it no longer holds a charge, and remove any unnecessary aftermarket electrical loads."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Motorcycle battery charger",
+      "Screwdriver"
+    ],
+    "warnings": [
+      "Do not jump-start from a car battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "burgman street",
+      "battery",
+      "won't start",
+      "weak crank"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "burgman-street-cvt-dust-shudder",
+    "title": "CVT shudder or sluggish pickup",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "suzuki-burgman-street"
+    ],
+    "description": "The scooter feels sluggish off the line or shudders slightly when accelerating.",
+    "symptoms": [
+      "Shuddering at low speed",
+      "Reduced acceleration"
+    ],
+    "possibleCauses": [
+      "CVT dust accumulation on clutch shoes and bell",
+      "Worn roller weights or V-belt"
+    ],
+    "diagnosticSteps": [
+      "Check when the CVT was last cleaned."
+    ],
+    "solutions": [
+      "Have a mechanic clean the CVT housing and inspect the belt, rollers, and clutch."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not apply grease to the belt or clutch pads."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "burgman street",
+      "cvt",
+      "shudder",
+      "pickup",
+      "belt"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

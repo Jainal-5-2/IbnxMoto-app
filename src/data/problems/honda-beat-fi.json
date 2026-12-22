@@ -1,0 +1,218 @@
+[
+  {
+    "id": "beat-fi-cvt-dragging",
+    "title": "CVT dragging and vibration on takeoff",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "honda-beat-fi"
+    ],
+    "description": "The scooter shudders or vibrates from the transmission side when accelerating from a stop.",
+    "symptoms": [
+      "Vibration on initial takeoff",
+      "Sluggish low-speed acceleration"
+    ],
+    "possibleCauses": [
+      "Dust buildup on clutch shoes and bell",
+      "Worn roller weights or V-belt"
+    ],
+    "diagnosticSteps": [
+      "Check if vibration only occurs from 0–20 km/h.",
+      "Inspect CVT components for dust and wear."
+    ],
+    "solutions": [
+      "Clean the CVT assembly and replace worn rollers or belt."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT socket/impact tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Do not grease clutch shoes, clutch bell, or belt."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "beat fi",
+      "cvt",
+      "dragging",
+      "vibration"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "beat-fi-stalling-idle",
+    "title": "Engine stalls at idle or when closing throttle",
+    "categoryId": "fuel-system",
+    "motorcycleIds": [
+      "honda-beat-fi"
+    ],
+    "description": "The BeAT Fi dies when stopping at traffic lights or decelerating.",
+    "symptoms": [
+      "Engine stalls at idle",
+      "Rough or low idle speed"
+    ],
+    "possibleCauses": [
+      "Dirty throttle body or IACV",
+      "Clogged air filter",
+      "Fouled spark plug"
+    ],
+    "diagnosticSteps": [
+      "Check air filter for heavy dust.",
+      "Inspect spark plug condition."
+    ],
+    "solutions": [
+      "Clean/replace air filter and spark plug.",
+      "Have a mechanic clean the throttle body."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Spark plug wrench"
+    ],
+    "warnings": [
+      "Let the engine cool before removing the spark plug."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "beat fi",
+      "stalling",
+      "idle",
+      "throttle body"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "beat-fi-weak-battery-no-start",
+    "title": "Weak battery or electric starter not cranking",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "honda-beat-fi"
+    ],
+    "description": "The electric starter cranks weakly or fails to turn the engine.",
+    "symptoms": [
+      "Slow cranking",
+      "Dim meter lights",
+      "Idling Stop not working"
+    ],
+    "possibleCauses": [
+      "Discharged 12V 3Ah battery",
+      "Loose or corroded battery terminals"
+    ],
+    "diagnosticSteps": [
+      "Check battery voltage with a multimeter.",
+      "Inspect battery terminals."
+    ],
+    "solutions": [
+      "Recharge or replace the battery and tighten terminals."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Phillips screwdriver"
+    ],
+    "warnings": [
+      "Do not jump-start from a car battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "beat fi",
+      "battery",
+      "no start",
+      "starter"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "beat-fi-rear-brake-squeak",
+    "title": "Rear drum brake squeaking or weak stopping power",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "honda-beat-fi"
+    ],
+    "description": "The rear brake squeaks when applied or requires excessive lever travel.",
+    "symptoms": [
+      "Squeaking from rear wheel",
+      "Long brake lever travel"
+    ],
+    "possibleCauses": [
+      "Brake dust inside the drum",
+      "Worn brake shoes",
+      "Loose adjuster nut"
+    ],
+    "diagnosticSteps": [
+      "Check rear brake wear indicator.",
+      "Check lever freeplay."
+    ],
+    "solutions": [
+      "Adjust rear brake freeplay or replace worn brake shoes."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Open-end wrench"
+    ],
+    "warnings": [
+      "Do not ride with worn-out brake shoes."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "beat fi",
+      "rear brake",
+      "drum brake",
+      "squeak"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "beat-fi-hard-suspension-bottoming",
+    "title": "Harsh ride or rear shock bottoming out",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "honda-beat-fi"
+    ],
+    "description": "The rear suspension hits hard over potholes or bumps.",
+    "symptoms": [
+      "Clunking over bumps",
+      "Bouncy rear end"
+    ],
+    "possibleCauses": [
+      "Worn or leaking rear shock absorber",
+      "Incorrect tire pressure"
+    ],
+    "diagnosticSteps": [
+      "Check rear shock for oil leaks.",
+      "Check tire pressures."
+    ],
+    "solutions": [
+      "Set tire pressures to spec and replace a leaking rear shock."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tire pressure gauge"
+    ],
+    "warnings": [
+      "Avoid overloading the scooter."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "beat fi",
+      "suspension",
+      "rear shock",
+      "bottoming out"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]

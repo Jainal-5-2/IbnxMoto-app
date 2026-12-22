@@ -1,0 +1,216 @@
+[
+  {
+    "id": "pcx160-cvt-shudder",
+    "title": "CVT shudder or vibration on takeoff",
+    "categoryId": "transmission-drivetrain",
+    "motorcycleIds": [
+      "honda-pcx160"
+    ],
+    "description": "The PCX160 vibrates or shudders when accelerating from a standstill.",
+    "symptoms": [
+      "Low-speed shudder",
+      "Squealing from CVT cover"
+    ],
+    "possibleCauses": [
+      "Clutch dust and glazing on clutch shoes/bell",
+      "Worn roller weights or belt"
+    ],
+    "diagnosticSteps": [
+      "Inspect CVT housing for dust and wear."
+    ],
+    "solutions": [
+      "Clean CVT, scuff glazed clutch shoes, and replace worn parts."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "CVT tools (mechanic recommended)"
+    ],
+    "warnings": [
+      "Never apply grease to the belt or clutch pads."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "pcx160",
+      "cvt",
+      "shudder",
+      "vibration"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "pcx160-smart-key-battery",
+    "title": "Smart key not responding or battery drain",
+    "categoryId": "electrical-system",
+    "motorcycleIds": [
+      "honda-pcx160"
+    ],
+    "description": "The ignition knob fails to unlock or the scooter will not crank.",
+    "symptoms": [
+      "Knob does not turn",
+      "Dim display or rapid clicking"
+    ],
+    "possibleCauses": [
+      "Weak 12V battery",
+      "Low Smart Key fob battery",
+      "Accessory drain"
+    ],
+    "diagnosticSteps": [
+      "Test 12V battery voltage.",
+      "Check Smart Key fob LED."
+    ],
+    "solutions": [
+      "Charge/replace 12V battery or replace fob coin-cell battery."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Multimeter",
+      "Small flathead screwdriver"
+    ],
+    "warnings": [
+      "Disconnect negative terminal first when removing battery."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "pcx160",
+      "smart key",
+      "battery",
+      "no start"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "pcx160-coolant-overheating",
+    "title": "High coolant temperature warning or coolant loss",
+    "categoryId": "cooling",
+    "motorcycleIds": [
+      "honda-pcx160"
+    ],
+    "description": "The coolant warning light comes on or reserve tank level drops.",
+    "symptoms": [
+      "High temperature indicator lit",
+      "Low reserve tank level"
+    ],
+    "possibleCauses": [
+      "Low coolant",
+      "Leaking hose or radiator cap",
+      "Clogged radiator fins"
+    ],
+    "diagnosticSteps": [
+      "Let engine cool and check reserve tank level.",
+      "Inspect hoses for leaks."
+    ],
+    "solutions": [
+      "Top up with Honda PRE-MIX COOLANT and repair any leaks."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Screwdriver",
+      "Funnel"
+    ],
+    "warnings": [
+      "Never open radiator cap while hot."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "pcx160",
+      "coolant",
+      "overheat",
+      "radiator"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "pcx160-brake-lever-spongy",
+    "title": "Spongy brake lever or brake squeaking",
+    "categoryId": "brakes",
+    "motorcycleIds": [
+      "honda-pcx160"
+    ],
+    "description": "Brake lever feels soft or brakes squeak during deceleration.",
+    "symptoms": [
+      "Soft brake lever",
+      "Squeaking noise when braking"
+    ],
+    "possibleCauses": [
+      "Worn brake pads",
+      "Air in brake line or old DOT 3/4 fluid"
+    ],
+    "diagnosticSteps": [
+      "Check brake pad thickness.",
+      "Check brake fluid sight glass."
+    ],
+    "solutions": [
+      "Replace worn pads and bleed brakes with fresh DOT 3/4 fluid."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Bleed hose",
+      "8mm wrench"
+    ],
+    "warnings": [
+      "Brake fluid damages paint and plastics."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "pcx160",
+      "brakes",
+      "spongy",
+      "squeak"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "pcx160-rear-shock-stiff",
+    "title": "Stiff rear suspension over rough roads",
+    "categoryId": "suspension-steering",
+    "motorcycleIds": [
+      "honda-pcx160"
+    ],
+    "description": "The rear end feels overly firm over potholes and speed bumps.",
+    "symptoms": [
+      "Harsh jolts over bumps",
+      "Unsettled rear on uneven roads"
+    ],
+    "possibleCauses": [
+      "Overinflated tires",
+      "Worn rear shock absorbers"
+    ],
+    "diagnosticSteps": [
+      "Check cold tire pressures.",
+      "Inspect rear shocks for oil leaks."
+    ],
+    "solutions": [
+      "Set tire pressures to spec and replace leaking shocks."
+    ],
+    "difficulty": "beginner",
+    "tools": [
+      "Tire pressure gauge"
+    ],
+    "warnings": [
+      "Do not underinflate tires to soften the ride."
+    ],
+    "relatedProblemIds": [],
+    "keywords": [
+      "pcx160",
+      "suspension",
+      "stiff",
+      "rear shock"
+    ],
+    "sourceIds": [
+      "src-web-search"
+    ],
+    "reviewStatus": "draft"
+  }
+]
