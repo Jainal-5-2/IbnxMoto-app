@@ -1,26 +1,442 @@
 [
   {
-    "id": "template-error-code-draft",
-    "code": "SAMPLE-01",
-    "title": "[Template] Sample error code entry",
+    "id": "honda-click-125i-ph-mil-01",
+    "code": "MIL-01",
+    "title": "MAP Sensor (Manifold Absolute Pressure) Circuit Malfunction",
     "system": "Fuel Injection (PGM-FI)",
-    "blinkPattern": "Example: 1 long, 2 short blinks",
+    "blinkPattern": "1 short blink (0.3 s)",
     "motorcycleIds": ["honda-click-125i-ph"],
-    "description": "Placeholder template entry for pilot UI testing. Replace with verified manufacturer service manual data.",
-    "symptoms": ["Placeholder symptom 1", "Placeholder symptom 2"],
-    "possibleCauses": ["Placeholder possible cause 1", "Placeholder possible cause 2"],
-    "diagnosticSteps": [
-      "Placeholder step 1: inspect connector.",
-      "Placeholder step 2: check wiring continuity."
+    "description": "ECM detects an abnormal signal or unstable vacuum reading from the Manifold Absolute Pressure (MAP) sensor circuit. Included in third-party Honda PGM-FI MIL tables; verify physical MAP sensor fitment on ACB125CBF before servicing.",
+    "symptoms": [
+      "Poor acceleration",
+      "Engine runs normally at low/mid speed but lacks power at high RPM"
     ],
-    "solutions": ["Placeholder solution: repair or replace faulty part per service manual."],
+    "possibleCauses": [
+      "Faulty MAP sensor or sensor circuit malfunction",
+      "Unstable intake manifold vacuum (vacuum leak or loose hose/mount)",
+      "Loose or corroded sensor connector"
+    ],
+    "diagnosticSteps": [
+      "Read stored DTCs by jumping the Data Link Connector (DLC) terminals (Brown to Green/Black) with ignition OFF, then turn ignition ON and count MIL blinks.",
+      "Inspect the sensor connector and ECM connector for loose pins, moisture, or corrosion.",
+      "Check intake manifold and throttle body sealing for vacuum leaks.",
+      "Check sensor wiring continuity and voltage per the model-specific shop manual."
+    ],
+    "solutions": [
+      "Reseat, clean, or repair damaged wiring/connectors.",
+      "Fix any intake vacuum leaks.",
+      "Replace the faulty MAP/sensor unit if out of specification, then reset the ECM."
+    ],
     "difficulty": "intermediate",
-    "tools": ["Multimeter", "Basic hand tools"],
-    "warnings": ["Turn ignition off before disconnecting EFI sensors or connectors."],
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Listed in third-party Honda PGM-FI tables, but a separate MAP sensor is not confirmed in ACB125CBF / Vario 125 K60 throttle body parts catalogs."
+    ],
     "relatedProblemIds": [],
-    "keywords": ["sample", "template", "fi", "mil", "blink"],
+    "keywords": ["mil", "1", "map", "manifold absolute pressure", "vacuum", "pgm-fi", "fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-07",
+    "code": "MIL-07",
+    "title": "ECT Sensor (Engine Coolant Temperature) Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "7 short blinks (0.3 s each)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects an open, short, or intermittent signal from the Engine Coolant Temperature (ECT) sensor (note: third-party tables group ECT/EOT under code 7; Click 125i is liquid-cooled and uses ECT).",
+    "symptoms": [
+      "Hard to start when engine is cold / at low temperatures",
+      "Engine overheats quickly or runs poorly while warming up"
+    ],
+    "possibleCauses": [
+      "Faulty ECT sensor or ECT wiring circuit malfunction",
+      "Loose or intermittent connection at the 2P ECT sensor connector or 33P ECM connector",
+      "Faulty ECM (after ruling out sensor and wiring)"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 2P ECT sensor connector and 33P ECM connector for loose fitment, water ingress, or corrosion, then recheck MIL blinks.",
+      "Check ECT sensor wiring continuity and short-to-ground between the 2P ECT connector and 33P ECM connector.",
+      "Test ECT sensor resistance across temperature changes per shop manual specifications.",
+      "If sensor and wiring check out but MIL 7 persists, test with a known-good ECM."
+    ],
+    "solutions": [
+      "Clean, dry, or secure loose 2P ECT / 33P ECM connectors and repair any broken wires.",
+      "Replace the ECT sensor if out of specification, then clear DTC memory / reset ECM."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Allow coolant and engine to cool before removing the ECT sensor."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "7", "ect", "coolant temperature", "overheat", "cold start", "pgm-fi"],
     "mechanicAdvised": false,
-    "sourceIds": [],
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil", "src-3p-kum3n-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-08",
+    "code": "MIL-08",
+    "title": "TP Sensor (Throttle Position) Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "8 short blinks (0.3 s each)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects an out-of-range voltage, open circuit, or short circuit in the Throttle Position (TP) sensor located on the throttle body.",
+    "symptoms": [
+      "Excessive fuel consumption",
+      "Poor or hesitant acceleration",
+      "Engine stalls frequently"
+    ],
+    "possibleCauses": [
+      "Faulty TP sensor or wiring circuit",
+      "Loose or poor contact at the 3P (black) TP sensor connector or 33P (black) ECM connector",
+      "Open or short circuit in the TP signal wire (e.g., yellow/blue) or power/ground lines",
+      "Throttle body replaced without performing a TP sensor / ECM reset"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 3P (black) TP sensor connector and 33P (black) ECM connector for loose terminals or dirt; perform TP/ECM reset if the throttle body was recently replaced.",
+      "With ignition OFF, disconnect the 3P TP sensor connector, turn ignition ON, and measure input voltage between Yellow/Orange (+) and Green/Orange (-) (third-party Vario 125 BPR reference: 4.75–5.25 V).",
+      "With ignition OFF and the 33P ECM connector disconnected, check wire continuity between the 3P TP connector and 33P ECM connector and check for shorts to ground.",
+      "Verify smooth TP signal voltage sweep as throttle opens per shop manual."
+    ],
+    "solutions": [
+      "Repair open/shorted TP harness wires or clean and tighten connector pins.",
+      "Replace the faulty TP sensor / throttle body assembly.",
+      "Clear stored DTCs and perform the manual TP sensor and ECM reset procedure."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Always clear stored fault codes before attempting a TP sensor reset, or the reset will not take effect."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "8", "tp", "tps", "throttle position", "poor acceleration", "stalling", "pgm-fi"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil", "src-3p-kum3n-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-09",
+    "code": "MIL-09",
+    "title": "IAT Sensor (Intake Air Temperature) Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "9 short blinks (0.3 s each)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects a malfunction or open/short circuit in the Intake Air Temperature (IAT) sensor. Included in third-party Honda PGM-FI MIL tables; verify physical IAT sensor fitment on ACB125CBF before servicing.",
+    "symptoms": [
+      "Poor acceleration",
+      "Engine operates normally overall but lacks power at mid-range RPM"
+    ],
+    "possibleCauses": [
+      "Faulty IAT sensor or wiring circuit",
+      "Loose or poor contact at the sensor unit connector"
+    ],
+    "diagnosticSteps": [
+      "Inspect the intake sensor unit connector and ECM connector for loose terminals or corrosion.",
+      "Check IAT sensor wiring continuity and short-to-ground with a multimeter.",
+      "Test IAT sensor resistance against ambient air temperature per shop manual specifications."
+    ],
+    "solutions": [
+      "Clean, secure, or repair connector and wiring harness.",
+      "Replace the faulty IAT/sensor unit and reset the ECM."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Listed in third-party Honda PGM-FI tables, but a separate IAT sensor is not confirmed in ACB125CBF / Vario 125 K60 throttle body parts catalogs."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "9", "iat", "intake air temperature", "mid-range power", "pgm-fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-11",
+    "code": "MIL-11",
+    "title": "VS Sensor (Vehicle Speed) Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "1 long blink (1.3 s), 1 short blink (0.3 s)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects an abnormal or missing signal from the Vehicle Speed (VS) sensor mounted on the transmission/crankcase.",
+    "symptoms": [
+      "Speedometer reading does not work or drops to zero",
+      "Idling Stop System (ISS) does not function (on ISS-equipped models)",
+      "Reduced engine power / sluggish feel when MIL triggers while riding"
+    ],
+    "possibleCauses": [
+      "Faulty VS sensor or VS sensor wiring circuit",
+      "Pinched or chafed VS wire near the air filter box or engine/crankcase cover",
+      "Loose or dirty VS connector or ECM connector"
+    ],
+    "diagnosticSteps": [
+      "Inspect the VS sensor connector and ECM connector for dirt, moisture, or loose terminals.",
+      "Trace the VS sensor harness (especially around the air cleaner box and left crankcase) for pinched or rubbed-through wires.",
+      "Check VS sensor supply voltage and wire continuity between the VS connector and ECM.",
+      "If wiring and connectors are intact, test or replace the VS sensor and reset the ECM."
+    ],
+    "solutions": [
+      "Repair pinched/broken VS wiring and clean dirty VS/ECM connectors.",
+      "Replace the faulty VS sensor, then erase DTCs / reset ECM and road-test."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Route VS wiring carefully away from the air filter housing pinch points and moving parts."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "11", "vs", "vss", "vehicle speed sensor", "speedometer", "iss", "pgm-fi"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil", "src-3p-kum3n-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-12",
+    "code": "MIL-12",
+    "title": "Fuel Injector Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "1 long blink (1.3 s), 2 short blinks (0.3 s)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects an open circuit, short circuit, or abnormal electrical load on the fuel injector circuit.",
+    "symptoms": [
+      "Engine does not start",
+      "Engine stalls frequently or cuts out while riding"
+    ],
+    "possibleCauses": [
+      "Faulty fuel injector or open/shorted injector circuit",
+      "Loose or poor contact at the 2P (black) injector connector",
+      "Broken or shorted injector power wire (black/white) or ECM signal wire (pink/blue)",
+      "Blown fuse or dead fuel pump circuit cutting power/pressure to the injector"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 2P (black) fuel injector connector and fuses; verify whether the fuel pump primes when turning ignition ON.",
+      "Check for battery voltage on the injector power wire (black/white) with ignition ON.",
+      "With ignition OFF, check continuity between the injector signal wire (pink/blue) at the 2P connector and ground (there must be no short to ground).",
+      "Check continuity of the pink/blue wire between the 2P injector connector and the ECM connector, and measure injector coil resistance per shop manual."
+    ],
+    "solutions": [
+      "Replace blown fuses and repair any open or shorted injector/fuel pump wiring.",
+      "Clean or replace a loose 2P injector connector.",
+      "Replace the faulty fuel injector (or ECM if wiring and injector test good), then reset the ECM."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Relieve fuel pressure and avoid open flames or sparks when servicing the fuel injector."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "12", "injector", "fuel injector", "no start", "stalling", "pgm-fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil", "src-3p-kum3n-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-21",
+    "code": "MIL-21",
+    "title": "O2 Sensor (Oxygen Sensor) Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "2 long blinks (1.3 s), 1 short blink (0.3 s)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects an abnormal signal, open circuit, or short circuit in the exhaust Oxygen (O2) sensor.",
+    "symptoms": [
+      "Hard to start",
+      "Exhaust popping or backfiring"
+    ],
+    "possibleCauses": [
+      "Faulty O2 sensor or O2 sensor circuit",
+      "Loose, disconnected, or heat-damaged/chafed O2 sensor wire or connector",
+      "Faulty ECM (if sensor and wiring test good)"
+    ],
+    "diagnosticSteps": [
+      "Inspect the O2 sensor connector and trace the wire along the cylinder head/exhaust for breaks, chafing, or melting.",
+      "Check continuity between the O2 sensor wire terminal and ground (must show no short to ground).",
+      "Check continuity of the O2 sensor signal wire between the O2 connector and the ECM connector.",
+      "Test O2 sensor output with a diagnostic scanner or substitute a known-good O2 sensor."
+    ],
+    "solutions": [
+      "Reconnect or repair damaged O2 sensor wiring and secure routing away from hot exhaust parts.",
+      "Replace the faulty O2 sensor, then reset the ECM."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "O2 sensor wrench or box spanner", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Allow the exhaust pipe and cylinder head to cool completely before touching the O2 sensor."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "21", "o2", "oxygen sensor", "backfire", "exhaust popping", "pgm-fi"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil", "src-3p-kum3n-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-29",
+    "code": "MIL-29",
+    "title": "IACV (Idle Air Control Valve) Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "2 long blinks (1.3 s), 9 short blinks (0.3 s)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects an electrical fault in the Idle Air Control Valve (IACV / solenoid set) circuit that regulates cold-start and idle airflow.",
+    "symptoms": [
+      "Hard to start (especially when cold)",
+      "Rough, unstable, or fluctuating idle speed (or high idle that will not drop)",
+      "Increased fuel consumption"
+    ],
+    "possibleCauses": [
+      "Faulty IACV solenoid or IACV wiring circuit",
+      "Loose or poor contact at the IACV connector",
+      "Open or short circuit in the ECM-to-IACV control/ground wiring"
+    ],
+    "diagnosticSteps": [
+      "Inspect the IACV connector on the throttle body and ECM connector for loose pins or corrosion.",
+      "Verify battery power supply and ECM ground-control continuity on the IACV circuit.",
+      "Check IACV solenoid coil resistance/operation per shop manual specifications.",
+      "Inspect the IACV pintle/seat and throttle body air passages for heavy carbon buildup."
+    ],
+    "solutions": [
+      "Clean or repair the IACV connector and harness wiring.",
+      "Clean carbon deposits from the IACV passage if sticking, or replace the faulty IACV solenoid set.",
+      "Reset the ECM after repair."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Do not force or damage the IACV plunger/needle when cleaning."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "29", "iacv", "idle air control valve", "rough idle", "solenoid", "pgm-fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil", "src-3p-kum3n-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-33",
+    "code": "MIL-33",
+    "title": "ECM EEPROM Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "3 long blinks (1.3 s), 3 short blinks (0.3 s)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects an internal EEPROM memory read/write fault or communication issue within the Engine Control Module.",
+    "symptoms": [
+      "Engine does not start",
+      "Engine stalls frequently"
+    ],
+    "possibleCauses": [
+      "Internal ECM EEPROM failure",
+      "Loose or poor contact at the 33P ECM connector",
+      "Intermittent power/ground drop or electrical short affecting the ECM"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 33P ECM connector, battery terminals, and ECM power/ground circuits for loose connections or corrosion.",
+      "Perform the DTC erase / ECM reset procedure via the DLC.",
+      "Turn ignition OFF and back ON (or run the engine) to check if MIL 33 returns.",
+      "If MIL 33 persists after reset and connector checks, substitute a known-good ECM of the exact matching part number."
+    ],
+    "solutions": [
+      "Clean and secure the ECM connector and power/ground wiring.",
+      "Clear intermittent DTCs if the fault does not return.",
+      "Replace the ECM with a compatible genuine unit if MIL 33 persists."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Before installing a replacement ECM, check for harness shorts (especially CKP/ignition/power lines) so a short does not damage the new ECM."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "33", "ecm", "ecu", "eeprom", "no start", "pgm-fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil", "src-3p-kum3n-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-52",
+    "code": "MIL-52",
+    "title": "CKP Sensor (Crankshaft Position) Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "5 long blinks (1.3 s), 2 short blinks (0.3 s)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects missing, irregular, or shorted pulse signals from the Crankshaft Position (CKP) sensor on the stator/ACG starter assembly.",
+    "symptoms": [
+      "Engine stalls frequently or is hard/impossible to start",
+      "Loss of ignition spark or starter failure",
+      "Rough idle",
+      "Engine runs with poor acceleration across all speeds"
+    ],
+    "possibleCauses": [
+      "Faulty CKP sensor or stator/CKP wiring circuit",
+      "Chafed, peeled, or shorted insulation on the 6P CKP harness wires",
+      "Loose or dirty 6P CKP connector or 33P ECM connector",
+      "Faulty ECM (after ruling out CKP sensor and wiring)"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 6P CKP connector and wiring harness near the engine/frame for peeled insulation, chafing, or loose pins.",
+      "With ignition OFF and the 6P CKP connector disconnected, test continuity to ground on all 6 CKP wires (white/red, white/blue, white/black, blue/yellow, brown/black, blue/green); none should short to ground.",
+      "Disconnect the 33P ECM connector and test continuity for each of the 6 wires between the 6P CKP connector and 33P ECM connector.",
+      "If wiring has no opens or shorts, replace/test with a known-good CKP sensor, reset ECM, warm up engine, and recheck MIL; if code 52 persists, test with a known-good ECM."
+    ],
+    "solutions": [
+      "Repair chafed/shorted or broken CKP harness wires and clean connectors.",
+      "Replace the faulty CKP sensor assembly.",
+      "Reset the ECM and verify normal starting/charging; replace ECM only after confirming no harness shorts remain."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Flywheel puller (if replacing stator/CKP)", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Never swap in a new ECM until all 6 CKP wires have been tested for shorts to ground; a CKP wiring short can burn out the replacement ECM."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "52", "ckp", "crankshaft position", "no spark", "stator", "acg", "pgm-fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-3p-astra-honda-mil", "src-3p-honda-cengkareng-mil", "src-3p-kum3n-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-click-125i-ph-mil-54",
+    "code": "MIL-54",
+    "title": "BAS (Bank Angle Sensor) Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "5 long blinks (1.3 s), 4 short blinks (0.3 s)",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "ECM detects an open, short, or abnormal signal from the Bank Angle Sensor (tip-over cut-off sensor). Included in third-party Honda PGM-FI MIL tables; verify physical BAS fitment on ACB125CBF before servicing.",
+    "symptoms": [
+      "Bank angle cut-off does not work (engine continues running if the motorcycle tips over/falls)",
+      "MIL stays illuminated or blinks code 54"
+    ],
+    "possibleCauses": [
+      "Faulty Bank Angle Sensor or circuit malfunction",
+      "Loose, disconnected, or broken wiring at the BAS connector"
+    ],
+    "diagnosticSteps": [
+      "Confirm whether the unit is equipped with a Bank Angle Sensor.",
+      "Inspect the BAS connector and wiring harness for loose fitment, broken wires, or corrosion.",
+      "Verify BAS mounting orientation and test sensor supply/signal voltages per shop manual specifications."
+    ],
+    "solutions": [
+      "Repair damaged BAS wiring/connectors and ensure the sensor is mounted upright in its bracket.",
+      "Replace the faulty Bank Angle Sensor and reset the ECM."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "DLC short connector or jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "A malfunctioning Bank Angle Sensor is a safety hazard because the engine may not shut off automatically during a fall.",
+      "Listed in third-party Honda PGM-FI tables, but a Bank Angle Sensor is not confirmed in ACB125CBF parts catalogs."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["mil", "54", "bas", "bank angle sensor", "tip over", "lean angle", "pgm-fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-3p-honda-cengkareng-mil", "src-3p-otomotifnet-bas", "src-3p-kum3n-pgmfi"],
     "reviewStatus": "draft"
   }
 ]

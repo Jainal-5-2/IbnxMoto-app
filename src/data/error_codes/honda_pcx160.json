@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "honda-pcx160-dtc-1-1",
+    "code": "1-1",
+    "title": "MAP Sensor Circuit Low Voltage (P0107)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 1 short blink (0.3s) repeating. Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Manifold Absolute Pressure (MAP) sensor output voltage is below normal operating threshold (approx. less than 0.029 V) in the 5P sensor unit circuit.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Engine generally continues to operate normally (ECM uses fallback value)",
+      "Idling Stop System (ISS) disabled while MIL is active"
+    ],
+    "possibleCauses": [
+      "Loose or poor contact at the 5P sensor unit connector or ECM connector",
+      "Open or short-to-ground in the MAP sensor wiring",
+      "Faulty MAP sensor inside the throttle body sensor unit"
+    ],
+    "diagnosticSteps": [
+      "Connect an OBD2/HDS/MCS scanner to the DLC or short the SCS terminals to confirm code 1 / P0107.",
+      "Inspect the 5P sensor unit connector and ECM connector for loose pins, moisture, or corrosion.",
+      "With ignition ON, check sensor unit VCC input voltage (approx. 4.75–5.25 V) and MAP signal line continuity/short to ground."
+    ],
+    "solutions": [
+      "Clean, dry, and firmly reseat loose or corroded connectors.",
+      "Repair open or shorted wiring in the MAP sensor circuit.",
+      "Replace the sensor unit assembly if input power and wiring are within specification."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": ["Turn ignition off before disconnecting EFI sensors or ECM connectors."],
+    "relatedProblemIds": [],
+    "keywords": ["1-1", "1", "p0107", "map", "manifold absolute pressure", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-bikestudio-pgmfi", "src-ecu-pcx160"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-1-2",
+    "code": "1-2",
+    "title": "MAP Sensor Circuit High Voltage (P0108)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 1 short blink (0.3s) repeating. Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Manifold Absolute Pressure (MAP) sensor output voltage exceeds normal operating threshold (approx. more than 3.809 V).",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Engine generally operates normally using ECM fallback mapping",
+      "Idling Stop System (ISS) disabled while MIL is active"
+    ],
+    "possibleCauses": [
+      "Loose or poor contact at the 5P sensor unit connector",
+      "Open ground wire or short-to-power in the MAP sensor circuit",
+      "Faulty MAP sensor inside the sensor unit"
+    ],
+    "diagnosticSteps": [
+      "Confirm DTC 1-2 / P0108 via diagnostic scanner or SCS short.",
+      "Inspect the 5P sensor unit connector for backed-out terminals or poor ground contact.",
+      "Check continuity of the sensor ground line and test MAP signal wire for short to power."
+    ],
+    "solutions": [
+      "Repair damaged wiring or corroded connector pins.",
+      "Replace the sensor unit assembly if wiring and ground circuit test normal."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": ["Turn ignition off before disconnecting EFI sensors or ECM connectors."],
+    "relatedProblemIds": [],
+    "keywords": ["1-2", "1", "p0108", "map", "manifold absolute pressure", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-7-1",
+    "code": "7-1",
+    "title": "ECT Sensor Circuit Low Voltage (P0117)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 7 short blinks (0.3s) repeating. Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Engine Coolant Temperature (ECT) sensor voltage is below normal range (approx. less than 0.049 V), causing the ECM to read abnormally high temperature or a short-to-ground.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Hard starting when the engine is cold",
+      "Unstable idle speed and potential power loss",
+      "Idling Stop System (ISS) disabled"
+    ],
+    "possibleCauses": [
+      "Short circuit to ground in the ECT sensor signal wire",
+      "Faulty ECT sensor (internal short)",
+      "Damaged or contaminated ECT or ECM 39P connector"
+    ],
+    "diagnosticSteps": [
+      "Check coolant level in radiator and reserve tank.",
+      "Inspect the ECT sensor connector and ECM 39P connector for corrosion or pinched wires.",
+      "Measure ECT sensor internal resistance across its terminals and test wiring for short to ground."
+    ],
+    "solutions": [
+      "Repair shorted wiring or clean/reseat connectors.",
+      "Replace the ECT sensor (torque specification 10 N·m per service manual) and bleed cooling system if opened."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Torque wrench", "Basic hand tools"],
+    "warnings": [
+      "Allow the engine and cooling system to cool completely before removing the ECT sensor.",
+      "Turn ignition off before disconnecting EFI sensors or ECM connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["7-1", "7", "p0117", "ect", "coolant temperature", "hard start", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-7-2",
+    "code": "7-2",
+    "title": "ECT Sensor Circuit High Voltage (P0118)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 7 short blinks (0.3s) repeating. Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Engine Coolant Temperature (ECT) sensor voltage is above normal range (approx. more than 4.946 V), indicating an open circuit or infinite sensor resistance.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Hard starting at low engine temperatures",
+      "Rough or fluctuating idle speed",
+      "Idling Stop System (ISS) disabled"
+    ],
+    "possibleCauses": [
+      "Loose or disconnected ECT sensor connector",
+      "Open circuit in the ECT sensor signal or ground wire between sensor and ECM 39P connector",
+      "Faulty ECT sensor"
+    ],
+    "diagnosticSteps": [
+      "Inspect the ECT sensor plug for disconnection or oxidized pins.",
+      "Test wiring continuity between the ECT sensor connector and ECM 39P connector.",
+      "Measure ECT sensor resistance against temperature specifications."
+    ],
+    "solutions": [
+      "Reconnect or repair open ECT circuit wiring.",
+      "Replace the ECT sensor if out of resistance specification (tighten to 10 N·m)."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Torque wrench", "Basic hand tools"],
+    "warnings": [
+      "Allow the engine to cool before servicing the ECT sensor.",
+      "Turn ignition off before disconnecting EFI sensors or ECM connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["7-2", "7", "p0118", "ect", "coolant temperature", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-8-1",
+    "code": "8-1",
+    "title": "TP Sensor Circuit Low Voltage (P0122)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 8 short blinks (0.3s) repeating. Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Throttle Position (TP) sensor voltage is below the minimum threshold (approx. less than 0.122 V) during operation.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Poor engine acceleration and sluggish throttle response",
+      "Hesitation when opening the throttle"
+    ],
+    "possibleCauses": [
+      "Loose or poor contact at the 5P sensor unit connector",
+      "Open circuit in the 5V VCC (Y/W) supply wire or short to ground in the TP signal wire (Y/Bu)",
+      "Internal failure of the TP sensor inside the throttle body sensor unit"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 5P sensor unit connector and ECM connector for loose or corroded terminals.",
+      "With ignition ON, measure VCC input voltage between Y/W and ground G/O (expected approx. 5 V).",
+      "Backprobe signal wire Y/Bu while rotating throttle from closed to wide open; voltage should rise smoothly from approx. 0.5 V to 4.5 V."
+    ],
+    "solutions": [
+      "Repair open VCC power line or shorted Y/Bu signal wire.",
+      "Replace the sensor unit assembly if power and wiring are good, then perform TP sensor / ECM reset procedure."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or ECM connectors.",
+      "Do not disassemble factory-adjusted throttle body components beyond service manual instructions."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["8-1", "8", "p0122", "tp", "tps", "throttle position", "acceleration", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-8-2",
+    "code": "8-2",
+    "title": "TP Sensor Circuit High Voltage (P0123)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 8 short blinks (0.3s) repeating. Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Throttle Position (TP) sensor voltage exceeds the upper operating threshold (approx. more than 4.966 V) or remains stuck near 5 V.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Unstable acceleration or poor throttle response",
+      "Elevated idle speed"
+    ],
+    "possibleCauses": [
+      "Open circuit in the sensor ground wire (G/O)",
+      "Short-to-power in the TP signal wire (Y/Bu)",
+      "Faulty TP sensor inside the sensor unit"
+    ],
+    "diagnosticSteps": [
+      "Disconnect the 5P sensor unit connector and check continuity of ground wire G/O to the ECM (< 1 Ohm).",
+      "With sensor connected and ignition ON, measure signal wire Y/Bu voltage while sweeping throttle closed to open.",
+      "If voltage stays static near 5 V despite good ground and wiring, sensor unit is faulty."
+    ],
+    "solutions": [
+      "Repair open ground wire (G/O) or damaged harness.",
+      "Replace the sensor unit assembly and perform TP sensor / ECM initialization."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": ["Turn ignition off before disconnecting EFI sensors or ECM connectors."],
+    "relatedProblemIds": [],
+    "keywords": ["8-2", "8", "p0123", "tp", "tps", "throttle position", "high idle", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-9-1",
+    "code": "9-1",
+    "title": "IAT Sensor Circuit Low Voltage (P0112)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 9 short blinks (0.3s) repeating. Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Intake Air Temperature (IAT) sensor circuit voltage is below normal range (approx. less than 0.049 V), indicating a short to ground.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Engine generally runs normally using a fixed fallback temperature value",
+      "Slightly elevated fuel consumption or uneven cold-start response"
+    ],
+    "possibleCauses": [
+      "Pinched or shorted IAT signal wire (W/Bu) to chassis/engine ground",
+      "Moisture or conductive contamination in the 5P sensor unit connector",
+      "Internal short in the IAT thermistor inside the sensor unit"
+    ],
+    "diagnosticSteps": [
+      "With ignition ON, measure voltage between signal wire W/Bu and engine ground.",
+      "If 0 V is measured, disconnect the 5P sensor unit connector; if harness voltage rises to ~5 V, the sensor is internally shorted.",
+      "If voltage remains 0 V with sensor disconnected, inspect W/Bu wire between sensor and ECM 39P connector for a short to ground."
+    ],
+    "solutions": [
+      "Clean contaminated connectors with contact cleaner and repair any pinched/shorted wiring.",
+      "Replace the sensor unit assembly if the IAT sensor is internally shorted."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Electrical contact cleaner", "Basic hand tools"],
+    "warnings": ["Turn ignition off before disconnecting EFI sensors or ECM connectors."],
+    "relatedProblemIds": [],
+    "keywords": ["9-1", "9", "p0112", "iat", "intake air temperature", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-9-2",
+    "code": "9-2",
+    "title": "IAT Sensor Circuit High Voltage (P0113)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 9 short blinks (0.3s) repeating. Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Intake Air Temperature (IAT) sensor circuit voltage is above normal range (approx. more than 4.946 V), indicating an open circuit or infinite resistance.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Engine generally runs normally using ECM fallback temperature",
+      "Minor fuel economy reduction or hesitation on rapid throttle opening"
+    ],
+    "possibleCauses": [
+      "Loose or disconnected 5P sensor unit connector",
+      "Open circuit in the W/Bu signal wire or G/O ground wire",
+      "Faulty IAT sensor inside the sensor unit"
+    ],
+    "diagnosticSteps": [
+      "Turn ignition OFF and disconnect the 5P sensor unit connector and ECM 39P connector.",
+      "Check continuity of W/Bu and G/O wires end-to-end (< 1 Ohm).",
+      "Measure IAT sensor internal resistance (approx. 2–3 kOhms at 20°C; 1.0–1.3 kOhms at 40°C)."
+    ],
+    "solutions": [
+      "Repair open wiring or secure loose connector terminals.",
+      "Replace the sensor unit assembly if IAT resistance is out of specification."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": ["Turn ignition off before disconnecting EFI sensors or ECM connectors."],
+    "relatedProblemIds": [],
+    "keywords": ["9-2", "9", "p0113", "iat", "intake air temperature", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-11-1",
+    "code": "11-1",
+    "title": "Vehicle Speed (VS) Sensor Malfunction (P0500)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 1 long blink (1.3s) and 1 short blink (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "No signal detected from the Vehicle Speed (VS) sensor on the transmission/final reduction housing while the engine is under load.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Speedometer drops to or remains stuck at 0 km/h",
+      "Idling Stop System (ISS) and HSTC (if equipped) are disabled"
+    ],
+    "possibleCauses": [
+      "Loose, dirty, or oxidized VS sensor connector",
+      "Open or shorted wiring between VS sensor and ECM/combination meter",
+      "Faulty VS sensor or damaged drive gear/debris on sensor pickup"
+    ],
+    "diagnosticSteps": [
+      "Inspect the VS sensor connector on the transmission housing for looseness or oxidation.",
+      "Verify VS sensor power supply, ground, and pulse output while rotating the rear wheel on the center stand.",
+      "Check wiring continuity from VS sensor to the ECM."
+    ],
+    "solutions": [
+      "Clean and reseat connector or repair damaged harness wiring.",
+      "Clean debris or replace the faulty VS sensor."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Support the scooter securely on its center stand before spinning the rear wheel.",
+      "Turn ignition off before disconnecting connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["11-1", "11", "p0500", "vs", "vss", "vehicle speed sensor", "speedometer", "iss", "hstc", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-ecu-pcx160", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-12-1",
+    "code": "12-1",
+    "title": "Fuel Injector Circuit Malfunction (P0201)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 1 long blink (1.3s) and 2 short blinks (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Fuel injector electrical circuit malfunction detected. For safety, the ECM shuts down injector, fuel pump, and ignition coil operation.",
+    "symptoms": [
+      "Engine cranks but will not start",
+      "MIL (Check Engine Light) remains illuminated",
+      "Fuel pump, injector, and ignition coil do not operate"
+    ],
+    "possibleCauses": [
+      "Loose or disconnected 2P fuel injector connector",
+      "Open or shorted wiring between injector and ECM",
+      "Faulty fuel injector coil"
+    ],
+    "diagnosticSteps": [
+      "Inspect the injector 2P connector for loose fit or corroded pins.",
+      "Check 12 V power supply to the injector with ignition ON and test continuity of the ECM trigger wire.",
+      "Measure injector coil resistance across the two injector terminals."
+    ],
+    "solutions": [
+      "Repair broken/shorted injector wiring or secure connector.",
+      "Replace the fuel injector if resistance is out of specification."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Relieve fuel pressure and work away from open flames or sparks before removing the injector.",
+      "Turn ignition off before disconnecting connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["12-1", "12", "p0201", "injector", "fuel injector", "no start", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-21-1",
+    "code": "21-1",
+    "title": "Oxygen (O2) Sensor Circuit Low Voltage (P0131)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 2 long blinks (1.3s) and 1 short blink (0.3s). Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Oxygen (O2) sensor signal voltage remains excessively low (approx. less than 0.059 V), causing the ECM to stop closed-loop O2 feedback.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Engine continues to operate normally (O2 feedback disabled)",
+      "Slightly increased fuel consumption"
+    ],
+    "possibleCauses": [
+      "Loose or damaged O2 sensor connector",
+      "Short to ground or open circuit in the O2 sensor wiring",
+      "Fouled or faulty O2 sensor"
+    ],
+    "diagnosticSteps": [
+      "Inspect the O2 sensor connector and routing near the exhaust header for heat damage or moisture.",
+      "Test wiring continuity and check for short to ground between O2 connector and ECM.",
+      "Monitor O2 sensor voltage via scan tool with engine warmed up."
+    ],
+    "solutions": [
+      "Repair damaged O2 sensor harness or clean/secure connector.",
+      "Replace the O2 sensor if wiring tests normal."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "O2 sensor wrench / basic hand tools"],
+    "warnings": [
+      "Allow exhaust pipe and O2 sensor to cool before servicing.",
+      "Turn ignition off before disconnecting connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["21-1", "21", "p0131", "o2", "oxygen sensor", "lambda", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-21-2",
+    "code": "21-2",
+    "title": "Oxygen (O2) Sensor Circuit High Voltage (P0132)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 2 long blinks (1.3s) and 1 short blink (0.3s). Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Oxygen (O2) sensor signal voltage remains abnormally high (approx. more than 3.008 V), causing the ECM to halt closed-loop O2 feedback.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Engine continues to operate normally (O2 feedback disabled)",
+      "Excessive fuel consumption or strong exhaust fuel smell"
+    ],
+    "possibleCauses": [
+      "Short to 12V/power in the O2 sensor harness (Bl/O or G/O wires)",
+      "Loose or poor contact at the O2 sensor connector",
+      "Faulty O2 sensor"
+    ],
+    "diagnosticSteps": [
+      "Disconnect the O2 sensor connector and turn ignition ON; verify there is no stray battery/power voltage on the signal wire.",
+      "Check continuity of O2 signal and ground wires (Bl/O and G/O) to the ECM.",
+      "Check for exhaust leaks ahead of the sensor and test sensor response."
+    ],
+    "solutions": [
+      "Repair wiring shorts to power or poor connector contacts.",
+      "Replace the O2 sensor if harness and connections pass inspection."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Allow exhaust components to cool before touching the O2 sensor.",
+      "Turn ignition off before disconnecting connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["21-2", "21", "p0132", "o2", "oxygen sensor", "lambda", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-23-1",
+    "code": "23-1",
+    "title": "O2 Sensor Heater Circuit Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 2 long blinks (1.3s) and 3 short blinks (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Malfunction detected in the heated Oxygen (O2) sensor heater circuit (applicable to heated 4-wire O2 sensor configurations).",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Engine generally operates normally",
+      "Delayed closed-loop fuel control on cold start"
+    ],
+    "possibleCauses": [
+      "Open or shorted O2 sensor heater element",
+      "Loose or corroded 4P O2 sensor connector",
+      "Open or shorted heater power/control wire to the ECM"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 4P O2 sensor connector for loose fit, water ingress, or melted/damaged wires near the exhaust.",
+      "Measure resistance across the O2 sensor heater terminals.",
+      "Verify heater 12 V supply and ECM heater control line continuity."
+    ],
+    "solutions": [
+      "Repair damaged heater circuit wiring or clean/reseat connector.",
+      "Replace the heated O2 sensor if the internal heater element is open or shorted."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Allow exhaust and O2 sensor to cool before disconnecting or removing.",
+      "Turn ignition off before disconnecting connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["23-1", "23", "o2 heater", "oxygen sensor heater", "lambda", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-ecu-pcx160", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-29-1",
+    "code": "29-1",
+    "title": "IACV Circuit Malfunction (P0511 / P0505)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 2 long blinks (1.3s) and 9 short blinks (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Idle Air Control Valve (IACV) stepper motor or control circuit malfunction.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Rough, unstable, or hunting idle speed",
+      "Hard starting or engine stalling at idle"
+    ],
+    "possibleCauses": [
+      "Loose or poor contact at the 4P IACV connector",
+      "Open or short circuit in IACV wiring (IACV1A, IACV1B, IACV2A, IACV2B) to the ECM",
+      "Stuck or carbon-fouled IACV pintle or faulty IACV stepper motor"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 4P IACV connector on the throttle body for looseness or broken wires.",
+      "Check continuity of all 4 IACV wires between the IACV connector and ECM connector.",
+      "Measure IACV coil resistances across the stepper motor windings and check for smooth valve movement."
+    ],
+    "solutions": [
+      "Repair damaged IACV wiring or clean/reseat connector.",
+      "Clean carbon buildup from the IACV passage or replace the IACV unit, then perform ECM initialization/idle learn."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Throttle body cleaner", "Basic hand tools"],
+    "warnings": [
+      "Do not force or twist the IACV pintle manually; this can damage the internal stepper gear.",
+      "Turn ignition off before disconnecting connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["29-1", "29", "p0511", "p0505", "iacv", "idle air control", "rough idle", "stalling", "pcx160", "pgm-fi"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-33-2",
+    "code": "33-2",
+    "title": "ECM EEPROM Malfunction (P062F)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 3 long blinks (1.3s) and 3 short blinks (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Internal EEPROM memory error inside the Engine Control Module (ECM). Self-diagnosis data cannot be saved or erased properly.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Rough idling",
+      "Stored fault codes cannot be erased or retained properly"
+    ],
+    "possibleCauses": [
+      "Corrupted or failed internal ECM EEPROM",
+      "Severe voltage spikes or improper ECU flashing/remapping"
+    ],
+    "diagnosticSteps": [
+      "Attempt to clear DTCs using an HDS/MCS or OBD2 diagnostic tool and recheck.",
+      "Verify battery and charging voltage stability (12.4V+ resting, normal charging without voltage spikes).",
+      "If DTC 33-2 returns after clearing and battery/wiring are sound, the ECM internal memory is faulty."
+    ],
+    "solutions": [
+      "Replace the ECM with a known-good unit and re-register/pair Smart Key ECM ID as required."
+    ],
+    "difficulty": "advanced",
+    "tools": ["OBD2 / Honda 6-pin diagnostic scanner", "Digital multimeter", "Smart Key registration tools (if replacing ECM)"],
+    "warnings": [
+      "Replacing an ECM on a Honda SMART Key scooter requires matching/registering the ECM ID with the Smart Control Unit.",
+      "Turn ignition off before disconnecting the ECM connector."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["33-2", "33", "p062f", "eeprom", "ecm", "ecu", "pcx160", "pgm-fi", "mil"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023", "src-bikestudio-pgmfi"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-52-1",
+    "code": "52-1",
+    "title": "CKP Sensor Circuit Malfunction (P0335)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 5 long blinks (1.3s) and 2 short blinks (0.3s). Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Crankshaft Position (CKP) sensor signal missing or malfunctioning. Engine will not start when this fault is active.",
+    "symptoms": [
+      "Engine cranks or fails to start (no spark, no fuel injection)",
+      "Engine stalls abruptly while riding",
+      "MIL (Check Engine Light) remains illuminated"
+    ],
+    "possibleCauses": [
+      "Loose, oxidized, or burnt 6P black CKP sensor connector",
+      "Open or shorted wiring (Bu/Y, Br/Bl, Bu/G) between CKP sensor and ECM 39P connector",
+      "Faulty CKP Hall sensor assembly on the ACG stator or metal debris interfering with pickup"
+    ],
+    "diagnosticSteps": [
+      "Inspect the black 6P CKP connector for loose pins, oxidation, or heat damage.",
+      "With ignition OFF, disconnect the 6P CKP connector and ECM 39P connector and check continuity (< 1 Ohm) and insulation to ground on Bu/Y, Br/Bl, and Bu/G wires.",
+      "Check CKP power/ground and Hall sensor signal pulses, and inspect stator/rotor for metal filings."
+    ],
+    "solutions": [
+      "Clean, repair, or replace corroded 6P CKP connector or broken harness wires.",
+      "Replace the CKP sensor / stator assembly if wiring passes all checks."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Flywheel puller (if replacing stator)", "Basic hand tools"],
+    "warnings": ["Turn ignition off before disconnecting the CKP or ECM connectors."],
+    "relatedProblemIds": [],
+    "keywords": ["52-1", "52", "p0335", "ckp", "crankshaft position", "pulser", "no start", "pcx160", "pgm-fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-52-2",
+    "code": "52-2",
+    "title": "Alternator / CKP Sensor (U/V/W Phases) Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 5 long blinks (1.3s) and 2 short blinks (0.3s). Sub-code requires OBD2/HDS/MCS scan tool.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Malfunction in the ACG starter/alternator U/V/W phase circuit or integrated CKP phase synchronization. Engine cannot be started.",
+    "symptoms": [
+      "Integrated ACG electric starter fails to crank or engine does not start",
+      "Battery charging failure",
+      "MIL (Check Engine Light) remains illuminated"
+    ],
+    "possibleCauses": [
+      "Loose, melted, or corroded 3P/6P stator-to-ECM connectors",
+      "Open or shorted U/V/W phase wires (W/R, W/Bu, W/Bl) between stator and ECM",
+      "Faulty stator coil or internal Hall sensors in the ACG assembly"
+    ],
+    "diagnosticSteps": [
+      "Inspect the stator/ACG connectors for melted housings or poor pin contact (a common high-current point).",
+      "With ignition OFF, test continuity of phase lines W/R, W/Bu, and W/Bl between stator connector and ECM.",
+      "Check phase windings for short to engine block ground and measure phase-to-phase resistance."
+    ],
+    "solutions": [
+      "Repair damaged phase wiring or replace melted connector terminals.",
+      "Replace the ACG stator/CKP assembly if windings or internal sensors fail tests."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Flywheel puller", "Basic hand tools"],
+    "warnings": [
+      "Disconnect battery negative terminal before servicing high-current ACG starter/stator leads.",
+      "Turn ignition off before disconnecting ECM connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["52-2", "52", "ckp", "acg", "stator", "alternator", "u v w", "no start", "pcx160", "pgm-fi"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-bpr-pcx160", "src-topmanuais-pcx160-2023"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-66-1",
+    "code": "66-1",
+    "title": "Rear Wheel Speed Signal (RVW) Malfunction (ABS / RoadSync)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 6 long blinks (1.3s) and 6 short blinks (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "No rear wheel speed signal (RVW) received by the ECM from the ABS modulator / rear wheel speed sensor (applicable to ABS / RoadSync variants equipped with HSTC).",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "HSTC (Traction Control) indicator stays on or HSTC is disabled",
+      "Idling Stop System (ISS) disabled",
+      "Engine operates normally"
+    ],
+    "possibleCauses": [
+      "Open or short circuit in the RVW signal wire (Bu/Bl) between ABS modulator and ECM",
+      "Loose or corroded rear wheel speed sensor connector or ABS modulator connector",
+      "Damaged rear wheel speed sensor or bent/dirty rear pulser ring (e.g., after tire change)",
+      "Faulty ABS modulator"
+    ],
+    "diagnosticSteps": [
+      "Check if an ABS DTC is also stored via the ABS indicator.",
+      "Inspect the rear wheel speed sensor, pulser ring, and ABS modulator connector for physical damage, metallic debris, or bent teeth.",
+      "Check continuity and shorts on the RVW wire (Bu/Bl) between the ABS modulator and ECM."
+    ],
+    "solutions": [
+      "Clean or replace a damaged rear pulser ring or rear wheel speed sensor; check sensor air gap.",
+      "Repair open/shorted RVW wiring between ABS modulator and ECM.",
+      "Replace ABS modulator if wiring and sensor test normal."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Feeler gauge", "Basic hand tools"],
+    "warnings": [
+      "Applicable only to variants equipped with ABS/HSTC and rear wheel speed sensor (e.g., RoadSync / ABS).",
+      "HSTC traction control is disabled while this code is active."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["66-1", "66", "rvw", "rear wheel speed", "hstc", "traction control", "abs", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-ecu-pcx160", "src-henduino", "src-honda-sh150"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-67-1",
+    "code": "67-1",
+    "title": "Front Wheel Speed Signal (FVW) Malfunction (ABS / RoadSync)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 6 long blinks (1.3s) and 7 short blinks (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "No front wheel speed signal (FVW) received by the ECM from the ABS modulator / front wheel speed sensor (applicable to ABS / RoadSync variants).",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "ABS warning light illuminates and ABS/HSTC are disabled",
+      "Idling Stop System (ISS) disabled",
+      "Speedometer may not read on ABS-equipped models"
+    ],
+    "possibleCauses": [
+      "Loose or poor contact at the front wheel speed sensor connector or ABS modulator connector",
+      "Open or short circuit in the FVW wire (Bu/Y or Lb/W depending on harness) between ABS modulator and ECM",
+      "Incorrect air gap (out of 0.57–1.08 mm spec), dirty/bent front pulser ring, or faulty front ABS sensor",
+      "Faulty ABS modulator"
+    ],
+    "diagnosticSteps": [
+      "Visually inspect the front wheel speed sensor and pulser ring for bent teeth, iron filings, or damage from tire/brake service.",
+      "Measure the air gap between caliper bracket/sensor and pulser ring (spec: 0.57–1.08 mm).",
+      "Check continuity and shorts in the FVW signal wire between the ABS modulator and ECM, and inspect the front wheel speed sensor circuit."
+    ],
+    "solutions": [
+      "Clean debris from pulser ring/sensor or replace bent pulser ring/damaged sensor.",
+      "Correct caliper bracket/sensor mounting to restore proper air gap.",
+      "Repair wiring between sensor, ABS modulator, and ECM."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "Feeler gauge", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools"],
+    "warnings": [
+      "Applicable only to ABS / RoadSync variants equipped with front ABS wheel speed sensor.",
+      "ABS and HSTC will be disabled while this fault is active."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["67-1", "67", "fvw", "front wheel speed", "abs", "hstc", "roadsync", "pcx160", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-bpr-pcx160", "src-ahm-mil", "src-topmanuais-pcx160-2023", "src-ecu-pcx160"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-86-1",
+    "code": "86-1",
+    "title": "Combination Meter / Speedometer Serial Communication Malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 8 long blinks (1.3s) and 6 short blinks (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Serial communication error (TXD/RXD line) between the ECM and the combination meter (speedometer/TFT/LCD instrument cluster).",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Erratic, blank, or non-updating speedometer/odometer/fuel consumption display",
+      "Fault often triggered alongside low battery voltage during cranking"
+    ],
+    "possibleCauses": [
+      "Weak/aging battery or loose battery terminals causing voltage drop during startup",
+      "Loose, pinched, or corroded combination meter multi-pin connector",
+      "Open or short circuit in the serial communication wire (M-TXD/RXD) between ECM and meter",
+      "Faulty combination meter"
+    ],
+    "diagnosticSteps": [
+      "Test battery resting voltage (should be >= 12.4 V; fully charged >= 12.8 V) and clean/tighten battery terminals.",
+      "Remove front cowl/meter cover and inspect the combination meter connector and any aftermarket accessory taps for loose or pinched wires.",
+      "Check continuity and short circuits on the serial communication wire (M-TXD/RXD) between the ECM and combination meter."
+    ],
+    "solutions": [
+      "Recharge or replace a weak battery and tighten battery terminals.",
+      "Reseat the combination meter connector and repair open/shorted serial communication wiring.",
+      "Replace the combination meter if power, ground, and communication wiring are confirmed good."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Basic hand tools", "Trim removal tools"],
+    "warnings": ["Turn ignition off before disconnecting the combination meter or ECM connectors."],
+    "relatedProblemIds": [],
+    "keywords": ["86-1", "86", "speedometer", "combination meter", "serial communication", "txd", "rxd", "battery", "pcx160", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-ahm-mil", "src-henduino", "src-ecu-pcx160"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-dtc-91-1",
+    "code": "91-1",
+    "title": "Ignition Coil Primary Circuit Malfunction (P0351)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "MIL stays solid ON during normal riding; when DLC/SCS terminals are shorted, MIL flashes 9 long blinks (1.3s) and 1 short blink (0.3s).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Malfunction detected in the ignition coil primary winding or its control/power circuit.",
+    "symptoms": [
+      "MIL (Check Engine Light) remains illuminated",
+      "Engine cranks but will not start, or misfires and dies while riding",
+      "No spark at the spark plug"
+    ],
+    "possibleCauses": [
+      "Loose or corroded spade/plug connectors on the ignition coil",
+      "Open or short circuit in the ignition coil primary wire (Y/Bu to ECM or Bl/W 12V feed)",
+      "Faulty ignition coil"
+    ],
+    "diagnosticSteps": [
+      "Inspect the ignition coil primary terminals and spark plug cap for loose fit, oxidation, or moisture.",
+      "Verify 12 V power on the Bl/W wire with ignition ON.",
+      "Test continuity of the trigger wire (Y/Bu) to the ECM and measure ignition coil primary resistance."
+    ],
+    "solutions": [
+      "Clean and tighten loose ignition coil terminals or repair broken primary wiring.",
+      "Replace the ignition coil if primary resistance or output is out of specification."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "OBD2 / Honda 6-pin diagnostic scanner or SCS jumper wire", "Spark plug wrench", "Basic hand tools"],
+    "warnings": [
+      "High voltage is present in the ignition secondary circuit; do not touch coil lead or plug cap while cranking.",
+      "Turn ignition off before disconnecting connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["91-1", "91", "p0351", "ignition coil", "primary circuit", "no spark", "no start", "pcx160", "mil"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-ahm-mil", "src-bikestudio-pgmfi", "src-ecu-pcx160"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-1-1",
+    "code": "ABS 1-1",
+    "title": "Front Wheel Speed Sensor Circuit Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 1 slow blink, pause, 1 fast blink.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Electrical open or short circuit detected in the front wheel speed sensor or its wiring during pre-start or ordinary self-diagnosis (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator remains illuminated continuously",
+      "ABS function is disabled (normal hydraulic braking remains available)",
+      "HSTC traction control may be disabled"
+    ],
+    "possibleCauses": [
+      "Disconnected, loose, or oxidized front wheel speed sensor connector",
+      "Cut, pinched, or shorted front wheel speed sensor harness wire",
+      "Faulty front wheel speed sensor"
+    ],
+    "diagnosticSteps": [
+      "Inspect the front wheel speed sensor cable along the front fork for pinch points or damage.",
+      "Check the sensor connector for moisture or bent pins.",
+      "Check wiring continuity between the sensor connector and the ABS modulator."
+    ],
+    "solutions": [
+      "Repair damaged sensor wiring or clean/reseat connector.",
+      "Replace the front wheel speed sensor and erase ABS DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["SCS short connector / jumper wire", "Digital multimeter", "Basic hand tools"],
+    "warnings": [
+      "Applicable only to ABS / RoadSync variants.",
+      "ABS anti-lock protection is inactive while the ABS warning indicator is lit."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "1-1", "front wheel speed sensor", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-1-2",
+    "code": "ABS 1-2",
+    "title": "Front Wheel Speed Sensor Signal / Interference Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 1 slow blink, pause, 2 fast blinks.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Front wheel speed sensor signal dropout, excessive air gap, or electromagnetic interference detected during riding (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator turns on while riding",
+      "ABS function is disabled (conventional braking remains functional)"
+    ],
+    "possibleCauses": [
+      "Incorrect air gap between front wheel speed sensor and pulser ring (spec: 0.57–1.08 mm)",
+      "Metallic debris or mud on the sensor tip or pulser ring",
+      "Electromagnetic interference or intermittent wiring fault",
+      "Faulty front wheel speed sensor"
+    ],
+    "diagnosticSteps": [
+      "Check the air gap between front wheel speed sensor / caliper bracket and pulser ring using a feeler gauge (0.57–1.08 mm).",
+      "Inspect the front sensor and pulser ring for iron filings, dirt, or wobble.",
+      "Inspect harness routing for proximity to high-voltage ignition or aftermarket electrical accessories."
+    ],
+    "solutions": [
+      "Clean sensor and pulser ring, and correct mounting/air gap.",
+      "Replace damaged sensor or bent caliper bracket/pulser ring, then clear ABS DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Feeler gauge", "SCS short connector / jumper wire", "Digital multimeter", "Basic hand tools"],
+    "warnings": ["Applicable only to ABS / RoadSync variants. ABS is disabled while warning light is ON."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "1-2", "front wheel speed sensor", "air gap", "pulser ring", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020", "src-topmanuais-pcx160-2023"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-1-3",
+    "code": "ABS 1-3",
+    "title": "Rear Wheel Speed Sensor Circuit Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 1 slow blink, pause, 3 fast blinks.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Electrical open or short circuit detected in the rear wheel speed sensor circuit wired to the ABS modulator for speed comparison / HSTC (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator illuminates continuously",
+      "ABS and HSTC functions are disabled"
+    ],
+    "possibleCauses": [
+      "Disconnected or damaged rear wheel speed sensor connector",
+      "Broken or shorted rear wheel speed sensor wire",
+      "Faulty rear wheel speed sensor"
+    ],
+    "diagnosticSteps": [
+      "Inspect rear wheel speed sensor routing along the swingarm/exhaust area for damage (especially after rear tire removal).",
+      "Check connector seating and test continuity to the ABS modulator."
+    ],
+    "solutions": [
+      "Repair damaged wiring or replace faulty rear wheel speed sensor.",
+      "Clear ABS DTCs and test-ride above 10 km/h."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["SCS short connector / jumper wire", "Digital multimeter", "Basic hand tools"],
+    "warnings": ["Applicable only to ABS / RoadSync variants. ABS and HSTC are disabled while fault is active."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "1-3", "rear wheel speed sensor", "hstc", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020", "src-ecu-pcx160"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-1-4",
+    "code": "ABS 1-4",
+    "title": "Rear Wheel Speed Sensor / Pulser Ring Interference (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 1 slow blink, pause, 4 fast blinks.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Irregular rear wheel speed sensor signal caused by air gap, pulser ring fault, or electromagnetic interference (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator comes on while riding",
+      "ABS and HSTC functions disabled"
+    ],
+    "possibleCauses": [
+      "Dirty or damaged rear pulser ring",
+      "Incorrect rear sensor air gap",
+      "Electromagnetic interference or faulty rear wheel speed sensor"
+    ],
+    "diagnosticSteps": [
+      "Clean and inspect the rear pulser ring and sensor tip for iron particles or bent slots.",
+      "Verify sensor mounting and air gap per service manual."
+    ],
+    "solutions": [
+      "Clean or replace bent rear pulser ring or sensor and clear ABS DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Feeler gauge", "SCS short connector / jumper wire", "Basic hand tools"],
+    "warnings": ["Applicable only to ABS / RoadSync variants."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "1-4", "rear wheel speed sensor", "pulser ring", "hstc", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020", "src-ecu-pcx160"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-2-1",
+    "code": "ABS 2-1",
+    "title": "Front Pulser Ring Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 2 slow blinks, pause, 1 fast blink.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Missing or erratic pulse pattern detected from the front ABS pulser ring while riding (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator illuminates while riding",
+      "ABS function disabled"
+    ],
+    "possibleCauses": [
+      "Bent, cracked, or missing teeth on the front pulser ring",
+      "Incorrect front wheel speed sensor installation or loose wheel/axle hardware",
+      "Related front sensor wiring issue"
+    ],
+    "diagnosticSteps": [
+      "Inspect the entire circumference of the front pulser ring for bent, clogged, or missing teeth.",
+      "Check front wheel bearings/axle play and sensor mounting security."
+    ],
+    "solutions": [
+      "Clean or replace the damaged front pulser ring and clear ABS DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["SCS short connector / jumper wire", "Feeler gauge", "Basic hand tools"],
+    "warnings": ["Applicable only to ABS / RoadSync variants. Always verify pulser ring alignment after tire changes."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "2-1", "front pulser ring", "tone ring", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-2-3",
+    "code": "ABS 2-3",
+    "title": "Rear Pulser Ring Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 2 slow blinks, pause, 3 fast blinks.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Missing or erratic pulse pattern detected from the rear pulser ring while riding (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator illuminates while riding",
+      "ABS and HSTC functions disabled"
+    ],
+    "possibleCauses": [
+      "Bent, clogged, or damaged rear pulser ring (commonly damaged during rear wheel removal)",
+      "Loose rear wheel speed sensor or related wiring fault"
+    ],
+    "diagnosticSteps": [
+      "Inspect the rear pulser ring teeth for warping, dents, or debris.",
+      "Check rear sensor air gap and wiring continuity."
+    ],
+    "solutions": [
+      "Clean or replace the rear pulser ring and clear ABS DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["SCS short connector / jumper wire", "Feeler gauge", "Basic hand tools"],
+    "warnings": ["Applicable only to ABS / RoadSync variants."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "2-3", "rear pulser ring", "tone ring", "hstc", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020", "src-ecu-pcx160"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-3-1",
+    "code": "ABS 3-1",
+    "title": "ABS Modulator Front Solenoid Valve Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 3 slow blinks, pause, 1 fast blink (or 3-2 for second valve).",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Internal solenoid valve (intake/exhaust valve) malfunction inside the single-channel front ABS modulator (covers codes 3-1 and 3-2).",
+    "symptoms": [
+      "ABS warning indicator remains illuminated",
+      "ABS modulation disabled (standard braking still works)"
+    ],
+    "possibleCauses": [
+      "Internal failure of the ABS modulator solenoid valve",
+      "Contaminated or degraded brake fluid affecting modulator valves",
+      "Related ABS modulator power/ground issue"
+    ],
+    "diagnosticSteps": [
+      "Verify ABS fuses and modulator power/ground connections.",
+      "Erase DTC, test-ride above 30 km/h, and recheck if DTC 3-1 or 3-2 returns."
+    ],
+    "solutions": [
+      "Replace the ABS modulator assembly if DTC 3-1 / 3-2 persists after clearing, then flush and bleed brake fluid (DOT 3 or DOT 4)."
+    ],
+    "difficulty": "advanced",
+    "tools": ["SCS short connector / jumper wire", "Digital multimeter", "Brake bleeding kit", "Basic hand tools"],
+    "warnings": [
+      "Applicable only to ABS / RoadSync variants.",
+      "Do not disassemble the ABS modulator unit; replace as an assembly."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "3-1", "3-2", "solenoid valve", "abs modulator", "roadsync", "pcx160"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-4-1",
+    "code": "ABS 4-1",
+    "title": "Front Wheel Lock Detected (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 4 slow blinks, pause, 1 fast blink.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Front wheel lock condition detected relative to rear wheel speed during riding conditions (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator turns on while riding",
+      "ABS function disabled until ignition is cycled or fault cleared"
+    ],
+    "possibleCauses": [
+      "Riding condition causing prolonged wheel speed mismatch (e.g., spinning rear wheel on center stand while front wheel is stationary)",
+      "Front brake binding/dragging",
+      "Front wheel speed sensor or pulser ring anomaly"
+    ],
+    "diagnosticSteps": [
+      "Confirm whether the rear wheel was spun on the center stand with ignition ON.",
+      "Inspect front brake caliper for drag and check front wheel speed sensor air gap.",
+      "Erase DTC and test-ride on dry pavement."
+    ],
+    "solutions": [
+      "Clear stored DTC if triggered by center-stand wheel spin.",
+      "Service dragging front brake or sensor/pulser issue if code returns on road test."
+    ],
+    "difficulty": "beginner",
+    "tools": ["SCS short connector / jumper wire", "Basic hand tools"],
+    "warnings": ["Running the engine on the center stand with ignition ON can trigger ABS/HSTC wheel-speed mismatch codes."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "4-1", "front wheel lock", "center stand", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-4-2",
+    "code": "ABS 4-2",
+    "title": "Front Wheel Lock / Wheelie Condition Detected (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 4 slow blinks, pause, 2 fast blinks.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Abnormal front-to-rear wheel speed difference detected due to front wheel lift (wheelie) or unusual riding condition (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator turns on while riding",
+      "ABS function disabled"
+    ],
+    "possibleCauses": [
+      "Front wheel lifted off the ground (wheelie) or spinning rear wheel while stationary",
+      "Intermittent front wheel speed sensor signal"
+    ],
+    "diagnosticSteps": [
+      "Erase DTC and test-ride normally above 30 km/h.",
+      "If code recurs under normal riding, inspect front wheel speed sensor and pulser ring."
+    ],
+    "solutions": [
+      "Clear DTC if caused by temporary riding condition; service front sensor/pulser ring if persistent."
+    ],
+    "difficulty": "beginner",
+    "tools": ["SCS short connector / jumper wire"],
+    "warnings": ["Applicable only to ABS / RoadSync variants."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "4-2", "wheelie", "front wheel lock", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-4-3",
+    "code": "ABS 4-3",
+    "title": "Rear Wheel Lock Detected (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 4 slow blinks, pause, 3 fast blinks.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Rear wheel lock or prolonged zero-speed reading on the rear wheel while front wheel is rolling (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator turns on while riding",
+      "ABS and HSTC functions disabled"
+    ],
+    "possibleCauses": [
+      "Prolonged rear wheel lockup during hard braking on slippery surfaces",
+      "Dragging rear brake caliper",
+      "Rear wheel speed sensor or pulser ring dropout"
+    ],
+    "diagnosticSteps": [
+      "Check rear brake for dragging or binding.",
+      "Inspect rear wheel speed sensor and pulser ring, then clear DTC and test-ride."
+    ],
+    "solutions": [
+      "Service dragging rear brake or rear wheel speed sensor if fault recurs after clearing."
+    ],
+    "difficulty": "beginner",
+    "tools": ["SCS short connector / jumper wire", "Basic hand tools"],
+    "warnings": ["Applicable only to ABS / RoadSync variants."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "4-3", "rear wheel lock", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-5-1",
+    "code": "ABS 5-1",
+    "title": "ABS Pump Motor Lock / Circuit Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 5 slow blinks, pause, 1 fast blink.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "ABS modulator pump motor failed to spin, seized, or lost power supply (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator illuminates continuously",
+      "ABS function disabled"
+    ],
+    "possibleCauses": [
+      "Blown ABS MOTOR fuse (30A)",
+      "Open or short in the ABS pump motor power/ground wiring",
+      "Internal pump motor seizure or failure inside the ABS modulator"
+    ],
+    "diagnosticSteps": [
+      "Inspect the 30A ABS MOTOR fuse in the fuse box.",
+      "Check battery voltage and continuity on the ABS modulator motor power and ground pins.",
+      "Clear DTC, test-ride above 30 km/h, and recheck."
+    ],
+    "solutions": [
+      "Replace blown 30A ABS MOTOR fuse and repair any short circuit in the harness.",
+      "Replace the ABS modulator assembly if power/ground/fuses are good and DTC 5-1 returns."
+    ],
+    "difficulty": "advanced",
+    "tools": ["SCS short connector / jumper wire", "Digital multimeter", "Brake bleeding kit", "Basic hand tools"],
+    "warnings": [
+      "Applicable only to ABS / RoadSync variants.",
+      "Bleed hydraulic brakes thoroughly with DOT 3 or DOT 4 fluid if the ABS modulator is replaced."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "5-1", "pump motor", "30a fuse", "abs modulator", "roadsync", "pcx160"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-5-4",
+    "code": "ABS 5-4",
+    "title": "ABS Fail-Safe Relay Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 5 slow blinks, pause, 4 fast blinks.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Malfunction in the ABS modulator fail-safe relay circuit or power feed (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator remains illuminated",
+      "ABS function disabled"
+    ],
+    "possibleCauses": [
+      "Blown ABS FAIL SAFE / solenoid fuse (30A)",
+      "Open or poor contact in the ABS modulator power/fail-safe circuit",
+      "Internal fail-safe relay failure inside the ABS modulator"
+    ],
+    "diagnosticSteps": [
+      "Check the 30A ABS FAIL SAFE fuse and modulator connector terminals.",
+      "Measure power supply voltage at the ABS modulator connector.",
+      "Clear DTC and test-ride to see if DTC 5-4 recurs."
+    ],
+    "solutions": [
+      "Replace blown fuse or repair damaged wiring to the ABS modulator.",
+      "Replace the ABS modulator assembly if fuses and external wiring test normal."
+    ],
+    "difficulty": "advanced",
+    "tools": ["SCS short connector / jumper wire", "Digital multimeter", "Brake bleeding kit", "Basic hand tools"],
+    "warnings": ["Applicable only to ABS / RoadSync variants."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "5-4", "fail-safe relay", "abs modulator", "roadsync", "pcx160"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-6-1",
+    "code": "ABS 6-1",
+    "title": "ABS Power Circuit Low Voltage (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 6 slow blinks, pause, 1 fast blink.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Input power supply voltage to the ABS control unit / modulator dropped below the operating threshold (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator illuminates continuously",
+      "ABS and HSTC functions may be disabled",
+      "Often accompanied by sluggish cranking or battery warning indicator"
+    ],
+    "possibleCauses": [
+      "Weak, discharged, or failing 12V 5Ah battery",
+      "Loose or corroded battery terminals",
+      "Blown or corroded ABS ECU / Main fuse (10A / 7.5A depending on fuse box layout) or high resistance in power/ground wiring",
+      "Charging system undercharging"
+    ],
+    "diagnosticSteps": [
+      "Test battery resting voltage (>= 12.4 V) and charging voltage at ~5,000 rpm.",
+      "Clean and tighten battery terminals and inspect ABS ECU fuse.",
+      "Verify battery voltage reaches the ABS modulator connector without excessive voltage drop."
+    ],
+    "solutions": [
+      "Charge or replace the 12V battery and tighten terminals.",
+      "Repair corroded fuse contacts or high-resistance power/ground leads, then clear ABS DTCs."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Digital multimeter", "SCS short connector / jumper wire", "Basic hand tools"],
+    "warnings": ["Applicable only to ABS / RoadSync variants."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "6-1", "low voltage", "battery", "hstc", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-6-2",
+    "code": "ABS 6-2",
+    "title": "ABS Power Circuit High Voltage (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 6 slow blinks, pause, 2 fast blinks.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Input power supply voltage to the ABS control unit / modulator exceeded the maximum operating limit (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator illuminates continuously",
+      "ABS function disabled"
+    ],
+    "possibleCauses": [
+      "Faulty voltage regulator/rectifier or ECM charging regulation causing overcharging",
+      "Improper jump-starting with a higher-voltage external source"
+    ],
+    "diagnosticSteps": [
+      "Measure battery charging voltage across terminals with engine running at ~5,000 rpm.",
+      "Inspect charging system / ECM regulator circuit if voltage exceeds ~15.5 V.",
+      "Clear ABS DTC and retest."
+    ],
+    "solutions": [
+      "Repair charging system over-voltage issue before clearing ABS DTC.",
+      "Replace ABS modulator only if damaged by over-voltage and fault persists with normal voltage."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Digital multimeter", "SCS short connector / jumper wire", "Basic hand tools"],
+    "warnings": ["Do not jump-start the scooter from a running automobile or >12V charger."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "6-2", "high voltage", "overcharging", "roadsync", "pcx160"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-7-1",
+    "code": "ABS 7-1",
+    "title": "Tire / Wheel Size Mismatch Detected (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 7 slow blinks, pause, 1 fast blink.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "ABS control unit detected an abnormal front-to-rear wheel speed ratio caused by incorrect tire size, incorrect tire pressure, or wrong pulser ring tooth count (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator turns on after riding above ~10–30 km/h",
+      "ABS and HSTC functions disabled"
+    ],
+    "possibleCauses": [
+      "Non-standard front or rear tire sizes installed (standard: front 110/70-14, rear 130/70-13)",
+      "Severely underinflated or overinflated tire changing rolling circumference",
+      "Wrong aftermarket pulser ring installed"
+    ],
+    "diagnosticSteps": [
+      "Verify front tire is 110/70-14 and rear tire is 130/70-13 and check cold tire pressures.",
+      "Confirm OEM-spec front and rear pulser rings are installed.",
+      "Clear ABS DTC and test-ride."
+    ],
+    "solutions": [
+      "Adjust tire pressures to specification or replace mismatched tires/pulser rings with OEM sizes.",
+      "Clear ABS DTCs after correction."
+    ],
+    "difficulty": "beginner",
+    "tools": ["Tire pressure gauge", "SCS short connector / jumper wire"],
+    "warnings": ["Aftermarket rims or oversized/undersized tire profiles can disable ABS and HSTC."],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "7-1", "tire size", "wheel size", "hstc", "roadsync", "pcx160"],
+    "mechanicAdvised": false,
+    "sourceIds": ["src-honda-abs-2020"],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-pcx160-abs-8-1",
+    "code": "ABS 8-1",
+    "title": "ABS Control Unit Internal Malfunction (ABS / RoadSync)",
+    "system": "Anti-Lock Brake System (ABS)",
+    "blinkPattern": "ABS indicator stays ON during riding; with SCS short connected, ABS indicator flashes 8 slow blinks, pause, 1 fast blink.",
+    "motorcycleIds": ["honda-pcx160"],
+    "description": "Internal self-diagnostic failure of the ABS control unit inside the ABS modulator assembly (RoadSync / ABS models only).",
+    "symptoms": [
+      "ABS warning indicator illuminates continuously",
+      "ABS function disabled (normal braking continues to work)"
+    ],
+    "possibleCauses": [
+      "Internal electronics failure in the ABS modulator control unit",
+      "Unstable power or ground supply causing internal processor fault"
+    ],
+    "diagnosticSteps": [
+      "Verify battery condition, ABS fuses, and modulator power/ground connections.",
+      "Erase DTC, test-ride the scooter above 30 km/h, and recheck DTC.",
+      "If DTC 8-1 is indicated again with good power/ground, the ABS modulator is faulty."
+    ],
+    "solutions": [
+      "Replace the ABS modulator assembly, bleed hydraulic brake lines (DOT 3 or DOT 4), and clear DTCs."
+    ],
+    "difficulty": "advanced",
+    "tools": ["SCS short connector / jumper wire", "Digital multimeter", "Brake bleeding kit", "Basic hand tools"],
+    "warnings": [
+      "Applicable only to ABS / RoadSync variants.",
+      "Do not attempt to open or repair the sealed ABS modulator electronics."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["abs", "8-1", "abs control unit", "abs modulator", "roadsync", "pcx160"],
+    "mechanicAdvised": true,
+    "sourceIds": ["src-honda-abs-2020", "src-honda-pcx-abs"],
+    "reviewStatus": "draft"
+  }
+]

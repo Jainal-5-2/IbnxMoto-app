@@ -27,6 +27,7 @@ export default function SettingsScreen() {
           Reference check: {issues.length ? `${issues.length} problem(s) found` : 'all links between records are valid'}
         </Text>
         {issues.map((i, k) => <Text key={k} style={type.caption}>- {i}</Text>)}
+        <Text style={type.body}>{stats.errorCodes} error codes ({stats.draftErrorCodes} draft)</Text>
       </Card>
       <SectionHeader title="Privacy" />
       <Text style={type.body}>Favorites and recently viewed items are stored only on this device.</Text>

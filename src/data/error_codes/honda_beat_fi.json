@@ -1,0 +1,338 @@
+[
+  {
+    "id": "honda-beat-fi-dtc-07",
+    "code": "7",
+    "title": "Engine Oil Temperature (EOT) Sensor Circuit Malfunction (DTC 7-1 / 7-2)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "7 short blinks (approx. 0.3–0.4 sec each)",
+    "motorcycleIds": ["honda-beat-fi"],
+    "description": "The ECM detected an out-of-range voltage in the Engine Oil Temperature (EOT) sensor circuit. On scan tools, this corresponds to DTC 7-1 (low voltage) or DTC 7-2 (high voltage). Because the BeAT Fi uses an air-cooled eSP engine, it monitors engine oil temperature via an EOT sensor rather than a liquid coolant (ECT) sensor.",
+    "symptoms": [
+      "Hard starting when the engine is cold or at low ambient temperatures",
+      "Rough idling or stuttering (brebet) during warm-up or when hot",
+      "Increased fuel consumption due to the ECM substituting a pre-programmed fail-safe temperature value",
+      "MIL stays on or blinks 7 short flashes"
+    ],
+    "possibleCauses": [
+      "Loose, corroded, or poorly seated 2P (Black) EOT sensor connector or 33P (Black) ECM connector",
+      "Open or short circuit in the wiring harness between the EOT sensor and ECM (DTC 7-1/7-2)",
+      "Faulty EOT sensor",
+      "Faulty ECM (rare)"
+    ],
+    "diagnosticSteps": [
+      "Turn ignition OFF and inspect the 2P (Black) EOT sensor connector and 33P (Black) ECM connector for loose terminals, moisture, or corrosion, then recheck the MIL blink code.",
+      "Disconnect the 2P (Black) EOT sensor connector, turn ignition ON, and measure input voltage across the harness-side connector terminals (standard: 4.75–5.25 V).",
+      "If input voltage is out of spec, check the EOT harness wires between the 2P sensor connector and 33P ECM connector for open circuits or shorts to ground.",
+      "Measure EOT sensor resistance across the sensor terminals (standard: 2.5–2.8 kΩ at 20°C).",
+      "Clear stored DTCs via the DLC/SCS connector or scan tool after repair and verify the MIL turns off."
+    ],
+    "solutions": [
+      "Clean, dry, and reseat the 2P EOT sensor connector and 33P ECM connector.",
+      "Repair any broken, pinched, or shorted wiring between the EOT sensor and ECM.",
+      "Replace the EOT sensor if resistance or live scan-tool readings are outside specification, then clear DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Digital multimeter",
+      "SCS / DLC short connector (or jumper wire)",
+      "Honda diagnostic scan tool (MCS / HDS / compatible scanner, optional for 7-1/7-2 readout)",
+      "Basic hand tools"
+    ],
+    "warnings": [
+      "Turn ignition OFF before disconnecting the EOT sensor or 33P ECM connector.",
+      "Allow the engine and exhaust area to cool before touching or removing the EOT sensor."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["7", "07", "7-1", "7-2", "eot", "engine oil temperature", "sensor suhu", "fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-beat-fi-dtc-08",
+    "code": "8",
+    "title": "Throttle Position (TP) Sensor Circuit Malfunction (DTC 8-1 / 8-2)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "8 short blinks (approx. 0.3–0.4 sec each)",
+    "motorcycleIds": ["honda-beat-fi"],
+    "description": "The ECM detected an abnormal voltage from the Throttle Position (TP) sensor mounted on the throttle body. On scan tools, this corresponds to DTC 8-1 (low voltage) or DTC 8-2 (high voltage). Under fail-safe mode, the ECM substitutes a fixed 0° throttle value.",
+    "symptoms": [
+      "Poor throttle response and sluggish acceleration",
+      "Engine hesitation, sputtering, or bogging under throttle",
+      "Unstable idle or frequent stalling",
+      "Excessive fuel consumption"
+    ],
+    "possibleCauses": [
+      "Loose, dirty, or damaged 3P (Black) TP sensor connector or 33P (Black) ECM connector",
+      "Open or shorted wiring between the TP sensor and ECM (DTC 8-1/8-2)",
+      "Worn or faulty TP sensor (resistance track dead spots or non-linear voltage sweep)",
+      "Faulty ECM (rare)"
+    ],
+    "diagnosticSteps": [
+      "Turn ignition OFF and inspect the 3P (Black) TP sensor connector on the throttle body and 33P (Black) ECM connector for loose pins or damage, then recheck MIL blinks.",
+      "Disconnect the 3P (Black) TP sensor connector, turn ignition ON, and verify TP sensor power supply voltage on the harness side (standard: 4.75–5.25 V).",
+      "Check continuity and check for shorts to ground on the TP sensor ground and signal wires between the 3P connector and 33P ECM connector.",
+      "If using a scan tool, monitor live TP voltage while smoothly twisting the throttle from fully closed to fully open to check for dropouts or stuck values.",
+      "After repair or replacement, clear DTCs and perform the TP sensor / ECM initialization reset procedure."
+    ],
+    "solutions": [
+      "Clean and secure the 3P TP sensor connector and repair any damaged harness wires.",
+      "Replace the TP sensor (or throttle body assembly if serviced as a unit) if voltage sweep is erratic or out of specification.",
+      "Perform the ECM / TP sensor reset procedure after replacing the TP sensor or throttle body."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Digital multimeter",
+      "SCS / DLC short connector (or jumper wire)",
+      "Honda diagnostic scan tool (MCS / HDS / compatible scanner, optional for 8-1/8-2 readout)",
+      "Basic hand tools"
+    ],
+    "warnings": [
+      "Turn ignition OFF before disconnecting the TP sensor or ECM connectors.",
+      "Do not force or misalign the TP sensor on the throttle shaft; perform TP/ECM initialization after replacement."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["8", "08", "8-1", "8-2", "tp", "tps", "throttle position", "brebet", "fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-beat-fi-dtc-11",
+    "code": "11",
+    "title": "Vehicle Speed (VS) Sensor Signal Malfunction (DTC 11-1)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "1 long blink (approx. 1.3 sec), 1 short blink (approx. 0.3–0.4 sec)",
+    "motorcycleIds": ["honda-beat-fi"],
+    "description": "The ECM detected no speed pulse signal from the Vehicle Speed (VS) sensor (DTC 11-1). Applies to BeAT Fi (eSP) models equipped with an electronic speed sensor; earlier cable-driven speedometer models do not use this sensor.",
+    "symptoms": [
+      "Engine continues to run normally",
+      "Speedometer stays at 0 km/h or reads erratically, and odometer stops counting",
+      "Idling Stop System (ISS) stops operating (on ISS-equipped variants)"
+    ],
+    "possibleCauses": [
+      "Loose, dirty, or corroded 3P (Black) VS sensor connector",
+      "Pinched, broken, or shorted VS sensor wiring (commonly pinched near the air cleaner box / rear mount)",
+      "Faulty Vehicle Speed (VS) sensor",
+      "Incorrectly installed ECM (e.g., an eSP/VS-equipped ECM installed on a non-VS harness) or faulty ECM"
+    ],
+    "diagnosticSteps": [
+      "Turn ignition OFF and inspect the 3P (Black) VS sensor connector and 33P (Black) ECM connector for loose contacts or moisture.",
+      "Disconnect the 3P (Black) VS sensor connector, turn ignition ON, and verify battery voltage at the VS sensor power and ground harness terminals.",
+      "Turn ignition OFF, disconnect the 33P ECM connector, and check the VS signal wire for continuity between the 3P VS connector and ECM and verify no short to ground.",
+      "Inspect the VS sensor harness routing around the air filter box and crankcase for pinched or chafed insulation.",
+      "If power, ground, and signal wiring are intact, replace the VS sensor, clear DTCs, and test-ride to confirm speedometer operation."
+    ],
+    "solutions": [
+      "Clean and firmly reconnect the 3P VS sensor connector.",
+      "Repair broken, pinched, or shorted wires in the VS sensor sub-harness.",
+      "Replace the faulty Vehicle Speed sensor and clear stored DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Digital multimeter",
+      "SCS / DLC short connector (or jumper wire)",
+      "Basic hand tools"
+    ],
+    "warnings": [
+      "Turn ignition OFF before disconnecting the VS sensor or 33P ECM connector.",
+      "Route the VS sensor harness cleanly away from the air filter housing bracket to prevent re-pinching."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["11", "11-1", "vs", "vss", "vehicle speed sensor", "speedometer", "iss", "fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-beat-fi-dtc-12",
+    "code": "12",
+    "title": "Fuel Injector Circuit Malfunction (DTC 12-1)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "1 long blink (approx. 1.3 sec), 2 short blinks (approx. 0.3–0.4 sec each)",
+    "motorcycleIds": ["honda-beat-fi"],
+    "description": "The ECM detected an open or short circuit in the fuel injector control line (DTC 12-1). As a fail-safe, the ECM disables the fuel injector, fuel pump, and ignition coil, preventing the engine from running.",
+    "symptoms": [
+      "Engine cranks (or electric starter operates) but will not start",
+      "Sudden stalling while riding, especially over bumps if a wire is fractured",
+      "No fuel pump prime buzz and no ignition spark due to ECM fail-safe shutoff"
+    ],
+    "possibleCauses": [
+      "Broken, frayed, or rodent-chewed wires right at the neck of the 2P (Black) fuel injector connector",
+      "Loose or corroded terminals at the 2P injector connector, 33P ECM connector, or starter/main relay",
+      "Open or short circuit in the injector power wire or ECM signal wire",
+      "Faulty fuel injector coil",
+      "Faulty ECM (rare)"
+    ],
+    "diagnosticSteps": [
+      "Turn ignition OFF and inspect the 2P (Black) fuel injector connector, wiring neck under the rubber boot, and 33P (Black) ECM connector for loose pins or broken wires.",
+      "Disconnect the 2P (Black) injector connector, turn ignition ON, and check for battery voltage between the injector power terminal on the harness side and ground.",
+      "Check the injector signal wire between the 2P injector connector and 33P ECM connector for open circuits or shorts to ground.",
+      "Measure resistance across the two terminals of the fuel injector itself (standard: 11–13 Ω at 20°C).",
+      "Repair any wiring faults or replace the injector if resistance is out of spec, clear DTCs, and verify the engine starts."
+    ],
+    "solutions": [
+      "Repair or re-pin broken/frayed wires at the 2P injector plug or main harness.",
+      "Clean corroded relay/connector terminals if injector power supply drops intermittently.",
+      "Replace the fuel injector if coil resistance is outside 11–13 Ω (at 20°C), then clear DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Digital multimeter",
+      "SCS / DLC short connector (or jumper wire)",
+      "Basic hand tools"
+    ],
+    "warnings": [
+      "Relieve fuel pressure and work away from sparks or open flames if removing the fuel injector.",
+      "Turn ignition OFF before disconnecting the injector or ECM connectors."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["12", "12-1", "injector", "fuel injector", "no start", "stalling", "fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-beat-fi-dtc-21",
+    "code": "21",
+    "title": "Oxygen (O2) Sensor Circuit Malfunction (DTC 21-1)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "2 long blinks (approx. 1.3 sec each), 1 short blink (approx. 0.3–0.4 sec)",
+    "motorcycleIds": ["honda-beat-fi"],
+    "description": "The ECM detected an abnormal signal, open circuit, or short circuit from the exhaust Oxygen (O2) sensor (DTC 21-1). Under fail-safe operation, the engine continues to run without closed-loop O2 trim.",
+    "symptoms": [
+      "Engine generally operates normally under fail-safe mode",
+      "Possible exhaust popping on deceleration, rough idle, or increased fuel consumption",
+      "Possible hard starting or sluggish response if exhaust/sensor fouling is severe"
+    ],
+    "possibleCauses": [
+      "Loose, contaminated, or damaged 1P (Black) O2 sensor connector cap",
+      "Frayed, melted, or broken O2 sensor wire near the cylinder head/exhaust or frame rub points",
+      "Open or short circuit between the 1P O2 sensor connector and 33P ECM connector",
+      "Fouled or faulty O2 sensor",
+      "Faulty ECM (rare)"
+    ],
+    "diagnosticSteps": [
+      "Turn ignition OFF and inspect the 1P (Black) O2 sensor connector and 33P (Black) ECM connector for loose fitment, water ingress, or melted insulation.",
+      "Disconnect the 33P (Black) ECM connector and 1P O2 sensor cap, then test continuity and check for a short to ground on the O2 signal wire.",
+      "Inspect the O2 sensor pigtail wire near the exhaust manifold/cylinder head for chafing or heat damage.",
+      "If wiring is intact, replace the O2 sensor with a known-good unit, clear DTCs, and test-ride the scooter to confirm DTC 21-1 does not return."
+    ],
+    "solutions": [
+      "Clean and properly seat the 1P O2 sensor connector cap.",
+      "Repair or reroute damaged O2 sensor harness wiring away from hot exhaust parts and sharp frame edges.",
+      "Replace the O2 sensor if the circuit is good but the code returns on road test, then clear DTCs."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Digital multimeter",
+      "SCS / DLC short connector (or jumper wire)",
+      "O2 sensor wrench or open-end wrench (if removing sensor)",
+      "Basic hand tools"
+    ],
+    "warnings": [
+      "Allow the exhaust pipe and cylinder head to cool completely before touching or removing the O2 sensor.",
+      "Never pull directly on the O2 sensor wire; handle by the connector body."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["21", "21-1", "o2", "oxygen sensor", "exhaust", "fuel consumption", "fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-beat-fi-dtc-33",
+    "code": "33",
+    "title": "ECM EEPROM Internal Memory Fault (DTC 33-2)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "3 long blinks (approx. 1.3 sec each), 3 short blinks (approx. 0.3–0.4 sec each)",
+    "motorcycleIds": ["honda-beat-fi"],
+    "description": "The ECM detected a fault in its internal EEPROM (Electrically Erasable Programmable Read-Only Memory) (DTC 33-2). When active, the ECM cannot reliably store or erase self-diagnosis fault memory.",
+    "symptoms": [
+      "Engine stalls repeatedly or is difficult to start",
+      "Rough or unstable idling",
+      "Self-diagnosis DTC memory cannot be stored or cleared using the SCS connector"
+    ],
+    "possibleCauses": [
+      "Transient electrical interference or low/unstable battery voltage causing an intermittent EEPROM check error",
+      "Loose or corroded 33P (Black) ECM connector terminals",
+      "Internal ECM hardware/EEPROM failure"
+    ],
+    "diagnosticSteps": [
+      "Check battery voltage and charging system connections to ensure stable 12 V supply and clean ground connections.",
+      "Turn ignition OFF and inspect the 33P (Black) ECM connector for corrosion, moisture, or bent pins.",
+      "Attempt to clear DTCs using the DLC/SCS connector or diagnostic scan tool, then turn ignition ON and recheck.",
+      "If MIL 33 / DTC 33-2 returns immediately after clearing, the internal ECM memory is faulty and requires ECM replacement."
+    ],
+    "solutions": [
+      "Resolve any weak battery, loose battery terminals, or poor ECM ground/connector contacts if the fault is intermittent.",
+      "Replace the ECM with a verified compatible genuine unit if DTC 33-2 persists after clearing."
+    ],
+    "difficulty": "advanced",
+    "tools": [
+      "Digital multimeter",
+      "SCS / DLC short connector (or jumper wire)",
+      "Honda diagnostic scan tool (MCS / HDS / compatible scanner)",
+      "Basic hand tools"
+    ],
+    "warnings": [
+      "Turn ignition OFF before disconnecting or reconnecting the 33P ECM connector.",
+      "Ensure any replacement ECM matches the exact Honda BeAT model code and specification (ISS vs. non-ISS) to avoid compatibility faults."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["33", "33-2", "ecm", "ecu", "eeprom", "memory", "stalling", "fi", "mil", "blink"],
+    "mechanicAdvised": true,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "honda-beat-fi-dtc-52",
+    "code": "52",
+    "title": "Crankshaft Position (CKP) Sensor / ACG Stator Signal Malfunction (DTC 52-1 / 52-2)",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "5 long blinks (approx. 1.3 sec each), 2 short blinks (approx. 0.3–0.4 sec each)",
+    "motorcycleIds": ["honda-beat-fi"],
+    "description": "The ECM detected a missing or abnormal crankshaft position/ACG starter Hall-effect signal (DTC 52-1 for CKP sensor circuit; DTC 52-2 for alternator/CKP Hall-effect stator circuit on eSP ACG starter models). Note: The ECM can only actively detect a CKP fault while the engine is being cranked or rotated.",
+    "symptoms": [
+      "Engine cranks or kick-starts but fails to start (no ignition spark)",
+      "Electric ACG starter fails to spin or clicks without cranking",
+      "Sudden engine shutoff/stalling while riding, sometimes restarting after cooling",
+      "Engine sputtering (brebet) or rough idle"
+    ],
+    "possibleCauses": [
+      "Chafed, peeled, or shorted CKP wiring harness (commonly under the throttle body / crankcase clamp on BeAT eSP)",
+      "Loose, dirty, or oil-contaminated 6P (Black) CKP sensor connector or 33P (Black) ECM connector",
+      "Faulty CKP sensor / ACG stator Hall-effect pickup assembly (DTC 52-1 / 52-2)",
+      "Faulty ECM (rare; verify wiring and sensor before replacing)"
+    ],
+    "diagnosticSteps": [
+      "Turn ignition OFF and inspect the 6P (Black) CKP sensor connector and 33P (Black) ECM connector for loose terminals, dirt, or moisture.",
+      "Physically inspect the CKP harness routing from the stator cover up to the frame/throttle body area for rubbed-through insulation or broken wires.",
+      "With the 6P CKP connector and 33P ECM connector disconnected, test all CKP/stator sensor wires for continuity end-to-end and verify none are shorted to ground.",
+      "With ignition ON and 6P CKP connector inspected per service manual pinout, verify sensor supply voltage (~5–10 V depending on pin) and switching signal while turning the crankshaft.",
+      "If all harness wiring and voltages test good but DTC 52-1/52-2 persists when cranking, replace the CKP/stator sensor assembly, clear DTCs, and retest."
+    ],
+    "solutions": [
+      "Clean and dry the 6P CKP connector and repair any chafed, pinched, or broken harness wires.",
+      "Replace the CKP sensor / ACG stator assembly if wiring is intact and sensor output fails specification.",
+      "Clear stored DTCs and verify normal cranking, ignition spark, and road-test stability."
+    ],
+    "difficulty": "intermediate",
+    "tools": [
+      "Digital multimeter",
+      "SCS / DLC short connector (or jumper wire)",
+      "Honda diagnostic scan tool (MCS / HDS / compatible scanner, optional for 52-1 vs 52-2)",
+      "Flywheel puller (if CKP/stator assembly replacement is required)",
+      "Basic hand tools"
+    ],
+    "warnings": [
+      "Turn ignition OFF before disconnecting the 6P CKP or 33P ECM connectors.",
+      "Inspect and repair exposed CKP harness wires before replacing the ECM—shorted CKP wires on eSP models can damage a replacement ECM."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["52", "52-1", "52-2", "ckp", "crankshaft position", "acg", "stator", "no spark", "stalling", "fi", "mil", "blink"],
+    "mechanicAdvised": true,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  }
+]

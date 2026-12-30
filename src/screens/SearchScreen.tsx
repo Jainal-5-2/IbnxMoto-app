@@ -21,6 +21,7 @@ export default function SearchScreen() {
     if (r.kind === 'brand') nav.navigate('MotorcycleList', { brandId: r.id });
     else if (r.kind === 'motorcycle') nav.navigate('MotorcycleDetails', { motorcycleId: r.id });
     else if (r.kind === 'problem') nav.navigate('ProblemDetails', { problemId: r.id, motorcycleId: r.motorcycleId });
+    else if (r.kind === 'errorCode') nav.navigate('ErrorCodeDetails', { errorCodeId: r.id, motorcycleId: r.motorcycleId });
     else nav.navigate('MaintenanceDetails', { topicId: r.id });
   };
 
@@ -32,8 +33,10 @@ export default function SearchScreen() {
           const active = f.kind === kind;
           return (
             <Pressable key={f.label} accessibilityRole="button" accessibilityState={{ selected: active }} onPress={() => setKind(f.kind)}
-              style={{ minHeight: minTouch - 8, justifyContent: 'center', paddingHorizontal: spacing.md, borderRadius: radius.lg, borderWidth: 1,
-                borderColor: active ? colors.primary : colors.border, backgroundColor: active ? '#FFEDD5' : colors.surface }}>
+              style={{
+                minHeight: minTouch - 8, justifyContent: 'center', paddingHorizontal: spacing.md, borderRadius: radius.lg, borderWidth: 1,
+                borderColor: active ? colors.primary : colors.border, backgroundColor: active ? '#FFEDD5' : colors.surface
+              }}>
               <Text style={[type.caption, { color: colors.text, fontWeight: active ? '700' : '400' }]}>{f.label}</Text>
             </Pressable>
           );
@@ -46,7 +49,15 @@ export default function SearchScreen() {
           <View style={{ gap: 4 }}>
             <Text style={type.cardTitle}>{r.title}</Text>
             <Text style={type.caption}>{r.subtitle}</Text>
-            <Badge label={r.kind === 'motorcycle' ? 'Model' : r.kind.charAt(0).toUpperCase() + r.kind.slice(1)} />
+            <Badge
+              label={
+                r.kind === 'motorcycle'
+                  ? 'Model'
+                  : r.kind === 'errorCode'
+                    ? 'Error code'
+                    : r.kind.charAt(0).toUpperCase() + r.kind.slice(1)
+              }
+            />
           </View>
         </Card>
       )) : (

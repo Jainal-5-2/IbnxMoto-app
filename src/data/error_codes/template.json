@@ -1,0 +1,26 @@
+[
+  {
+    "id": "template-error-code-draft",
+    "code": "SAMPLE-01",
+    "title": "[Template] Sample error code entry",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "Example: 1 long, 2 short blinks",
+    "motorcycleIds": ["honda-click-125i-ph"],
+    "description": "Placeholder template entry for pilot UI testing. Replace with verified manufacturer service manual data.",
+    "symptoms": ["Placeholder symptom 1", "Placeholder symptom 2"],
+    "possibleCauses": ["Placeholder possible cause 1", "Placeholder possible cause 2"],
+    "diagnosticSteps": [
+      "Placeholder step 1: inspect connector.",
+      "Placeholder step 2: check wiring continuity."
+    ],
+    "solutions": ["Placeholder solution: repair or replace faulty part per service manual."],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "Basic hand tools"],
+    "warnings": ["Turn ignition off before disconnecting EFI sensors or connectors."],
+    "relatedProblemIds": [],
+    "keywords": ["sample", "template", "fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  }
+]

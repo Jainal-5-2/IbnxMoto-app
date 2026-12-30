@@ -2,9 +2,9 @@ import type { ErrorCode } from '../../types';
 
 const errorCodes: ErrorCode[] = [
   ...require('./honda_click_125i_ph.json'),
-//   ...require('./honda_adv160.json'),
-//   ...require('./honda_beat_fi.json'),
-//   ...require('./honda_pcx160.json'),
+  ...require('./honda_adv160.json'),
+  ...require('./honda_beat_fi.json'),
+  ...require('./honda_pcx160.json'),
 //   ...require('./honda_xrm125_ds.json'),
 //   ...require('./honda_tmx125_alpha.json'),
 //   ...require('./honda_general.json'),

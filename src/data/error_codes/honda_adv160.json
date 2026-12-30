@@ -1,0 +1,264 @@
+[
+  {
+    "id": "adv160-dtc-7-1-draft",
+    "code": "7-1",
+    "title": "ECT sensor low voltage",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "7 short blinks (MIL 7)",
+    "motorcycleIds": ["honda-adv160"],
+    "description": "ECM recorded a below-normal voltage signal from the Engine Coolant Temperature (ECT) sensor.",
+    "symptoms": [
+      "Difficulty starting in low temperatures",
+      "Interruption of O2 sensor closed-loop feedback"
+    ],
+    "possibleCauses": [
+      "Intermittent fault",
+      "Loose or poor contact at ECT connector",
+      "Short circuit in ECT sensor output line",
+      "Faulty ECT sensor",
+      "Faulty ECM"
+    ],
+    "diagnosticSteps": [
+      "Disconnect the 2P ECT sensor connector and inspect terminals for looseness or corrosion.",
+      "Set multimeter to DC 20V and check voltage between the Bu/Y signal wire and chassis ground with ignition ON.",
+      "Measure resistance across ECT sensor pins (ohms) and compare with the temperature specification table in the service manual."
+    ],
+    "solutions": [
+      "Repair wiring or connector short circuit, or replace the faulty ECT sensor or ECM per service manual."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Verify wire colors and resistance specifications against the Philippine-spec ADV160 service manual."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["7-1", "7", "ect", "coolant temperature", "low voltage", "pgm-fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-dtc-21-1-draft",
+    "code": "21-1",
+    "title": "O2 sensor low voltage",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "2 long, 1 short blinks (MIL 21)",
+    "motorcycleIds": ["honda-adv160"],
+    "description": "ECM detected O2 sensor output voltage below the operational threshold.",
+    "symptoms": [
+      "Unstable idle",
+      "Significant increase in fuel consumption"
+    ],
+    "possibleCauses": [
+      "Contaminated O2 sensor",
+      "Wiring or electrical fault preventing signal transmission",
+      "Short to ground on signal wire",
+      "Oxidized connector causing high resistance"
+    ],
+    "diagnosticSteps": [
+      "Set multimeter to DC 20V; with engine warmed up and running, measure voltage between the Bl/O O2 signal wire and ground.",
+      "Check continuity from the signal wire to ground with an ohmmeter to rule out a harness short.",
+      "Inspect the O2 sensor connector for looseness or oxidation."
+    ],
+    "solutions": [
+      "Clean or repair oxidized connectors and harness shorts, or replace the O2 sensor if wiring passes inspection per service manual."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "Basic hand tools"],
+    "warnings": [
+      "Allow exhaust to cool and turn ignition off before disconnecting EFI sensors or connectors.",
+      "Verify wire colors and O2 sensor configuration against the Philippine-spec ADV160 service manual."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["21-1", "21", "o2", "oxygen sensor", "lambda", "low voltage", "pgm-fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-dtc-29-1-draft",
+    "code": "29-1",
+    "title": "IACV (Idle Air Control Valve) circuit",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "2 long, 9 short blinks (MIL 29)",
+    "motorcycleIds": ["honda-adv160"],
+    "description": "Indicates an electrical or functional fault in the Idle Air Control Valve (IACV) circuit.",
+    "symptoms": [
+      "Engine stalling when stopping",
+      "Very high idle speed",
+      "Fluctuating or unstable idle RPM"
+    ],
+    "possibleCauses": [
+      "Dirty throttle body or IACV air passage",
+      "Intake vacuum or false air leak",
+      "Loose or oxidized IACV connector or wiring harness fault",
+      "Faulty IACV"
+    ],
+    "diagnosticSteps": [
+      "Inspect IACV connector and wiring harness continuity per service manual.",
+      "Warm up engine for approximately 10 minutes, then check idle RPM and throttle cable free play.",
+      "Inspect throttle body and intake tract for carbon dirt or false air leaks."
+    ],
+    "solutions": [
+      "Clean throttle body and IACV air passage, fix intake air leaks or wiring faults, or replace the faulty IACV per service manual."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "Diagnostic scan tool (MCS/GST)", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Verify idle RPM specifications against the Philippine-spec ADV160 service manual."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["29-1", "29", "iacv", "idle air control valve", "idle", "stalling", "pgm-fi", "mil", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-dtc-33-2-draft",
+    "code": "33-2",
+    "title": "ECM EEPROM error",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "3 long, 3 short blinks (MIL 33)",
+    "motorcycleIds": ["honda-adv160"],
+    "description": "Indicates a read or write error in the internal EEPROM memory of the ECM.",
+    "symptoms": [
+      "Severe engine management faults",
+      "Total failure to start",
+      "Erratic engine operation"
+    ],
+    "possibleCauses": [
+      "Internal ECM EEPROM memory corruption or hardware fault",
+      "Damaged ECM connector or wiring harness continuity fault"
+    ],
+    "diagnosticSteps": [
+      "Inspect ECM connectors and wiring harness continuity per the service manual diagram.",
+      "Connect the Honda diagnostic tool (MCS) to clear DTCs and re-inspect the system."
+    ],
+    "solutions": [
+      "Repair any external connector or harness issue; if DTC 33-2 returns after clearing, replace the ECM with a compatible unit per service manual."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Diagnostic scan tool (MCS/GST)", "Multimeter", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI connectors.",
+      "ECM replacement on Honda SMART Key units requires proper registration procedures per the Philippine-spec service manual."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["33-2", "33", "ecm", "ecu", "eeprom", "no start", "pgm-fi", "mil", "blink"],
+    "mechanicAdvised": true,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-dtc-52-draft",
+    "code": "52",
+    "title": "CKP (Crankshaft Position) sensor malfunction",
+    "system": "Fuel Injection (PGM-FI)",
+    "blinkPattern": "5 long, 2 short blinks (MIL 52)",
+    "motorcycleIds": ["honda-adv160"],
+    "description": "Indicates a Crankshaft Position (CKP) sensor circuit fault.",
+    "symptoms": [
+      "MIL / check engine indicator illuminated",
+      "Engine fails to start"
+    ],
+    "possibleCauses": [
+      "Severed or damaged wire at the 6-pin CKP sensor socket or harness",
+      "Loose or corroded CKP connector",
+      "Faulty CKP sensor"
+    ],
+    "diagnosticSteps": [
+      "Inspect battery charge, brake light switch operation, and fuses.",
+      "Remove right-side fairing, seat, and under-seat bucket to inspect the 6-pin CKP sensor socket and wiring harness for broken wires.",
+      "Check CKP sensor wiring continuity and resistance per service manual."
+    ],
+    "solutions": [
+      "Repair or splice broken wires at the 6-pin CKP socket matching color codes, or replace the faulty CKP sensor per service manual."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting EFI sensors or connectors.",
+      "Verify exact subcodes and CKP specifications against the Philippine-spec ADV160 service manual."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["52", "ckp", "crankshaft position", "no start", "6-pin", "pgm-fi", "mil", "blink"],
+    "mechanicAdvised": true,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-abs-3-3-draft",
+    "code": "3-3",
+    "title": "ABS modulator solenoid valve fault",
+    "system": "ABS (Anti-Lock Braking System)",
+    "blinkPattern": "3 long, 3 short blinks (ABS indicator)",
+    "motorcycleIds": ["honda-adv160"],
+    "description": "Indicates an electrical or mechanical fault in an internal solenoid valve inside the ABS modulator.",
+    "symptoms": [
+      "ABS stops functioning",
+      "ABS warning indicator remains illuminated"
+    ],
+    "possibleCauses": [
+      "Stuck ABS solenoid valve",
+      "Internal ABS modulator fault",
+      "Wiring harness fault"
+    ],
+    "diagnosticSteps": [
+      "Verify connector integrity and wiring harness continuity per the service manual diagram.",
+      "Set multimeter to resistance (ohms), disconnect the main ABS modulator connector, and measure resistance across the solenoid valve terminals against manual specs."
+    ],
+    "solutions": [
+      "Repair harness or connector faults if found; if resistance is out of spec or shorted, replace the ABS modulator assembly per service manual."
+    ],
+    "difficulty": "advanced",
+    "tools": ["Multimeter", "Diagnostic scan tool (MCS/GST)", "Basic hand tools"],
+    "warnings": [
+      "Brake system safety-critical component: have a qualified mechanic inspect and bleed brakes if modulator is serviced.",
+      "Verify test specifications against the Philippine-spec ADV160 service manual."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["3-3", "abs", "solenoid valve", "modulator", "blink"],
+    "mechanicAdvised": true,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "adv160-abs-6-1-draft",
+    "code": "6-1",
+    "title": "ABS power supply circuit low voltage",
+    "system": "ABS (Anti-Lock Braking System)",
+    "blinkPattern": "6 long, 1 short blink (ABS indicator)",
+    "motorcycleIds": ["honda-adv160"],
+    "description": "Supply voltage reaching the ABS system dropped below the minimum threshold, disabling ABS assistance.",
+    "symptoms": [
+      "ABS warning indicator illuminated",
+      "ABS braking assistance disabled"
+    ],
+    "possibleCauses": [
+      "Discharged or defective battery",
+      "Faulty ABS BAT (15 A) or ABS MAIN (5 A) fuse",
+      "High resistance or poor contact in the wiring harness"
+    ],
+    "diagnosticSteps": [
+      "Set multimeter to DC voltage and measure voltage directly across the battery terminals.",
+      "With ignition ON, measure voltage at the ABS modulator connector power input pins and compare with battery voltage.",
+      "Inspect ABS fuses and clean oxidized connector terminals if a voltage drop is present."
+    ],
+    "solutions": [
+      "Recharge or replace weak battery, replace blown ABS fuses, or clean and repair harness connections per service manual."
+    ],
+    "difficulty": "intermediate",
+    "tools": ["Multimeter", "Basic hand tools"],
+    "warnings": [
+      "Turn ignition off before disconnecting ABS connectors.",
+      "Verify fuse ratings and connector pinouts against the Philippine-spec ADV160 service manual."
+    ],
+    "relatedProblemIds": [],
+    "keywords": ["6-1", "abs", "low voltage", "power supply", "battery", "fuse", "blink"],
+    "mechanicAdvised": false,
+    "sourceIds": [],
+    "reviewStatus": "draft"
+  }
+]
