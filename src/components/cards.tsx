@@ -3,7 +3,7 @@ import { Image, ImageSourcePropType, StyleSheet, Text, View } from 'react-native
 import { Badge, Card, Row, Tone } from './ui';
 import { Icon } from './Icon';
 import { colors, radius, spacing, type } from '../theme';
-import { Brand, Difficulty, Mechanic, Motorcycle, Problem, ReviewStatus } from '../types';
+import { Brand, Difficulty, ErrorCode, Mechanic, Motorcycle, Problem, ReviewStatus } from '../types';
 import { getBrand, getCategory, MOTORCYCLE_IMAGES } from '../services/dataService';
 
 const diffTone: Record<Difficulty, Tone> = { beginner: 'success', intermediate: 'warning', advanced: 'danger' };
@@ -115,6 +115,34 @@ export function MechanicCard({ mechanic, onPress }: { mechanic: Mechanic; onPres
           {mechanic.area || mechanic.address ? <Text style={type.caption}>{mechanic.area ?? mechanic.address}</Text> : null}
           {mechanic.services?.length ? <Text style={[type.caption, { marginTop: 2 }]}>{mechanic.services.join(' \u00B7 ')}</Text> : null}
           {mechanic.lastVerified ? <Text style={[type.caption, { marginTop: 2 }]}>Last verified: {mechanic.lastVerified}</Text> : null}
+        </View>
+        <Icon name="chevron" color={colors.textSecondary} />
+      </Row>
+    </Card>
+  );
+}
+
+export function ErrorCodeCard({ errorCode, onPress }: { errorCode: ErrorCode; onPress: () => void }) {
+  return (
+    <Card onPress={onPress} accessibilityLabel={`Error code ${errorCode.code}: ${errorCode.title}`}>
+      <Row style={{ alignItems: 'flex-start' }}>
+        <View style={{ flex: 1 }}>
+          <Row style={{ flexWrap: 'wrap', marginBottom: spacing.xs }}>
+            <Badge label={errorCode.code} tone="primary" icon="warning" />
+            {errorCode.system ? <Badge label={errorCode.system} tone="neutral" /> : null}
+          </Row>
+          <Text style={type.cardTitle}>{errorCode.title}</Text>
+          {errorCode.blinkPattern ? (
+            <Text style={[type.caption, { marginTop: 2 }]}>Blink pattern: {errorCode.blinkPattern}</Text>
+          ) : errorCode.symptoms.length ? (
+            <Text style={[type.caption, { marginTop: 2 }]} numberOfLines={2}>
+              {errorCode.symptoms.join(' \u00B7 ')}
+            </Text>
+          ) : null}
+          <Row style={{ marginTop: spacing.sm, flexWrap: 'wrap' }}>
+            <DifficultyBadge difficulty={errorCode.difficulty} />
+            {errorCode.reviewStatus === 'draft' ? <ReviewBadge status="draft" /> : null}
+          </Row>
         </View>
         <Icon name="chevron" color={colors.textSecondary} />
       </Row>

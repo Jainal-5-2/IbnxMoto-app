@@ -8,7 +8,7 @@ import { colors, minTouch, radius, spacing, type } from '../theme';
 
 const FILTERS: { label: string; kind?: SearchKind }[] = [
   { label: 'All' }, { label: 'Brands', kind: 'brand' }, { label: 'Models', kind: 'motorcycle' },
-  { label: 'Problems', kind: 'problem' }, { label: 'Maintenance', kind: 'maintenance' },
+  { label: 'Problems', kind: 'problem' }, { label: 'Error codes', kind: 'errorCode' }, { label: 'Maintenance', kind: 'maintenance' },
 ];
 
 export default function SearchScreen() {

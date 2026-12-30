@@ -1,9 +1,11 @@
 import { ImageSourcePropType } from 'react-native';
 import { ALLOWED_STATUSES } from '../config';
 import {
-  Brand, Category, DiagnosisFlow, FlowResult, MaintenanceTopic, Mechanic, MechanicDirectory,
-  Motorcycle, Problem, Source,
+  Brand, Category, DiagnosisFlow, ErrorCode, FlowResult, MaintenanceTopic, Mechanic,
+  MechanicDirectory, Motorcycle, Problem, Source,
 } from '../types';
+
+const allowed = (r: { reviewStatus: string }) => ALLOWED_STATUSES.includes(r.reviewStatus);
 
 // All reference data is bundled JSON. Screens must go through this service.
 const brandsRaw: Brand[] = require('../data/brands.json');
@@ -14,8 +16,9 @@ const flowsRaw: DiagnosisFlow[] = require('../data/diagnosis-flows');
 const maintenanceRaw: MaintenanceTopic[] = require('../data/maintenance.json');
 const sourcesRaw: Source[] = require('../data/sources.json');
 const mechanicsRaw: MechanicDirectory = require('../data/mechanics.json');
+const errorCodesRaw: ErrorCode[] = require('../data/error_codes');
+const errorCodes = errorCodesRaw.filter(allowed);
 
-const allowed = (r: { reviewStatus: string }) => ALLOWED_STATUSES.includes(r.reviewStatus);
 
 // Only reviewed/published (and drafts, if enabled in config.ts) troubleshooting content is used.
 const problems = problemsRaw.filter(allowed);
@@ -64,8 +67,11 @@ export const getMechanic = (id: string) => mechanicsRaw.listings.find((m) => m.i
 /** Counts used on the About screen. */
 export const getDataStats = () => ({
   brands: brandsRaw.length, motorcycles: motorcyclesRaw.length, problems: problems.length,
-  flows: flows.length, maintenance: maintenance.length, mechanics: mechanicsRaw.listings.length,
+  flows: flows.length, maintenance: maintenance.length,
+  errorCodes: errorCodes.length,
+  mechanics: mechanicsRaw.listings.length,
   draftProblems: problems.filter((p) => p.reviewStatus === 'draft').length,
+  draftErrorCodes: errorCodes.filter((e) => e.reviewStatus === 'draft').length,
 });
 
 /** Lightweight reference check run once at startup. Returns a list of problems found. */
@@ -85,9 +91,19 @@ export function checkDataReferences(): string[] {
     f.results.forEach((r) => r.problemIds.forEach((p) => { if (!probIds.has(p)) issues.push(`Flow ${f.id}: unknown problem ${p}`); }));
   });
   maintenanceRaw.forEach((m) => m.motorcycleIds.forEach((b) => { if (!bikeIds.has(b)) issues.push(`Maintenance ${m.id}: unknown motorcycle ${b}`); }));
+
+  errorCodesRaw.forEach((e) => {
+    e.motorcycleIds.forEach((m) => { if (!bikeIds.has(m)) issues.push(`ErrorCode ${e.id}: unknown motorcycle ${m}`); });
+    e.relatedProblemIds.forEach((p) => { if (!probIds.has(p)) issues.push(`ErrorCode ${e.id}: unknown problem ${p}`); });
+  });
+
   return issues;
 }
 
+export const getAllErrorCodes = () => errorCodes;
+export const getErrorCode = (id: string) => errorCodes.find((e) => e.id === id);
+export const getErrorCodesForMotorcycle = (motorcycleId?: string) =>
+  motorcycleId ? errorCodes.filter((e) => e.motorcycleIds.includes(motorcycleId)) : errorCodes;
 
 export const MOTORCYCLE_IMAGES: Record<string, ImageSourcePropType> = {
   "honda-click-125i-ph": require('../../assets/motorcycles/honda-click-125i-ph.jpeg'),

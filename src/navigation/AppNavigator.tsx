@@ -22,6 +22,8 @@ import MaintenanceDetailsScreen from '../screens/MaintenanceDetailsScreen';
 import MechanicDirectoryScreen from '../screens/MechanicDirectoryScreen';
 import MechanicDetailsScreen from '../screens/MechanicDetailsScreen';
 import SettingsScreen from '../screens/SettingsScreen';
+import ErrorCodeListScreen from '../screens/ErrorCodeListScreen';
+import ErrorCodeDetailsScreen from '../screens/ErrorCodeDetailsScreen';
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 const Tab = createBottomTabNavigator<TabParamList>();
@@ -64,7 +66,10 @@ export default function AppNavigator() {
         <Stack.Screen name="MaintenanceDetails" component={MaintenanceDetailsScreen} options={{ title: 'Maintenance' }} />
         <Stack.Screen name="MechanicDirectory" component={MechanicDirectoryScreen} options={{ title: 'Contact a mechanic' }} />
         <Stack.Screen name="MechanicDetails" component={MechanicDetailsScreen} options={{ title: 'Mechanic' }} />
-        <Stack.Screen name="Settings" component={SettingsScreen} options={{ title: 'About' }} />
+        <Stack.Screen name="Settings" component={SettingsScreen} options={{ title: 'About' }}
+        />
+        <Stack.Screen name="ErrorCodeList" component={ErrorCodeListScreen} options={{ title: 'Error codes' }} />
+        <Stack.Screen name="ErrorCodeDetails" component={ErrorCodeDetailsScreen} options={{ title: 'Error code details' }} />
       </Stack.Navigator>
     </NavigationContainer>
   );

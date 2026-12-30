@@ -5,7 +5,7 @@ import { ReviewBadge } from '../components/cards';
 import { ContactMechanic } from '../components/ContactMechanic';
 import { FavoriteButton } from '../components/FavoriteButton';
 import { Badge, Button, Card, Row, Screen, SectionHeader, SafetyNotice } from '../components/ui';
-import { getBrand, getFlowsForMotorcycle, getMaintenanceForMotorcycle, getMotorcycle, getProblemsForMotorcycle, getSources, MOTORCYCLE_IMAGES } from '../services/dataService';
+import { getBrand, getErrorCodesForMotorcycle, getFlowsForMotorcycle, getMaintenanceForMotorcycle, getMotorcycle, getProblemsForMotorcycle, getSources, MOTORCYCLE_IMAGES } from '../services/dataService';
 import { pushRecent } from '../storage/preferencesStorage';
 import { spacing, type } from '../theme';
 import { RootStackParamList } from '../types';
@@ -20,6 +20,8 @@ export default function MotorcycleDetailsScreen({ navigation, route }: NativeSta
   const flows = getFlowsForMotorcycle(m.id);
   const topics = getMaintenanceForMotorcycle(m.id);
   const imageSource = MOTORCYCLE_IMAGES[m.id];
+
+  const errorCodes = getErrorCodesForMotorcycle(m.id);
 
   return (
     <Screen>
@@ -53,6 +55,12 @@ export default function MotorcycleDetailsScreen({ navigation, route }: NativeSta
       <View style={{ gap: spacing.md, marginTop: spacing.sm }}>
         <Button icon="wrench" label={`View common problems (${problems.length})`} onPress={() => navigation.navigate('ProblemCategory', { motorcycleId: m.id })} />
         <Button icon="book" variant="outline" label={`Maintenance guide (${topics.length})`} onPress={() => navigation.navigate('MaintenanceList', { motorcycleId: m.id })} />
+        <Button
+          icon="warning"
+          variant="outline"
+          label={`Error codes (${errorCodes.length})`}
+          onPress={() => navigation.navigate('ErrorCodeList', { motorcycleId: m.id })}
+        />
         <FavoriteButton type="motorcycle" id={m.id} />
       </View>
 

@@ -5,7 +5,7 @@ import { BrandCard } from '../components/cards';
 import { Button, Card, Disclaimer, Row, Screen, SearchBar, SectionHeader } from '../components/ui';
 import { Icon } from '../components/Icon';
 import { useNav } from '../navigation/useNav';
-import { getBrands, getMaintenanceTopic, getMotorcycle, getMotorcycleLabel, getProblem } from '../services/dataService';
+import { getBrands, getErrorCode, getMaintenanceTopic, getMotorcycle, getMotorcycleLabel, getProblem } from '../services/dataService';
 import { loadRecent } from '../storage/preferencesStorage';
 import { APP_NAME, DISCLAIMER } from '../config';
 import { colors, radius, spacing, type } from '../theme';
@@ -21,6 +21,10 @@ export default function HomeScreen() {
     if (r.type === 'motorcycle') { const m = getMotorcycle(r.id); return m ? { key: 'm' + r.id, title: getMotorcycleLabel(m), kind: 'Motorcycle', go: () => nav.navigate('MotorcycleDetails', { motorcycleId: r.id }) } : null; }
     if (r.type === 'problem') { const p = getProblem(r.id); return p ? { key: 'p' + r.id, title: p.title, kind: 'Problem', go: () => nav.navigate('ProblemDetails', { problemId: r.id }) } : null; }
     const t = getMaintenanceTopic(r.id);
+    if (r.type === 'errorCode') {
+      const e = getErrorCode(r.id);
+      return e ? { key: 'e' + r.id, title: `${e.code} \u2014 ${e.title}`, kind: 'Error code', go: () => nav.navigate('ErrorCodeDetails', { errorCodeId: r.id }) } : null;
+    }
     return t ? { key: 't' + r.id, title: t.title, kind: 'Maintenance', go: () => nav.navigate('MaintenanceDetails', { topicId: r.id }) } : null;
   }).filter(Boolean) as { key: string; title: string; kind: string; go: () => void }[];
 
@@ -29,7 +33,7 @@ export default function HomeScreen() {
       <Row style={styles.header}>
         <View style={styles.logoBadge}>
           <Image source={require('../../assets/logo.jpg')} style={styles.logoImage} resizeMode="contain" />
-         
+
         </View>
         <View style={{ flex: 1 }}>
           <Text style={type.screenTitle}>{APP_NAME}</Text>
@@ -57,6 +61,7 @@ export default function HomeScreen() {
       <SectionHeader title="Quick links" />
       <View style={{ gap: spacing.md }}>
         <Button variant="outline" icon="book" label="Maintenance guide" onPress={() => nav.navigate('MaintenanceList', {})} />
+        <Button variant="outline" icon="warning" label="Error codes" onPress={() => nav.navigate('ErrorCodeList', {})} />
         <Button variant="outline" icon="phone" label="Contact a mechanic" onPress={() => nav.navigate('MechanicDirectory')} />
         <Button variant="outline" icon="settings" label="About and data" onPress={() => nav.navigate('Settings')} />
       </View>

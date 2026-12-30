@@ -1,9 +1,9 @@
 import {
-  getAllMaintenance, getAllMotorcycles, getAllProblems, getBrand, getBrands, getCategory,
-  getMotorcycle, getMotorcycleLabel,
+  getAllErrorCodes, getAllMaintenance, getAllMotorcycles, getAllProblems, getBrand, getBrands,
+  getCategory, getMotorcycle, getMotorcycleLabel,
 } from './dataService';
 
-export type SearchKind = 'brand' | 'motorcycle' | 'problem' | 'maintenance';
+export type SearchKind = 'brand' | 'motorcycle' | 'problem' | 'maintenance' | 'errorCode';
 export interface SearchResult {
   kind: SearchKind; id: string; title: string; subtitle: string; motorcycleId?: string; score: number;
 }
@@ -33,6 +33,27 @@ function build(): Entry[] {
   getAllMaintenance().forEach((t) => out.push({
     kind: 'maintenance', id: t.id, title: t.title, subtitle: 'Maintenance', text: norm(`${t.title} ${t.summary} ${t.steps.join(' ')}`),
   }));
+
+  getAllErrorCodes().forEach((e) => {
+    const bike = e.motorcycleIds.length ? getMotorcycle(e.motorcycleIds[0]) : undefined;
+    const subtitleParts = [
+      e.system,
+      bike ? (bike.isGeneral ? `${getBrand(bike.brandId)?.name ?? ''} (general)` : bike.name) : null,
+    ].filter(Boolean);
+    out.push({
+      kind: 'errorCode',
+      id: e.id,
+      title: `${e.code} \u2014 ${e.title}`,
+      subtitle: subtitleParts.join(' \u00B7 ') || 'Error code',
+      motorcycleId: e.motorcycleIds[0],
+      text: norm(
+        `${e.code} ${e.title} ${e.system ?? ''} ${e.blinkPattern ?? ''} ${e.description} ` +
+        `${e.symptoms.join(' ')} ${e.possibleCauses.join(' ')} ${e.keywords.join(' ')} ` +
+        `${bike ? getMotorcycleLabel(bike) : ''}`
+      ),
+    });
+  });
+
   return out;
 }
 

@@ -46,7 +46,29 @@ export interface MechanicDirectory {
   listings: Mechanic[];
 }
 
-export type FavoriteType = 'motorcycle' | 'problem' | 'maintenance';
+export interface ErrorCode {
+  id: string;
+  code: string;
+  title: string;
+  system?: string;
+  blinkPattern?: string;
+  motorcycleIds: string[];
+  description: string;
+  symptoms: string[];
+  possibleCauses: string[];
+  diagnosticSteps: string[];
+  solutions: string[];
+  difficulty: Difficulty;
+  tools: string[];
+  warnings: string[];
+  relatedProblemIds: string[];
+  keywords: string[];
+  mechanicAdvised?: boolean;
+  sourceIds: string[];
+  reviewStatus: ReviewStatus;
+}
+
+export type FavoriteType = 'motorcycle' | 'problem' | 'maintenance' | 'errorCode';
 export interface FavoriteItem { type: FavoriteType; id: string }
 
 export type RootStackParamList = {
@@ -61,8 +83,11 @@ export type RootStackParamList = {
   DiagnosisResults: { flowId: string; resultId: string; motorcycleId: string };
   MaintenanceList: { motorcycleId?: string };
   MaintenanceDetails: { topicId: string };
+  ErrorCodeList: { motorcycleId?: string };
+  ErrorCodeDetails: { errorCodeId: string; motorcycleId?: string };
   MechanicDirectory: undefined;
   MechanicDetails: { mechanicId: string };
   Settings: undefined;
 };
+
 export type TabParamList = { Home: undefined; Diagnose: undefined; Search: undefined; Favorites: undefined };
