@@ -1,8 +1,16 @@
 {
   "meta": {
-    "coverageArea": null,
+    "coverageArea": "Isabela City, Basilan, Philippines",
     "lastVerified": null,
     "note": "No mechanic or service-centre listings are bundled yet. Add verified listings to the 'listings' array (see docs/ADDING-DATA.md)."
   },
-  "listings": []
+  "listings": [
+    {
+      "id": "IbnxMoto",
+      "name": "IbnxMoto",
+      "phone": "0987654321",
+      "lastVerified": "2026-12-23",
+      "address": "Aguada, Isabela City, Basilan, Philippines"
+    }
+  ]
 }
